@@ -1,0 +1,287 @@
+---
+title: "Workspace Overview"
+sidebarTitle: "Overview"
+---
+
+# Leja Workspace
+
+## Status: ACTIVE product scope
+
+Workspace is Leja's formal property-operation surface.
+
+It helps authorised professionals, firms, principals, owners, hospitality operators, and staff carry out work while preserving the correct person, organisation, authority, Property, Unit, transaction, and evidence context.
+
+Workspace is one connected operating experience, not a collection of isolated dashboards.
+
+## Who uses Workspace
+
+### Solo professionals
+
+Solo professionals operate independently through their Personal RIN and valid authority. They manage their own pipeline, Properties and Units, Offers and Listings, Agreements or Bookings, collections, maintenance, communication, workflows, Presence, outcomes, and proof of work.
+
+### Staff professionals
+
+Staff professionals perform the same core property work under one active firm. The firm's authority, their assignment, role, and approval policy define scope. Staff retain visibility into their own assigned pipeline, funds, work, approvals, performance, and outcomes.
+
+### Firms
+
+Firms coordinate identity, staff, branches, policies, approvals, mandates, assignments, shared operations, continuity, and authorised performance summaries.
+
+### Principals and owners
+
+Principals and owners may self-manage, delegate selected work, approve actions, monitor outcomes, and retain appropriate visibility.
+
+### Hospitality operators
+
+Hospitality operators manage bookable Units, reservations, stays, guests, cleaning, maintenance, payments, staff, and disputes using the shared Property and Unit model.
+
+## One active professional operating context
+
+A professional operates either:
+
+```text
+SOLO_PRACTICE
+or
+FIRM_CONTEXT
+```
+
+They may be active staff of only one firm at a time and may not continue solo professional operation while that firm membership is active.
+
+Cross-ecosystem roles may still coexist. A professional may also participate through Resident as an owner, buyer, guest, payer, requester, or service provider.
+
+Joining or leaving a firm changes current operating authority. It does not erase valid personal proof of work or valid firm attribution.
+
+## Workspace navigation
+
+The shared operating structure is:
+
+```text
+Overview
+
+Work
+  Action Center
+  Portfolio
+  People
+  Clients & Mandates
+  Agreements
+  Maintenance
+  Communications
+  Workflows
+  Bookings & Stays        when hospitality is enabled
+
+Money
+  Collections
+  Reconciliation
+  Statements & Documents
+  Funds & Settlement
+
+Growth
+  Pipeline
+  Listing Studio
+  Presence
+
+Records
+  Activity & Proof
+```
+
+Solo professionals receive personal Workspace settings. Staff receive an Organisation context page. Firm owners and authorised administrators additionally receive Team & Access and Settings & Billing.
+
+The navigation remains recognisable across participants, but page visibility follows current operating mode, role, assignment, approval authority, enabled capability, and plan entitlement.
+
+## Page responsibility map
+
+### Overview
+
+Answers:
+
+1. What is my current situation?
+2. What changed recently?
+3. What needs my attention?
+4. What value is Leja creating?
+
+It is a prioritised projection, not a second copy of every source page.
+
+### Action Center
+
+Owns human intervention requests:
+
+- task;
+- review;
+- approval;
+- decision;
+- exception;
+- confirmation;
+- reminder.
+
+It does not own the Listing, Payment, Agreement, maintenance job, or other source record being reviewed. After a person acts, the source workflow records the outcome.
+
+### Portfolio
+
+Is the operational home of Property and Unit context. It presents physical structure, occupancy, condition, documents, authority summaries, and contextual links to people, Agreements, money, maintenance, and Listings.
+
+Portfolio does not own Offer or Listing publication lifecycle.
+
+### People
+
+Presents authorised relationship contexts such as Principal, owner, resident, applicant, guest, buyer, provider, guarantor, payer, or contact.
+
+Internal employment and permissions remain in Organisation or Team & Access.
+
+### Clients & Mandates
+
+Owns Principal and client relationships, Management Mandates, Representation Mandates, scope, permitted actions, approval limits, commercial terms, evidence, and effective dates.
+
+A client is not always an owner. Representation is not management. A Listing does not prove authority.
+
+### Agreements
+
+Owns contractual occupancy and related Agreement lifecycle, including drafts, signatures, amendments, renewals, notices, exits, termination, deposit terms, and linked occupancy.
+
+Mandates remain separate.
+
+### Bookings & Stays
+
+Appears for hospitality capability and owns reservation, Booking, arrival, stay, departure, cancellation, and guest-issue workflow. Units remain Portfolio inventory; short-duration Offers and Listings remain in Listing Studio.
+
+### Maintenance
+
+Owns condition issues, exact physical scope, urgency, provider work, quote, approval, evidence, inspection, completion, dispute, and condition outcome.
+
+The same maintenance record may appear contextually from a Property or Resident request without being duplicated.
+
+### Communications
+
+Owns relationship-aware threads, messages, formal notices, delivery evidence, templates, and supported channels.
+
+The quick chat and full Communications page are two entrances into the same threads. A message does not silently confirm Payment, sign an Agreement, accept an Application, or change availability.
+
+### Workflows
+
+Owns repeatable automation definitions and run history. A workflow may prepare or route work, but a required human decision appears in Action Center.
+
+### Collections
+
+Owns Charges, due state, confirmed Payments, partial payment, overdue state, refund, deposit, and collection responsibility.
+
+### Reconciliation
+
+Owns the matching and exception workflow between payment signals and source obligations. Rules or intelligence may suggest a match; an authorised human or verified provider confirms uncertain truth.
+
+### Statements & Documents
+
+Generates and manages receipts, statements, reports, scheduled outputs, shared documents, and exports from authorised source records. It does not own Payment truth.
+
+### Funds & Settlement
+
+Shows operational balances, pending settlement, payouts, destinations, failures, fees, and settlement history where those capabilities are supported.
+
+It must not use “Wallet” as a catch-all for provider balance, resident funds, campaign budget, crypto, or settlement.
+
+### Pipeline
+
+Owns leads, enquiries, viewing requests, Applications, follow-up, negotiation, progression, responsible staff, source attribution, and human decision status.
+
+### Listing Studio
+
+Coordinates selected Property or Unit inventory, authority, Offer terms, media, readiness, approval, publication, and performance.
+
+It does not own physical asset truth, maintenance history, or Presence campaigns.
+
+### Presence
+
+Owns brand presentation, approved content, public profile, connected channels, campaigns, distribution, audience, lead attribution, and market-facing analytics.
+
+Paid visibility does not change verification, evidence, or Trust.
+
+### Activity & Proof
+
+Presents scoped events, audit, verification, corrections, disputes, and integrity evidence. It does not duplicate every operational catalogue.
+
+### Organisation
+
+Shows a staff member their current firm, colleagues, role, assignments, approval boundaries, policies, membership, and transition state.
+
+### Team & Access
+
+Owns firm memberships, invitations, roles, assignments, branches, access reviews, transitions, and former-member records.
+
+### Settings & Billing
+
+Owns Workspace configuration, plan, usage, billing, payout configuration, integrations, security, and developer access. Daily operational records remain in their source pages.
+
+## Canonical interconnections
+
+### Property to market
+
+```text
+Portfolio
+→ Clients & Mandates
+→ Listing Studio
+→ Action Center when approval is required
+→ Marketplace discovery
+→ Presence distribution
+```
+
+### Lead to occupancy
+
+```text
+Marketplace or Presence
+→ Pipeline
+→ Communications
+→ Action Center
+→ Agreement or Booking
+→ Collections
+→ Portfolio occupancy
+→ Activity & Proof
+```
+
+### Resident maintenance
+
+```text
+Resident request
+→ shared Communications thread
+→ Maintenance
+→ Action Center when approval is required
+→ completion and inspection
+→ Portfolio condition
+→ Resident confirmation or dispute
+```
+
+### AI-prepared work
+
+```text
+Leja Intelligence identifies a need
+→ Workflow prepares a draft or recommendation
+→ Action Center requests human review where required
+→ source page records the approved outcome
+→ Activity & Proof preserves attribution
+```
+
+## Core boundaries
+
+Workspace does not:
+
+- turn a Listing into the Property;
+- give one occupancy state to a multi-unit Property;
+- treat firm membership as universal authority;
+- hide a staff member's assigned professional work;
+- let a firm own a person's Personal RIN;
+- expose unrelated Unit, resident, client, or staff information;
+- allow AI or automation to decide consequential outcomes alone;
+- create separate inventories for homes, stays, hospitality rooms, venues, and commercial spaces;
+- turn every sidebar page into a separate source of truth.
+
+## What users should always understand
+
+Every Workspace experience should answer:
+
+- Which operating context am I in?
+- Which Property, Unit, client, mandate, assignment, or transaction am I acting under?
+- What is the current status?
+- What changed recently?
+- What needs my attention?
+- What can I do next?
+- Which action needs approval?
+- What happens after I act?
+- What evidence or outcome will remain?
+- What value is Leja creating for me or my firm?
