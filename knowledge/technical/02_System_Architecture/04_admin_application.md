@@ -1,0 +1,151 @@
+---
+title: "Admin Application Architecture"
+sidebarTitle: "Admin Application"
+---
+
+# Admin Application Architecture
+
+> **Product authority:**
+> - `.knowledge/product/00_Foundation/02_surface_model.md`
+> - `.knowledge/product/02_Trust_and_Safety/04_fraud_and_disputes.md`
+> - `.knowledge/product/07_Compliance_and_Consent/01_consent_and_data_rights.md`
+>
+> Admin implements internal support and review. It does not create a second product truth or a privileged path around domain rules.
+
+## Scope
+
+Leja Admin is a separate internal frontend over the same NestJS application core used by Workspace and Resident.
+
+It supports:
+
+- platform health and operational status;
+- identity and organisation review;
+- fraud and anomaly review;
+- dispute and correction handling;
+- payment and reconciliation exceptions;
+- consent, privacy, and user-rights operations;
+- partner and integration governance;
+- workflow and external-channel failure recovery;
+- integrity and anchoring reconciliation;
+- support and audit investigation.
+
+Admin is not marketed as a customer-facing surface.
+
+## Authentication and roles
+
+Admin users authenticate through the approved authentication foundation and receive explicit internal roles such as operations, technical support, compliance, finance review, or super administration.
+
+Admin role assignment is not available through Workspace or Resident self-service.
+
+Every Admin operation enforces:
+
+- authenticated internal actor;
+- assigned internal role;
+- named purpose;
+- exact record scope;
+- reason for access or intervention;
+- required dual or elevated approval;
+- source version and current state;
+- audit and evidence requirements.
+
+## No database bypass
+
+Admin does not edit authoritative tables directly.
+
+All interventions call the same application services and domain policies used by other entry points, with explicit privileged operations where needed.
+
+A privileged operation records:
+
+- actor;
+- reason;
+- source record and version;
+- previous state;
+- requested action;
+- resulting state;
+- approval or escalation;
+- audit and correction path.
+
+A support convenience is not sufficient reason to bypass invariants.
+
+## Platform health
+
+The Admin dashboard reads operational telemetry such as:
+
+- API latency and error rate;
+- worker and scheduler health;
+- queue backlog and dead letters;
+- database and object-storage health;
+- AI task latency, cost, and failure;
+- workflow-engine and external-channel failures;
+- payment-provider and reconciliation health;
+- webhook and callback failures;
+- integrity backlog and last successful anchor where enabled.
+
+These are operational projections, not domain truth.
+
+## Identity and organisation operations
+
+Admin may support duplicate identity resolution, verification review, organisation review, membership or invitation exceptions, and restricted recovery procedures.
+
+Admin does not create ownership, mandate, staff assignment, or Property authority merely because an internal actor can view the record.
+
+## Fraud, dispute, and correction
+
+AI or rules may surface candidates. An authorised reviewer records the decision.
+
+Resolution must preserve:
+
+- source evidence;
+- participant rights;
+- uncertainty;
+- related corrections;
+- resulting restrictions or release;
+- communication and notification duties;
+- appeal or further review where applicable.
+
+A fraud or dispute flag under investigation is not a final fact.
+
+## Payment and reconciliation operations
+
+Admin may inspect provider events, payment signals, allocations, reversals, duplicates, partials, chargebacks, and reconciliation cases.
+
+Resolution uses finance application services. Support tooling cannot directly edit balances, mark a Payment confirmed without evidence, or issue a receipt from unresolved value.
+
+## Workflow and integration operations
+
+Admin may inspect:
+
+- Leja workflow definition and run;
+- external orchestration run reference;
+- dispatch and callback evidence;
+- channel credential state;
+- publication or delivery result;
+- retry, cancellation, and dead-letter state.
+
+Admin may retry or terminate an approved external effect within policy. It cannot use n8n or another adapter to bypass Action Center, authority, source version, or idempotency checks.
+
+## AI and memory operations
+
+Admin access to prompts, evaluations, AI executions, memory entries, and retrieval indexes is purpose-limited.
+
+Support and compliance tools must distinguish:
+
+- source domain fact;
+- explicit user memory;
+- inferred preference;
+- firm memory;
+- session state;
+- derived retrieval index;
+- AI output or proposed action.
+
+Internal users cannot silently rewrite a person's memory or use private firm memory outside the approved purpose.
+
+## Break-glass access
+
+Any break-glass procedure must be separately approved, time-bound, strongly authenticated, narrowly scoped, visibly logged, and reviewed afterward.
+
+Break-glass access does not allow destructive correction of financial, evidence, identity, or consent history.
+
+## Implementation status
+
+Admin capabilities may be scaffolded before activation. Each capability must state its implementation and operational readiness, including owner, runbook, audit evidence, escalation, and rollback.
