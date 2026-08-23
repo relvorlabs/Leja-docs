@@ -1,0 +1,40 @@
+---
+title: "Integrity and Blockchain Entities"
+sidebarTitle: "Integrity Entities"
+---
+
+# Integrity and Blockchain Entities
+
+> **Product authority:**
+> - `.knowledge/product/00_Foundation/03_witnessing_model.md`
+> - `.knowledge/product/02_Trust_and_Safety/03_data_control_and_consent.md`
+>
+> This record implements independently checkable integrity without redefining witnessed truth or user rights.
+
+## Decision state
+
+The durable-intent and reconciliation boundary is approved. Specific persistence and public anchoring components must state their implementation status.
+
+## Outbox event
+
+An Outbox Event is committed in the same database transaction as the authoritative domain change. It carries the source reference, event type, versioned payload or digest, idempotency key, delivery status, attempts, and errors.
+
+Workers deliver outbox events to authorised consumers such as notifications, partner webhooks, usage accounting, or integrity publication. Consumer failure does not roll back the committed domain truth and remains visible for retry or operator resolution.
+
+## Integrity intent
+
+An Integrity Intent represents a requested publication or verification action. It records the source record, digest, target rail, signing authority, state, attempts, external reference, verification result, and reconciliation result.
+
+Submission success is not finality. The worker verifies the expected network, program or service, signer, payload reference, confirmation, and non-duplication before marking the intent reconciled.
+
+## Integrity proof
+
+An Integrity Proof connects a versioned source digest to independently checkable publication evidence. It may include an external transaction or transparency reference, publication time, verification method, and inclusion proof.
+
+Only opaque digests and non-sensitive references may be published publicly. Personal information, exact addresses, private evidence, and business records remain off-chain and outside public transparency systems.
+
+## Consent grant
+
+A Consent Grant records subject, recipient, purpose, permitted projection, effective period, assurance, revocation, and audit context. Public integrity evidence may prove that a particular consent artefact existed without exposing its private content.
+
+Revocation stops future access according to the product and legal basis. Public evidence does not override correction, privacy, retention, or restriction duties.

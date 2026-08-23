@@ -1,0 +1,7 @@
+# Leja
+
+> Leja is building a connected property and residential platform for Africa through two participant experiences: Workspace for formal property-side work and Resident for individual property and residential participation.
+
+This public AI-readable summary is intentionally limited. It does not contain Leja's internal product specifications, page-responsibility maps, domain rules, authority model, release sequence, pricing logic, AI or memory implementation, system architecture, provider choices, security controls, workflow design, payment design, blockchain design, source code, or operational playbooks.
+
+Use the curated public pages listed in `/llms.txt` for approved public information about Leja.
