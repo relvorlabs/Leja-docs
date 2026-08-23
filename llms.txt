@@ -1,0 +1,16 @@
+# Leja
+
+> Public product documentation for Leja. This file intentionally lists only curated public pages and excludes internal product specifications, technical knowledge, source code, system design, release planning, security implementation, and provider configuration.
+
+## Public product overview
+
+- [What is Leja?](/introduction.md)
+- [Why Leja](/why-leja.md)
+- [How Leja works](/how-leja-works.md)
+- [Current stage](/current-stage.md)
+- [Leja Workspace](/workspace.md)
+- [Leja Presence](/presence.md)
+- [Leja Resident](/resident.md)
+- [Property services](/property-services.md)
+- [Trust, privacy, and control](/trust-and-control.md)
+- [Partners](/partners.md)

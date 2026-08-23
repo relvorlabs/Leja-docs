@@ -1,0 +1,80 @@
+{
+  "$schema": "https://mintlify.com/schema.json",
+  "name": "Leja",
+  "description": "Public product documentation for Leja, a connected property and residential platform for Africa.",
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg",
+    "href": "https://leja.com.ng"
+  },
+  "favicon": "/favicon.svg",
+  "colors": {
+    "primary": "#C0563E",
+    "light": "#C97A5A",
+    "dark": "#8B3E1E",
+    "background": {
+      "light": "#f6f3ef",
+      "dark": "#15110d"
+    }
+  },
+  "topbarLinks": [
+    {
+      "name": "Workspace",
+      "url": "https://work.leja.com.ng"
+    },
+    {
+      "name": "Resident",
+      "url": "https://resident.leja.com.ng"
+    }
+  ],
+  "topbarCtaButton": {
+    "name": "Get Access",
+    "url": "https://leja.com.ng"
+  },
+  "navigation": [
+    {
+      "group": "Start here",
+      "pages": [
+        "introduction",
+        "why-leja",
+        "how-leja-works",
+        "current-stage"
+      ]
+    },
+    {
+      "group": "Workspace",
+      "pages": [
+        "workspace",
+        "presence"
+      ]
+    },
+    {
+      "group": "Resident",
+      "pages": [
+        "resident",
+        "property-services"
+      ]
+    },
+    {
+      "group": "Trust and control",
+      "pages": [
+        "trust-and-control"
+      ]
+    },
+    {
+      "group": "Partners",
+      "pages": [
+        "partners"
+      ]
+    }
+  ],
+  "footerSocials": {
+    "x": "https://x.com/leja"
+  },
+  "feedback": {
+    "thumbsRating": true
+  },
+  "search": {
+    "prompt": "Ask about Leja..."
+  }
+}
