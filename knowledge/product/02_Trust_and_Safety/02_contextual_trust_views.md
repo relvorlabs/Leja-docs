@@ -8,13 +8,21 @@ sidebarTitle: "The Trust Graph"
 
 The Property Domain Constitution governs physical hierarchy. The same evidence can produce different views by relationship, authority, purpose, and consent. A view never changes the underlying record.
 
+## Current scope
+
+This matrix defines permission and evidence boundaries, not a list of live interfaces or permission to collect every possible signal. Current professional work and Presence use the relevant views without requiring external clients or providers to subscribe. References to a resident, buyer, guest, or requester describe a real relationship and may apply to a supported external interaction.
+
+Resident is retired as a separate product. The former consumer Trust Fingerprint, residential-stability, payment-consistency, and market-seriousness dimensions are not part of the current professional scope. A record view must not reconstruct that retired profiling model under another name. Institutional access requires its own approved purpose, supported outputs, and release gate.
+
 ## Universal lens rules
 
 - Property, Unit, Offer, Listing, mandate, Agreement, Booking, and Payment are separate records.
 - Third parties receive qualified or derived signals unless raw evidence is explicitly required and consented.
 - Exact addresses, identities, ownership evidence, and financial details are not public merely because a Listing exists.
-- Workspace visibility is filtered by active mandate and Staff Assignment before role permissions are evaluated.
+- Workspace visibility follows the [authority and assignment filter](#mandate-and-assignment-filter) for the relevant operating context before role permissions are evaluated.
 - Every signal retains its source actor, physical scope, source record, outcome, and consent.
+- A professional claim, source document, participant confirmation, inspection, inference, and publication approval retain distinct labels.
+- Current authority and historical attribution remain distinct. Expiry, correction, or dispute qualifies the relevant view; an old result does not grant current authority.
 
 ## Resident or buyer viewing a principal
 
@@ -58,21 +66,23 @@ Previous resident or guest identities, exact private address before the correct 
 
 ## Principal or professional viewing an applicant
 
-With purpose-specific consent, may see identity verification, relevant Trust Fingerprint projection, Witness Depth, payment consistency where relevant, occupancy or stay stability, exit quality, disputes and resolution, document readiness, market seriousness, broad budget compatibility, and viewing reliability.
+May see the information needed for the current Application: identity assurance where required, the applicant's supplied requirements and budget, document completeness, agreed viewing arrangements, relevant terms, outstanding questions, and the status of an authorised decision. Each item retains its source and verification or dispute status.
+
+This does not authorise a residential-stability, payment-consistency, market-seriousness, affordability-stress, or other consumer reputation profile. Missing Leja history or an unanswered request is not a negative signal. Required information must have a proportionate purpose, appropriate notice and permission, and a route to correction.
 
 Must not see exact previous addresses, unrelated counterparties, unrestricted income or bank details, private searches, other applications, or records unrelated to the Offer.
 
-A professional can view only applicants inside an active Representation or Management Mandate and current Staff Assignment.
+A solo professional may view only applicants within an active Representation or Management Mandate that permits the action. A self-managing principal instead needs a verified Ownership Interest and explicit self-management context for that Property or Unit. Staff additionally need current firm membership and a Staff Assignment within the firm's valid authority. All access remains limited to the relevant Application and Offer, purpose, and permission.
 
 ## Institution viewing a person
 
-Access is named, purpose-specific, time-bound, logged, and revocable. Outputs may include identity confirmation, payment consistency, residential stability, trajectory, qualified affordability or stress signals, and federated-computation results.
+Institutional access is a separately gated possibility, not the ordinary access of a business buying Workspace. Any approved access must name the recipient, purpose, permitted output, evidence sources, expiry, logging, and applicable revocation path. No report, acceptance arrangement, consumer score, affordability inference, or federated-computation capability is established by this matrix.
 
 Raw records, Property addresses, counterparty identities, and unrelated activity do not cross by default.
 
 ## Service provider viewing a request
 
-Before mutual acceptance, may see service description, approximate location, physical scope class, urgency, budget band, relevant maintenance context, and a qualified requester service-behaviour summary.
+Before the relevant work is agreed, may see the service description, approximate location, physical scope, urgency, supplied budget where appropriate, relevant condition information, required approvals, and access constraints. These are facts or claims about the request, not a requester reputation score.
 
 After acceptance, may receive the exact location and contextual communication needed for the job. Unrelated resident, Property, and financial history remain hidden.
 
@@ -84,7 +94,9 @@ Must not see other guests, unrelated Units, staff private records, or internal o
 
 ## Hospitality operator viewing a guest
 
-With Booking-purpose consent, may see identity verification, relevant Trust Fingerprint projection, previous stay completion and resolution pattern, and voluntarily supplied accessibility needs.
+May see information needed to manage the current Booking: appropriate identity assurance, agreed dates and occupancy, supplied contact and arrival information, payment-record status, voluntarily supplied accessibility needs, and unresolved matters in that Booking. Health or accessibility information requires particularly narrow visibility and an appropriate basis.
+
+A guest reputation profile, stability score, unrelated stay history, or lack-of-history penalty is not part of this professional scope.
 
 Must not see unrelated residential, financial, search, service, or application records.
 
@@ -92,13 +104,15 @@ Must not see unrelated residential, financial, search, service, or application r
 
 Before Workspace access, Leja resolves:
 
-1. active ownership, Management Mandate, or Representation Mandate;
+1. the actor's applicable authority and relationship: a verified Ownership Interest with explicit self-management, a valid Management or Representation Mandate, or permitted participation in a specific service request or engagement;
 2. exact Property, Unit, Offer, or service scope;
-3. current Staff Assignment;
+3. for staff actions, current firm membership and Staff Assignment within the firm's valid authority;
 4. role and approval boundary;
 5. valid purpose-specific consent.
 
-Organisation membership alone does not grant access to every record.
+The [professional capability model](../03_Workspace/02_professional_capabilities.md#one-professional-capability-model) and [principal operating contexts](../03_Workspace/03_principal_and_owner_capabilities.md#self-managing-principal) define these authority rules. A recorded ownership claim does not establish a verified Ownership Interest or activate self-management. Organisation membership alone does not grant access to every record, and a Staff Assignment cannot expand the firm's authority.
+
+For service work, the [request-specific view](#service-provider-viewing-a-request) limits disclosure before agreement and during an accepted engagement. A request or job does not grant ownership, management authority, applicant access, or permission to enter a property. Required scope, spending, and access approvals still apply. An external provider's participation does not require a Workspace account or create one.
 
 ## Consent
 

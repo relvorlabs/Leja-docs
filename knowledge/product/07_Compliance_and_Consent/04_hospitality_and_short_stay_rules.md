@@ -115,7 +115,7 @@ An authorised person or verified payment result confirms uncertain financial tru
 
 A hospitality review attaches to the completed or resolved Booking and exact Unit.
 
-It may contribute to qualified Unit, Property, operator, guest, professional, or firm patterns without exposing unrelated history or contaminating sibling Units.
+It may contribute to qualified Unit, Property, operator, professional, or firm patterns without exposing unrelated history or contaminating sibling Units. Guest information remains limited to the relevant Booking and its correction or dispute purpose. Reviews must not create a cross-booking guest reputation profile.
 
 Review and dispute design includes:
 
@@ -140,7 +140,7 @@ Before activating hospitality or short-stay capability in a market or participan
 6. safety and condition requirements;
 7. privacy and location-disclosure controls;
 8. communication and support paths;
-9. payment and settlement capability actually implemented;
+9. the actual payment responsibility and evidence path, including how external payments are recorded; any offered processing, custody, or settlement function must be separately approved and implemented;
 10. internal operational owner, escalation, disable, and correction procedures.
 
 The gate is re-reviewed when the market, law, provider capability, product role, or risk changes.

@@ -21,6 +21,14 @@ Solo professionals and organisation staff perform the same core property work. T
 
 A professional’s ability to act comes from Ownership Interest, Management Mandate, Representation Mandate or Staff Assignment. Creating a Property record or Listing does not grant indefinite authority.
 
+## Useful work from existing relationships
+
+A professional starts with work they already have: a property instruction, an enquiry, a client relationship, an Agreement, a Booking, or a service request. Leja should make the current position, responsible person, required decision, next action, and outcome clearer. Qualified records support that work and its continuity.
+
+Clients, principals, occupants, applicants, guests, payers, and existing providers can remain external participants. Leja does not require a separate consumer or provider market, a Resident account, or a paid counterparty subscription for its first useful professional outcome. Required approvals, signatures, and verification still apply through a supported scoped process. An unanswered request remains pending; it does not become permission or confirmation.
+
+Existing websites, social campaigns, referrals, and useful business tools remain part of the professional's starting point. A shared link, a manually recorded enquiry, an import, and a supported integration are different capabilities. Leja must show the source and any manual follow-up or synchronization limit rather than imply every channel is connected.
+
 ---
 
 ## Core Physical Record Capabilities
@@ -106,7 +114,7 @@ An authorised professional may create an Offer defining:
 
 ### Listing Publication
 
-A Listing publishes an Offer to Leja Marketplace, private link, campaign or partner channel.
+A Listing publishes an Offer through an enabled private link, Presence page, campaign, or supported channel. Any broader discovery or partner distribution capability needs its own release and audience evidence; the professional workflow does not depend on a new marketplace gaining participants.
 
 Professionals may:
 
@@ -129,7 +137,7 @@ Professionals may manage:
 - viewing requests and schedules;
 - attendance and feedback;
 - Applications against an Offer;
-- consented applicant signals;
+- information and evidence required for the current Application, with appropriate permission;
 - document readiness;
 - human decisions;
 - Reservations and holding deposits;
@@ -138,7 +146,7 @@ Professionals may manage:
 
 An accepted Application and confirmed holding deposit may move the Offer to Under Offer and the target Unit to Reserved. Other Units remain unaffected.
 
-AI may rank and explain. An authorised human accepts or rejects.
+Optional, separately supported assistance may help organise documents or explain the current Application. It must not reintroduce retired consumer Trust Fingerprint dimensions or treat missing Leja history as adverse evidence. An authorised human accepts or rejects.
 
 ---
 
@@ -155,7 +163,7 @@ Professionals may prepare and manage:
 - entry and exit inspections;
 - deposit or security payment matching and exception handling.
 
-An Agreement must reference exact physical scope and parties. A signed Agreement moves only the relevant Unit or Units into the appropriate occupancy state.
+An Agreement must reference exact physical scope and parties. Draft, authorised signatures, effective Agreement, handover, and occupancy remain distinguishable. Signing does not by itself prove that occupancy has begun; a confirmed transition affects only the relevant Unit or Units and period.
 
 AI-generated or imported documents produce candidate records. They must not silently create Property, Unit, ownership, mandate or occupancy truth.
 
@@ -176,13 +184,15 @@ Professionals may create or manage authorised Charges for:
 
 ### Payment review
 
-Payment signals may come from gateway events, transfers, virtual accounts, cash acknowledgement or supplied evidence.
+Current work may use supplied transfer references, cash acknowledgements, or other external evidence. Gateway events or virtual-account results are available only through a separately implemented and approved provider capability.
 
 AI may structure evidence and suggest candidate Charges. A human or verified provider result confirms the Payment.
 
 ### Manual recording
 
 A professional may record an external or cash Payment against a specific Charge with amount, date, method, reference, evidence and notes.
+
+That entry retains its source and review status. Logging or matching the record does not mean Leja collected rent, held funds, operated escrow, or guaranteed settlement.
 
 ### Receipts and statements
 
@@ -211,6 +221,8 @@ Professionals may:
 - record inspection and condition outcomes;
 - manage disputes and corrections.
 
+The professional may coordinate an existing provider who does not subscribe to Leja. A service business may itself use Workspace to manage its own work. Provider claims of completion, inspection, requester acceptance, payment evidence, and dispute resolution are separate outcomes. Presence represents approved capabilities or qualified outcomes; it does not execute or confirm the job.
+
 A roof problem may be Building-scoped. A broken sink may be Room- and Unit-scoped. The system must not flatten both into a generic Property condition.
 
 ---
@@ -237,6 +249,8 @@ Organisation staff see their own assigned work. Supervisors see wider derived vi
 ---
 
 ## AI-Assisted Capabilities
+
+These are optional capabilities with their own evidence, cost, support, and release requirements. Ordinary professional work must remain useful without AI or completed witnessed history.
 
 AI may:
 

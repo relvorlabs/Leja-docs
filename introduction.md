@@ -1,43 +1,46 @@
 ---
 title: "What is Leja?"
-description: "A public overview of Leja, the people it serves, and the outcomes it is being built to improve."
+description: "How Leja connects properties, professional responsibility, work, and trustworthy outcomes."
 icon: "house"
 ---
 
-# Property work and residential life, connected
+# Connected property work for professionals
 
-Leja is building a connected property and residential platform for Africa.
+Leja is building software for the people and businesses responsible for property work, starting in Nigeria with a longer-term ambition across Africa.
 
-Today, important property activity is scattered across messages, spreadsheets, paper documents, bank references, listing channels, and individual memory. Professionals lose follow-up and continuity. Firms struggle to understand what is happening across their teams. Residents repeatedly explain the same history and often have weak records when something goes wrong.
+It connects a property, the people authorised to act, the work they are carrying out, and the decisions and outcomes that follow. A professional should be able to understand what is happening, what needs a decision, who is responsible, and what can be shared with a client or the market.
 
-Leja brings the people, work, communication, money-related context, and useful records around property into a clearer experience.
+This is the practical basis of Leja's trust infrastructure ambition: useful information and accountability should carry through property relationships, even when the responsible staff, manager, or service provider changes. The evidence should remain understandable, appropriately accessible, and open to correction.
 
-## Two connected experiences
+## One Leja product
 
-### Leja Workspace
+[Workspace](/workspace) is where professional work is coordinated. It serves independent professionals, firms and their staff, owners and principals operating property commercially, hospitality operators, and property service businesses.
 
-For independent property professionals, staff, firms, property owners, principals, and hospitality operators carrying out formal property work.
+[Presence](/presence) is the approved market-facing part of that same work. It helps a business describe its capabilities, present current opportunities, and share suitably supported examples. An enquiry can return to the responsible professional's follow-up in Workspace.
 
-### Leja Resident
+A professional can begin with existing properties, instructions, clients, staff, and providers. Useful work must not depend on recruiting a separate consumer audience or getting every counterparty to adopt or pay for Leja.
 
-For people participating as residents, property seekers, applicants, guests, buyers, service providers, requesters, payers, owners, or hosts.
+Resident is retired as a separate product and acquisition market. Clients, occupants, applicants, guests, payers, and requesters remain real participants with appropriate information, privacy, correction, and dispute rights. Their involvement in a transaction does not enrol them into a consumer product.
 
-The experiences connect where the participants are part of the same real activity, while each person sees only what is appropriate to their relationship and purpose.
+## What Leja is being built to improve
 
-## What Leja is trying to improve
+- Make the current property information, instruction, and responsible professional clear.
+- Progress opportunities, agreements, services, stays, and other work with visible decisions and next actions.
+- Coordinate owners, staff, and providers within their actual authority.
+- Keep communication, documents, obligations, and evidence connected to the work they concern.
+- Preserve continuity through handovers, changes, exceptions, and disputes.
+- Help professionals present accurate information through the channels where their audience already exists.
 
-- clearer responsibility around property work;
-- fewer lost conversations, payments, documents, and follow-ups;
-- better continuity when professionals or staff change;
-- easier participation for residents, applicants, guests, and service providers;
-- more useful records when people need to explain what happened;
-- safer sharing, correction, and dispute handling;
-- practical assistance without removing human control.
+For example, a firm could take an enquiry from its own website, connect it to the right property and current instruction, assign follow-up, coordinate the necessary decisions, and give the client an understandable account of progress. Leja's value would come from helping that work move forward. The resulting records would support the outcome and future continuity.
 
-## What this public documentation contains
+## Built around existing businesses
 
-These pages explain the product from the perspective of the people who may use, evaluate, fund, or partner with Leja.
+A business may already have a brand, website, social audience, referrals, and useful internal tools. Those are part of its starting point. Leja should help it evaluate and improve a defined piece of work while preserving its client relationships.
 
-They intentionally do not publish Leja's internal product specifications, data structures, operating rules, architecture, AI implementation, release sequencing, security design, provider choices, or engineering decisions.
+Sharing a link, entering information, importing records, connecting another system, and migrating a workflow are different capabilities. Their availability and limits must be stated clearly. A public page alone does not promise new customers, and a product description does not establish that Leja is superior to a business's current arrangement.
 
-Leja is under active development. Documented direction should not be read as a guarantee that every capability is already live.
+## What this documentation describes
+
+These pages explain Leja's product direction for people who may use, evaluate, fund, or partner with it. They describe intended experiences and boundaries, rather than internal specifications or engineering design.
+
+Leja is under active development. Documented capabilities and intended benefits are not claims of a complete live product or results already achieved. See [Current stage](/current-stage) for how to interpret that distinction.

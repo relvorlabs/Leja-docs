@@ -25,27 +25,29 @@ It is not a role, account, trust score, employer-owned profile, or public dossie
 
 A person must be able to understand that a Leja identity exists, claim it, review relevant history, challenge incorrect information, and control future sharing.
 
-Another participant may initiate a provisional person record when a real transaction requires it, but Leja must not activate a public profile, Trust Fingerprint, or third-party sharing without appropriate notice, verification, authority, and consent.
+Another participant may record a contact or initiate a provisional person record when a real transaction requires it. A contact is not automatically a verified Personal RIN, an authenticated account, or consent to publication or sharing. Linking an existing identity requires an appropriate basis and a correction path.
+
+Leja must not activate a public profile or third-party sharing without appropriate notice, verification, authority, and consent. The retired consumer Trust Fingerprint is not part of the current professional product.
 
 Verification may become stronger as better evidence is provided. The product promise is clear assurance and understandable status, not one permanently fixed verification method.
 
-## Resident tracks
+## Participation history
 
-One Personal RIN may accumulate three purpose-separated tracks:
+One Personal RIN may connect records from legitimate participation. These are scoped relationships and evidence, not separate identity products or a requirement to collect a person's complete history:
 
-### Residential Identity
+### Housing and stay relationships
 
 Agreements or bookings, occupancy, payments, deposits, maintenance, exits, disputes, and resolution.
 
-### Service Provider Identity
+### Professional service work
 
 Property-adjacent jobs, communication, completion evidence, repeat engagement, payment outcomes, and disputes.
 
-### Property Consumer Identity
+### Current enquiries and applications
 
-Search, viewing, applications, bookings, purchase enquiries, readiness, communication, and follow-through.
+Enquiries, viewing arrangements, Applications, Bookings, supplied documents, communication, and decisions within the relevant professional relationship. Recognising these records does not authorise tracking private searches or building a consumer reputation profile.
 
-The tracks may inform one another only where the purpose and consent allow it.
+Records may inform another context only where purpose, authority, and consent permit. Current provider work is operated in Workspace. Resident is retired as a separate product and acquisition market under the [professional scope decision](../00_Foundation/05_product_decision_register.md#workspace-first-scope). Preserving identity and attribution does not imply a future consumer application or require one for essential rights.
 
 ## Professional operating mode
 

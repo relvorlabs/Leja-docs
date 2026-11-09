@@ -1,39 +1,53 @@
 ---
 title: "How Leja works"
-description: "A high-level view of how people and property activity connect in Leja."
+description: "How existing professional work connects to property context, decisions, outcomes, and approved visibility."
 icon: "arrows-rotate"
 ---
 
-# A connected experience, not another pile of tools
+# From an existing instruction to a clear outcome
 
-Leja is designed around real property relationships and the outcomes people are trying to complete.
+Leja is designed around real property relationships and the work a professional needs to complete. Workspace coordinates that work; Presence presents approved information from the same experience.
 
-## 1. Start from the participant and their role
+## 1. Start from existing work and responsibility
 
-A person may be acting as a professional, firm staff member, owner, resident, applicant, guest, provider, requester, or another legitimate participant.
+An independent professional, firm, commercially active owner, hospitality operator, or service business may start with a current opportunity, client instruction, enquiry, or job.
 
-Leja presents the actions and information relevant to that role and current relationship.
+The professional identifies the relevant people, their responsibilities, and the basis on which they may act. A contact or uploaded document does not by itself prove ownership, authority, or another person's agreement.
 
-## 2. Keep the property context clear
+Clients, occupants, applicants, guests, payers, and providers can remain external participants. Useful professional work must not require them to subscribe or create a Resident account.
 
-Work and participation are connected to the relevant property or independently usable space, rather than being left as an unstructured message or generic task.
+## 2. Keep the property and current information clear
 
-## 3. Coordinate the activity
+The work relates to the appropriate property, independently usable space, or service scope. Availability, agreed terms, responsible people, and changes need to remain understandable within that context.
 
-Depending on the situation, Leja may help participants manage opportunities, communication, applications, agreements, stays, payments, maintenance, services, or team responsibilities.
+Information brought from an existing website, conversation, document, or system keeps its source and status. Importing or recording it does not automatically verify it or keep the external source synchronised.
 
-## 4. Keep important outcomes understandable
+## 3. Coordinate decisions and action
 
-Leja distinguishes between something that was requested, something still in progress, something confirmed, and something disputed or corrected.
+Workspace may help the professional progress opportunities, applications, agreements, operator-managed stays, services, communication, obligations, and team responsibilities.
 
-A message or draft does not silently become a confirmed outcome.
+For example, a firm could connect an enquiry from its own campaign to an authorised opportunity, assign follow-up, arrange a viewing, prepare the relevant agreement, and track what remains outstanding. A service business could use its existing client relationship to agree scope, obtain necessary approval, coordinate delivery, and resolve an unfinished item.
 
-## 5. Preserve useful continuity
+The intended result is clear responsibility and progress. The required approval, signature, inspection, or other consequential decision retains its own status. If someone has not responded, Leja should show what is waiting and what can still be done legitimately.
 
-When legitimate activity is completed, the relevant participants can retain the records and proof appropriate to them.
+## 4. Explain the outcome and its evidence
 
-That continuity can help professionals demonstrate work, firms retain operational history, and individuals understand their own residential or property participation.
+Leja distinguishes a request, a professional's statement, supplied evidence, an appropriate confirmation, and a disputed or corrected outcome.
 
-## Human control remains central
+A draft agreement does not mean every party signed it. A completion claim does not mean the requester accepted the work. An imported payment reference does not prove settlement. Where a confirmation is required, the supported process must preserve its source and scope without depending on a consumer application. Silence does not become acceptance.
 
-Leja may assist with preparation, explanation, summaries, and suggested next actions. Decisions that materially affect another person remain subject to the appropriate human authority and review.
+External payment logging and reconciliation can support the work. They do not mean Leja collected rent, held funds, or operated escrow.
+
+## 5. Share appropriately and continue the relationship
+
+The professional can give the relevant client an understandable account of progress and retain the history needed for follow-up or handover. Private information stays within its permitted relationship.
+
+Through Presence, they may also approve a capability page, authorised opportunity, or suitably supported work example for an existing website, proposal, or campaign. Publishing is a choice, not a requirement for completing private work. An enquiry can return to the responsible professional in Workspace.
+
+A new professional does not need completed history to describe a legitimate capability honestly. Later evidence can support more specific claims without becoming a public personal-history score.
+
+## Human control and current stage
+
+Optional assistance may help prepare, explain, summarise, and suggest next actions. Appropriate people remain responsible for consequential decisions and publication.
+
+These are product requirements under development. Each released capability needs a usable path through ordinary work, changes, failure, correction, and support. See [Current stage](/current-stage) and [Trust, privacy, and control](/trust-and-control).
