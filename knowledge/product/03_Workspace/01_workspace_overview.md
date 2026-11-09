@@ -59,7 +59,7 @@ Hospitality operators manage bookable Units, reservations, stays, guests, cleani
 
 ### Property service professionals
 
-Providers who use Workspace organise enquiries, quotes, assigned jobs, work evidence, payment references, follow-up, and repeat work in their authorised professional context. They describe their services and publish eligible outcomes through Presence. A customer may also coordinate an existing external provider without requiring that provider to subscribe or activate a Leja account. Service delivery and market representation are connected capabilities within Leja; a separate Resident provider identity or open provider marketplace is not required. See [professional service capabilities](02_professional_capabilities.md#maintenance-inspection-and-service-work).
+Providers who use Workspace organise enquiries, quotes, assigned jobs, work evidence, payment references, follow-up, and repeat work in their authorised professional context. They describe their services and publish eligible outcomes through Presence. A customer may also coordinate an existing external provider without requiring that provider to subscribe or activate a Leja account. Service delivery and market representation are connected capabilities within Leja; a separate Resident provider identity or open provider marketplace is not required. See [Service Delivery in Workspace](07_service_delivery.md) for the detailed request, authority, quote, assignment, delivery, acceptance, evidence, payment, and dispute lifecycle.
 
 ## One active professional operating context
 
@@ -281,7 +281,7 @@ Professional-created job or external requester contact
 → scoped requester acceptance or dispute where applicable
 ```
 
-The professional can track and follow up the work before a requester responds and can work with a provider who remains external to Leja. Provider-reported completion, inspection, requester acceptance, payment, and dispute remain separate facts. Required acceptance stays pending when missing; no response does not confirm satisfaction. A participant's limited response must not unlock unrelated property, client, or firm records.
+The professional can track and follow up the work before a requester responds and can work with a provider who remains external to Leja. Provider-reported completion, inspection, requester acceptance, payment, and dispute remain separate facts. Required acceptance stays pending when missing; no response does not confirm satisfaction. A participant's limited response must not unlock unrelated property, client, or firm records. The [service response and recovery rules](07_service_delivery.md#5-obtain-required-decisions-and-offer-scoped-confirmation-or-challenge) govern offered external routes, including failed delivery, expired access, and superseded terms.
 
 ### Work to visibility to follow-up
 

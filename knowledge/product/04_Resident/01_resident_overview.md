@@ -31,7 +31,7 @@ Information, privacy, consent, correction, challenge, and support rights remain 
 
 ## Active owners and implementation boundary
 
-- Professional and provider work: [Workspace capabilities](../03_Workspace/02_professional_capabilities.md).
+- Professional work: [Workspace capabilities](../03_Workspace/02_professional_capabilities.md). Provider jobs and coordination of external providers: [Service Delivery in Workspace](../03_Workspace/07_service_delivery.md).
 - Operator-managed Bookings and stays: [hospitality operations](../05_Hospitality/01_hospitality_operations.md).
 - Property, Unit, Offer, Agreement, Booking, and occupancy meaning: [Property Domain Constitution](../00_Foundation/06_property_domain_constitution.md).
 - External communication and its limits: [Communications](../08_Communication/01_communication_and_reviews.md).

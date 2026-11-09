@@ -11,7 +11,7 @@ Resident subscriptions, Resident Pro, consumer AI bundles, personal monitoring, 
 
 ## Current paid value is professional
 
-[Professional plans and tools](../06_Revenue_and_Pricing/02_workspace_and_resident_plans.md) owns the current packaging direction. A provider may use Workspace for their business and Presence to represent permitted capabilities and outcomes. A firm may pay for appropriate operating capacity, team coordination, reporting, or support as those capabilities become available.
+[Professional plans and tools](../06_Revenue_and_Pricing/02_workspace_and_resident_plans.md) defines the current packaging direction. A provider may use [Service Delivery in Workspace](../03_Workspace/07_service_delivery.md) for their business and Presence to represent permitted capabilities and outcomes. A firm may pay for appropriate operating capacity, team coordination, reporting, or support as those capabilities become available.
 
 A professional's client, occupant, applicant, guest, payer, or existing provider must not need a paid consumer plan to participate in the relevant work. Pricing must not turn non-response or lack of a subscription into an adverse signal.
 

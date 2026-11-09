@@ -96,7 +96,7 @@ Service delivery and service-provider visibility are connected capabilities with
 
 Where requester confirmation is sought, a purpose-limited external response is a design requirement, not a promise that a particular channel already exists. No reply remains unconfirmed. Real approval, identity assurance, and acceptance requirements still apply; the professional can manage outstanding work without manufacturing the missing evidence.
 
-Cross-references: [Workspace overview](01_workspace_overview.md#canonical-interconnections), [professional service capabilities](02_professional_capabilities.md#maintenance-inspection-and-service-work), [payment responsibility](../07_Compliance_and_Consent/02_payment_responsibility.md), and [data control](../02_Trust_and_Safety/03_data_control_and_consent.md).
+Cross-references: [Workspace overview](01_workspace_overview.md#canonical-interconnections), [Service Delivery in Workspace](07_service_delivery.md), [payment responsibility](../07_Compliance_and_Consent/02_payment_responsibility.md), and [data control](../02_Trust_and_Safety/03_data_control_and_consent.md).
 
 ---
 

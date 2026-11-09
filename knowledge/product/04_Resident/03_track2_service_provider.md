@@ -7,9 +7,9 @@ sidebarTitle: "Service Provider Ownership"
 
 ## Status: RETIRED Resident track; ACTIVE professional ownership
 
-The former placement of Service Provider Identity inside Resident is retired. Property service businesses and independent providers use Workspace to organise professional work, with Presence for approved representation and follow-up. See [professional capabilities](../03_Workspace/02_professional_capabilities.md) and [Presence](../03_Workspace/06_presence.md).
+The former placement of Service Provider Identity inside Resident is retired. Property service businesses and independent providers use Workspace to organise professional work, with Presence for approved representation and follow-up. See [Service Delivery in Workspace](../03_Workspace/07_service_delivery.md) for the canonical lifecycle and [Presence](../03_Workspace/06_presence.md) for approved representation.
 
-This file preserves the ownership correction. It is not a consumer-product specification or a separate source of truth for service delivery. Workspace owns the professional capabilities and their lifecycle; this historical path does not define a parallel provider product.
+This file preserves the ownership correction. It is not a consumer-product specification or a separate source of truth for service delivery. The Workspace specification owns categories, requests, quotes, assignment, evidence, acceptance, payment records, disputes, repeat work, and external response recovery. This historical path does not define a parallel provider product or a future Resident return.
 
 ## Work and market representation
 

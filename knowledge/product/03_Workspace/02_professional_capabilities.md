@@ -4,9 +4,14 @@ sidebarTitle: "For Professionals"
 ---
 
 # Professional Capabilities in Workspace
+
 ## Solo professionals and organisation staff
 
-Read the Property Domain Constitution before this file.
+## Status: ACTIVE product scope; availability must be verified separately
+
+Read the [Property Domain Constitution](../00_Foundation/06_property_domain_constitution.md) before this file.
+
+The current professional workflows must work without Resident accounts, sessions, or activation. People may participate as external clients, occupants, applicants, guests, payers, requesters, or providers without being enrolled in a Resident product. Their actual agreement, authority, evidence, and data rights still matter.
 
 ---
 
@@ -224,6 +229,25 @@ Professionals may:
 The professional may coordinate an existing provider who does not subscribe to Leja. A service business may itself use Workspace to manage its own work. Provider claims of completion, inspection, requester acceptance, payment evidence, and dispute resolution are separate outcomes. Presence represents approved capabilities or qualified outcomes; it does not execute or confirm the job.
 
 A roof problem may be Building-scoped. A broken sink may be Room- and Unit-scoped. The system must not flatten both into a generic Property condition.
+
+[Service Delivery in Workspace](07_service_delivery.md) owns the detailed request, authority, quote, assignment, delivery, inspection, acceptance, evidence, payment, and dispute lifecycle. Offered external response routes must meet its scope, assurance, support, and recovery requirements.
+
+### Service Provider Capability
+
+Property service businesses and independent providers use Workspace for enquiries, quotes, jobs, schedules, evidence, payment records, and follow-up. They follow the same solo or staff operating-context rule as other professionals. A service category is a capability of the professional identity, not another account or a Resident track. An authorised property professional may instead coordinate an existing provider who remains external.
+
+The [canonical service-delivery specification](07_service_delivery.md) defines the complete flow and its boundaries:
+
+1. Record the existing request, source, physical scope, responsible people, and who can approve the work, cost, access, and outcome.
+2. Prepare terms, obtain required approvals, assign responsibility, and retain the approved version when changes are proposed.
+3. Record progress, completion claims, inspection, and unresolved work with the actual source and scope.
+4. Obtain any required acceptance and offer appropriate corroboration, correction, or challenge through a supported scoped route. Optional corroboration does not replace contractual acceptance; lack of a response leaves the relevant decision or claim pending.
+5. Manage payment evidence, exceptions, remedies, and repeat jobs. Preserve a useful private client output or handover without creating a consumer reputation record.
+6. If the professional chooses to publish, use [Presence](06_presence.md) for approved service descriptions and eligible, accurately qualified outcomes. Publication permission does not upgrade the evidence or replace permission to use another person's information.
+
+Either professional route must be useful without a second subscription, a new marketplace, AI, or publication. A new provider can describe services before having confirmed job history. Claims of completion, competence, payment, or satisfaction require the corresponding evidence and retain later qualifications or corrections.
+
+This is current product scope under the [professional scope decision](../00_Foundation/05_product_decision_register.md#workspace-first-scope). It does not assert that every workflow or external response channel is already implemented.
 
 ---
 

@@ -65,11 +65,11 @@ Read `01_product_constitution.md`, `04_strategic_thesis.md`, and `02_surface_mod
 
 ### Understand Workspace
 
-Read `../03_Workspace/01_workspace_overview.md`, then the exact persona or capability record.
+Read `../03_Workspace/01_workspace_overview.md`, then the exact persona or capability record. [Service Delivery in Workspace](../03_Workspace/07_service_delivery.md) owns the detailed lifecycle for a service business doing the work or a professional coordinating an existing provider.
 
 ### Understand the retired Resident boundary
 
-Read [Resident overview](../04_Resident/01_resident_overview.md) to understand what was retired and which participant protections remain. Retired references do not create a consumer roadmap. Property service providers use the [professional capabilities](../03_Workspace/02_professional_capabilities.md) in Workspace.
+Read [Resident overview](../04_Resident/01_resident_overview.md) to understand what was retired and which participant protections remain. Retired references do not create a consumer roadmap. Property service providers use [Service Delivery in Workspace](../03_Workspace/07_service_delivery.md); the retired path is not a parallel provider specification.
 
 ### Understand commercial and funding claims
 
