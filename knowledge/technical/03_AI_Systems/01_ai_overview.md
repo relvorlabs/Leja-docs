@@ -5,10 +5,13 @@ sidebarTitle: "Overview"
 
 # Leja Intelligence Architecture
 
+**Current delivery scope:** Optional assistance for Workspace and governed internal operations, including approved Presence assistance. Resident-specific assistance is retired with no assumed return. These are design and governance requirements, not proof that the model gateway, memory service, or every task is implemented; consult the [source audit](../00_Foundation/03_implementation_status.md).
+
 > **Product authority:**
-> - `.knowledge/product/03_Workspace/05_workspace_intelligence.md`
-> - `.knowledge/product/04_Resident/06_resident_intelligence.md`
-> - `.knowledge/product/07_Compliance_and_Consent/05_ai_decision_limits.md`
+> - [05 workspace intelligence](../../product/03_Workspace/05_workspace_intelligence.md)
+> - [Resident intelligence retirement boundary](../../product/04_Resident/06_resident_intelligence.md)
+> - [05 ai decision limits](../../product/07_Compliance_and_Consent/05_ai_decision_limits.md)
+> - [Purpose-limited evidence views](../../product/02_Trust_and_Safety/02_contextual_trust_views.md)
 >
 > This record explains how AI implements those product promises. It does not create a separate AI product universe.
 
@@ -20,6 +23,8 @@ It may interpret, extract, summarise, draft, classify, rank for review, identify
 
 It does not own Property, authority, Agreement, Booking, occupancy, Payment, consent, dispute, approval, or witnessed-event truth.
 
+Supported professional work remains useful without AI, publication, matching or another market's enrolment. A provider with an existing external client and a coordinator with an existing external provider follow the same [service contract](../../product/03_Workspace/07_service_delivery.md). Optional assistance cannot replace a required approval, signature, acceptance or qualified confirmation, and cannot make those actions appear complete when they are pending.
+
 ## ModelGateway
 
 Every production model call passes through the AI module's ModelGateway.
@@ -27,7 +32,7 @@ Every production model call passes through the AI module's ModelGateway.
 Callers submit a registered task with:
 
 - actor or service identity;
-- Workspace, Resident, Admin, or system context;
+- Workspace, Admin, or an approved system context, excluding retired consumer tasks;
 - source record references and versions;
 - purpose and permitted data scope;
 - requested output type;
@@ -126,7 +131,7 @@ AI context is assembled from distinct classes:
 
 ### Deterministic current context
 
-Active surface, operating mode, Workspace or Resident context, selected record, route, filters, assignment, and current task.
+Active professional or internal context, operating mode, selected record, route, filters, assignment, and current task. Sharing a person identity across legitimate roles does not grant access to all of that person's records or to a retired consumer-assistant context.
 
 This is constructed from application state, not inferred by a model.
 
@@ -140,7 +145,7 @@ User-supplied preferences such as explanation style, notification preference, re
 
 ### Inferred preference
 
-A candidate pattern supported by evidence count, source, confidence, decay, effective period, and expiry. Sensitive or consequential inferences require stronger controls or confirmation.
+A candidate professional working preference supported by evidence count, source, confidence, decay, effective period, and expiry. Sensitive or consequential inferences require stronger controls or confirmation. Preference inference does not authorise housing-history analysis, requester or guest reputation, or the retired consumer Trust Fingerprint under another name.
 
 ### Solo or firm Workspace memory
 
@@ -151,6 +156,8 @@ Firm memory remains with the firm and is inaccessible after membership or assign
 ### Episodic memory
 
 Qualified summaries of prior situations linked to source records, such as a repeated reconciliation issue or campaign outcome.
+
+Memory and retrieved summaries preserve the permitted subject, current purpose, source qualifications and correction state. A professional's lawful work history is different from a consumer's cross-case profile. Corrections, disputes and access changes qualify affected outputs and Leja-controlled publications; no universal recall of external copies is implied.
 
 ### Domain truth
 
@@ -212,7 +219,7 @@ This keeps provider access, prompt policy, cost, memory, safety, and evaluation 
 Every execution records:
 
 - request and correlation identifiers;
-- actor, Workspace or Resident context;
+- actor and approved professional or internal context;
 - feature and registered task;
 - workflow or source references;
 - provider and model;
@@ -226,6 +233,8 @@ Every execution records:
 Budgets apply by user, Workspace, firm, feature, task, workflow, and time period.
 
 When budget or capacity is constrained, the system may use cached stable context, a cheaper permitted model, fewer variants, asynchronous processing, deterministic fallback, explicit user confirmation, or termination of the run.
+
+The supported manual or deterministic source workflow remains available when a model times out, is disabled or exhausts its budget. Its required human decisions remain pending until actually made; a fallback cannot invent a successful model result or confirmation.
 
 Provider cost and customer charge remain separate.
 

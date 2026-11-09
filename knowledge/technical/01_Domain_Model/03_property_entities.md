@@ -6,13 +6,13 @@ sidebarTitle: "Property Domain Entities"
 # Property Domain Entities
 
 > **Product authority:**
-> - `.knowledge/product/00_Foundation/01_product_constitution.md`
-> - `.knowledge/product/00_Foundation/06_property_domain_constitution.md`
+> - [01 product constitution](../../product/00_Foundation/01_product_constitution.md)
+> - [06 property domain constitution](../../product/00_Foundation/06_property_domain_constitution.md)
 >
 > This technical record implements those product truths. Product meaning, user rights, audiences, and priority remain owned by product knowledge.
 ## Physical truth, rights, commercial activity, occupancy, records, and projections
 
-Conceptual domain model only. Persistence lives in `backend/prisma`. The Property Domain Constitution is authoritative.
+Target domain model only. The canonical application schema is `packages/shared-types/prisma/schema.prisma`; property and business-domain models are absent from the [audited snapshot](../00_Foundation/03_implementation_status.md). The Property Domain Constitution is authoritative. Occupants, applicants, guests, and counterparties can be represented through appropriately scoped participation/contact records without Resident enrolment. Contact information is not proof of identity or authority.
 
 ## Physical truth
 
@@ -63,13 +63,13 @@ A Listing selects media but does not own the source record.
 
 ### Ownership Interest
 
-Time-bound relationship between a Personal RIN or BRN and a Property or Unit scope. Supports co-ownership, corporate ownership, unit ownership, ownership shares, and transfers.
+Time-bound relationship between a person or organisation and a Property or Unit scope. Supports co-ownership, corporate ownership, unit ownership, ownership shares, and transfers. Use a verified Personal RIN or BRN where established, or an attributed scoped external-party reference with its source, evidence and actual assurance. Recording a claim or identifier does not prove title. Later verified association follows [Identity Entities](02_identity_entities.md#external-participant-references), preserving provenance and reviewable correction without manufacturing an account or identity.
 
 ### Management Mandate
 
-Time-bound grant of authority from a principal to a Workspace actor. Scope may be Property, Building, selected Units, or named services.
+Time-bound grant of authority from a principal to a Workspace actor. Scope may be Property, Building, selected Units, or named services. The principal may remain an external person or organisation; management and representation mandates use the same source-aware party references without treating contact entry or identity association as proof of granting authority.
 
-A mandate records authority for management, collection, maintenance, resident administration, sourcing, listing, hospitality, sales, or reporting.
+A mandate records authority for management, collection, maintenance, occupant coordination, sourcing, listing, hospitality, sales, or reporting. Recording an instruction retains its source and evidence; it does not prove title or expand an approver's authority. Expiry, withdrawal and changed limits qualify further actions without rewriting earlier attribution.
 
 ### Representation Mandate
 
@@ -103,15 +103,15 @@ Time-based availability for Units used by stays, hotels, venues, and other booka
 
 A time-bounded relationship between a person or organisation and a Unit. It records occupancy type, dates, state, and source Agreement or Booking.
 
-`Resident` is a product audience and person context, not the occupancy row itself.
+The retired Resident product is not the occupancy relationship. The audited application's `Resident` Prisma model is an activation record, not the target Occupancy entity; an occupant does not need that activation record for a professional to manage a valid relationship or exercise relevant rights.
 
 ### Agreement
 
-A tenancy, lease, licence, management, sale, or other formal agreement. It references the exact Property or Unit scope, parties, governing location, terms, documents, signing evidence, status, and witnessed events.
+A tenancy, lease, licence, management, sale, or other formal agreement. It references the exact Property or Unit scope, parties, governing location, versioned terms, documents, signing evidence, status, and any qualified witnessed events. A prepared or sent document is not a signature; missing required review, authority or signature remains pending.
 
 ### Application
 
-A person's request to proceed under an Offer. It references Offer, Listing source, target Unit or Property, consent, document readiness, derived signals, decision, and timestamps.
+A person's request to proceed under an Offer. It references Offer, Listing source, target Unit or Property, consent, document readiness, permitted current-Application evidence, decision, and timestamps. Optional assistance may explain that evidence under [Workspace Intelligence](../../product/03_Workspace/05_workspace_intelligence.md); it cannot reconstruct retired consumer reputation from unrelated history. Missing Leja history or an account is not adverse evidence. An authorised human owns acceptance or rejection.
 
 ### Reservation
 
@@ -133,7 +133,7 @@ Condition assessment scoped to Property, Building, Unit, Room, or shared area. I
 
 ### Maintenance Event
 
-Issue and resolution record at the most precise physical scope. Child events can be aggregated to Property history without contaminating sibling Units.
+Issue and resolution record at the most precise physical scope. Child events can be aggregated to Property history without contaminating sibling Units. A reported repair, inspection, acceptance and resulting condition change remain distinguishable. Service completion alone does not change Unit availability, Occupancy or Booking state; those owners validate their own transition and evidence under the [service contract](06_service_participation_entities.md).
 
 ### Cleaning Event
 
@@ -141,7 +141,7 @@ Operational record for hospitality or managed facilities, scoped to a Unit, Room
 
 ### Dispute
 
-Dispute links parties, source Agreement, Booking, Payment, mandate, or service record and the applicable physical scope. Outcomes remain permanent and feed qualified trust signals.
+Dispute links parties, source Agreement, Booking, Payment, mandate, or service record and the applicable physical scope. Preserve allegations, evidence, notices, decisions, remedies, appeals and linked corrections under the applicable retention policy. Relevant professional or current-case views show the actual status; an allegation is not a finding, and a resolved case is not proof that remedial work or a refund occurred. A dispute must not become a hidden consumer reputation label.
 
 ## Status ownership
 
@@ -177,7 +177,7 @@ Saved or computed collection of Properties, Units, mandates, ownership interests
 
 ### Marketplace result
 
-Read model over active Offers and published Listings. Families such as Homes, Stays, Commercial, Events, and Land are presentation filters, not domain entities.
+Read model over permitted active Offers and published Listings when that discovery capability is supported. Families such as Homes, Stays, Commercial, Events, and Land are presentation filters, not domain entities or promises of a consumer product. Existing-channel enquiries and professional work do not depend on launching a marketplace or recruiting its audience.
 
 ### Overview and reports
 
@@ -185,7 +185,7 @@ Read models derived from source records. Every aggregate declares its scope, per
 
 ### Presence profile
 
-Public or consented projection of professional identity, active mandates, represented property classes, witnessed outcomes, response behaviour, and Listings. It cannot exaggerate mandate scope.
+Public or consented projection of professional identity, described capabilities, active mandates, represented property classes, eligible work outcomes and Listings. A truthful capability statement does not need a prior witnessed history. Claims retain source, evidence class, actual contribution, period, scope, permission and dispute/correction status under [Presence](../../product/03_Workspace/06_presence.md). Publication cannot exaggerate authority, transform a coordinator into the person who performed work, or upgrade a reported outcome into witnessed truth.
 
 ## Invariants
 
@@ -196,5 +196,5 @@ Public or consented projection of professional identity, active mandates, repres
 - Listing and Portfolio do not own physical records.
 - Media remains attached to physical scope.
 - All events preserve the most precise applicable scope.
-- Workspace access requires mandate and assignment authority.
+- Workspace access follows valid ownership or mandate authority and assignment where applicable.
 - UI category names cannot become persistence entities without a domain reason.
