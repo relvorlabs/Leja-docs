@@ -4,7 +4,7 @@
 
 ## Purpose
 
-This document defines the shared meaning of Property, Unit, physical composition, authority, commercial activity, occupancy, transactions, evidence, and presentation across Workspace, Resident, hospitality, services, payments, trust, and partner access.
+This document defines the shared meaning of Property, Unit, physical composition, authority, commercial activity, occupancy, transactions, evidence, and presentation across Workspace, its Presence projection, hospitality, services, payment records, trust, and permitted partner access. A possible future Resident view must reuse these meanings; it is not a prerequisite for the current professional workflow.
 
 Screens, sidebars, marketplace categories, current code, fixtures, and reports must follow this model. They do not redefine it.
 

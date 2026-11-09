@@ -1,6 +1,8 @@
 # Leja
 
-> Leja is building a connected property and residential platform for Africa through two participant experiences: Workspace for formal property-side work and Resident for individual property and residential participation.
+> Leja is one product for professional property work in Africa. Workspace supports independent professionals, firms, owners, hospitality operators, and property service providers. Presence is the market-facing publishing capability of that same product. Current workflows must deliver useful value without Resident accounts; Resident is deferred.
+
+Leja is under active development. Operational entries, external evidence, confirmations, and disputes must remain distinguishable. Payment logging is not a claim that Leja collects or holds rent, and publication does not guarantee third-party acceptance of a record.
 
 This public AI-readable summary is intentionally limited. It does not contain Leja's internal product specifications, page-responsibility maps, domain rules, authority model, release sequence, pricing logic, AI or memory implementation, system architecture, provider choices, security controls, workflow design, payment design, blockchain design, source code, or operational playbooks.
 

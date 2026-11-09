@@ -1,29 +1,37 @@
 ---
 title: "Property services"
-description: "How Leja can help people request property-related work and help providers build credible work history."
+description: "How professionals organise property-service work in Leja and publish approved service information through Presence."
 icon: "screwdriver-wrench"
 ---
 
-# Property-related services with clearer context
+# Manage property-service work in Leja
 
-Leja is being built to connect people who need work carried out around a property with providers able to perform it.
+Property-service providers and the professionals coordinating their work are part of Leja's current product direction. This includes work such as maintenance, repairs, cleaning, utilities, inspections, media, moving, and installation.
 
-This may include maintenance, repairs, cleaning, utilities, inspections, media, moving, installation, and other property-related services as the product develops.
+Providers use [Workspace](/workspace) to organise the work. [Presence](/presence) helps them describe their services and publish approved, appropriately supported outcomes. These are connected capabilities of one Leja product.
 
-## For requesters
+## Useful without a requester account
 
-A requester should be able to describe the need, communicate with the provider, understand agreed work and cost, follow progress, and retain the relevant outcome.
+A provider should be able to organise an enquiry, prepare a quote, schedule work, record agreed changes, retain completion evidence, follow payment obligations, and manage repeat work when the requester communicates outside Leja.
 
-## For providers
+A firm, owner, or hospitality operator should be able to coordinate providers and follow the work they are authorised to oversee. The requester does not need a Resident account for these professional workflows to be useful. Resident remains deferred.
 
-A provider should be able to understand the job, manage communication, show completion, receive payment-related confirmation where supported, and build a credible history from legitimate work.
+## Clear scope and honest outcomes
 
-## Fair participation
+The record should identify the agreed job, the relevant property or space, who acted, and the evidence behind the outcome. A provider reporting completion is different from a requester confirming it. Neither automatically proves payment or customer satisfaction.
 
-A new provider or requester should not be treated as untrustworthy merely because Leja has little history about them.
+Where a response route is supported, a requester should be able to confirm the stated work, explain a partial outcome, disagree, or seek a correction without joining a Resident product. No response leaves the claim unconfirmed.
 
-Private residential, financial, and property information remains limited to what the service relationship genuinely requires.
+Payment records can help professionals follow amounts due and reconcile external payments. This does not mean Leja holds the parties' money or guarantees that they will pay.
+
+## Build visibility without inventing history
+
+A new provider can describe their services and areas served before they have a long work history. Presence must distinguish that description from confirmed qualifications and evidenced outcomes. Paid promotion does not turn a claim into verification.
+
+When work supports a public story, the professional reviews it before publication. Exact home addresses, private client details, payment information, and messages remain protected. A correction or dispute must affect how the related claim is presented.
 
 ## Current direction
 
-Property services are an active product direction. Categories, market coverage, payments, and operational workflows will be introduced only when they are ready and supportable.
+The focus is professional service delivery within Leja. A separate consumer service-shopping experience is not required for this scope.
+
+Leja is under active development. Categories, market coverage, requester response channels, and other workflows will be introduced only when they are ready and supportable. This page describes intended behaviour, not a guarantee that every capability is live. See [Current stage](/current-stage).

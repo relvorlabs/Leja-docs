@@ -45,7 +45,9 @@ The promise is independent verification and tamper evidence. It is not a promise
 
 ### Witnessed activity
 
-Real product activity creates attributed evidence through Workspace, Resident, payments, communication, services, stays, and partner interactions.
+Current professional activity creates attributed evidence through Workspace operations, external payment records, communication, service delivery, and operator-managed stays. A future Resident view may contribute to the same records only if separately approved.
+
+Operational value does not require every record to be witnessed. A professional-entered claim retains its source and evidence level; counterparty confirmation is an additional event with its own actor, scope, time, and challenge status. Presence cannot upgrade evidence merely by publishing it.
 
 ### Verifiable integrity
 

@@ -1,49 +1,19 @@
 ---
-title: "Leja Resident"
-description: "How individuals can participate in property activity and build useful residential continuity."
+title: "Resident is deferred"
+description: "The status of the deferred Resident experience and where to find Leja's current professional focus."
 icon: "user"
 ---
 
-# Your side of property and residential life
+Leja is currently focused on professional property work in [Workspace](/workspace), with [Presence](/presence) as its market-facing publishing capability. Resident is outside the current product offering and has no announced launch date.
 
-Leja Resident is the individual-facing experience for people participating in property and residential activity.
+You do not need a Resident account to be a professional's client, tenant, applicant, guest, payer, or service requester. Leja's current build must support useful professional work without requiring those people to join a second application.
 
-It is broader than a tenant portal or listing site.
+Property service providers belong to the professional experience in Workspace. See [Property services](/property-services).
 
-## Who it serves
+## Rights remain important
 
-- residents and occupants;
-- property seekers and applicants;
-- guests and travellers;
-- buyers;
-- owners or hosts acting as individuals;
-- people paying on behalf of someone else;
-- property service providers and requesters.
+Deferring an application does not remove the privacy, correction, dispute, and appropriate information rights of people represented in professional records. A professional's account of an event must not be presented as another person's confirmation.
 
-## What Resident should make easier
+A future individual experience would use the relevant shared identity and records with purpose-specific permission. It would not give either party unrestricted access to the other's history.
 
-### Find and follow opportunities
-
-People can discover relevant opportunities and follow the progress of enquiries, viewings, applications, bookings, or other participation.
-
-### Understand ongoing relationships
-
-Resident should make it easier to understand agreements, stays, payments, maintenance, services, communication, and actions that require attention.
-
-### Keep useful history
-
-Legitimate residential and property participation should not disappear when a chat is deleted or a counterparty changes.
-
-### Control sharing
-
-A person should understand what information exists, why another participant can see it, and how to correct, challenge, or limit inappropriate use.
-
-### Receive practical assistance
-
-Leja may help explain information, prepare a message or request, compare options, and surface the next useful action without making consequential decisions for the person.
-
-## Connected to Workspace where it should be
-
-When a Resident participant and a Workspace participant are involved in the same real activity, they should receive appropriate views of the same situation rather than conflicting copies.
-
-Each side still sees only the information relevant to their relationship and purpose.
+See [Current stage](/current-stage) for the current focus and [Trust, privacy, and control](/trust-and-control) for the principles that continue to apply.

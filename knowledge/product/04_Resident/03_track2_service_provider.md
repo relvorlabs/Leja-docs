@@ -1,70 +1,20 @@
 ---
-title: "Your Work Record"
-sidebarTitle: "Service Provider Identity"
+title: "Service Provider Reference"
+sidebarTitle: "Deferred Service Track"
 ---
 
-# Service Provider Identity
+# Service Provider Reference
 
-## Status: DEFERRED as Resident surface track; ACTIVE as Workspace + Presence capability
+## Status: DEFERRED Resident track; current professional scope has moved
 
-**Workspace-first note:** Service provider capability is currently implemented as a Workspace + Presence feature, not a Resident surface track. Providers operate inside Workspace and publish track records via Presence. Requester confirmation does not require a Resident account. This document remains as reference for the future Resident surface. See professional capabilities and Presence for the current implementation.
+Professional service delivery is owned by [Service Delivery in Workspace](../03_Workspace/07_service_delivery.md). That specification covers service categories, requests, quotes, assignments, evidence, requester responses, payment records, disputes, repeat work, certifications, and publication through [Presence](../03_Workspace/06_presence.md).
 
-Service Provider Identity helps property-adjacent providers build a fair, portable record from real work.
+Providers operate through the same solo or firm context as other Workspace professionals. A requester may remain an external participant. Neither professional work nor an offered confirmation or challenge route requires a Resident account.
 
-## Initial service scope
+This path remains as a reference for existing links. It is not a second active specification or a claim that the service workflow is implemented. The former placement under Resident must not be used to add Resident activation to current professional flows.
 
-Initial categories may include:
+## Future individual participation
 
-- electrical, plumbing, carpentry, tiling, painting, roofing, and repairs;
-- air-conditioning, generator, borehole, water, and utility support;
-- cleaning, fumigation, pest control, security, and facility services;
-- moving, furniture assembly, photography, virtual tours, and interior work;
-- smart-home, CCTV, and home-network setup.
+A future Resident experience may let an individual request services or review their own legitimate participation, subject to a separate product decision. It must reuse the existing personal identity, relationships, and source records with explicit access rules. It must not create another provider identity, copy job truth, or grant access to a firm's private records.
 
-General gig categories remain deferred unless property context and evidence create clear value for both sides.
-
-## What a service job may record
-
-- service category and agreed scope;
-- requester and provider identity;
-- approximate location before acceptance and exact location only when needed;
-- quote, approval, changes, and schedule;
-- communication and attendance;
-- completion evidence;
-- payment outcome;
-- review, repeat engagement, dispute, and resolution.
-
-## Two-sided accountability
-
-The provider may build evidence of completion quality, response, communication, repeat engagement, and fair resolution.
-
-The requester may build evidence of clear scope, access, communication, payment, and fair resolution.
-
-One side does not receive unrestricted history about the other.
-
-## Certification claims
-
-Leja distinguishes:
-
-- a provider's own certification claim;
-- document evidence supplied by the provider;
-- confirmation by the issuing body or another authorised source;
-- later dispute or correction.
-
-Leja must not present an unconfirmed claim as verified competence.
-
-## Matching
-
-Matching may consider service type, location, availability, price range, Property context, relevant experience, evidence depth, communication, and previous successful work together.
-
-Trust information supports explanation and choice. It must not exclude new or thin-history participants automatically.
-
-## What the provider sees
-
-- services and operating areas;
-- open requests and accepted work;
-- evidence and reviews from completed work;
-- repeat engagement and response patterns;
-- payment and dispute status;
-- what can be shared in a provider profile;
-- optional growth and intelligence tools.
+Deferral does not remove an external participant's rights to understand, correct, or challenge records about them. See [Data Control and Consent](../02_Trust_and_Safety/03_data_control_and_consent.md) and the [Workspace-first decision](../00_Foundation/05_product_decision_register.md).

@@ -67,7 +67,7 @@ Leja does not use a fixed universal trust ladder. Verification assurance may aff
 
 ## Where it may appear
 
-- a Resident viewing their own evidence;
+- a future, separately approved Resident view of personal evidence;
 - a professional reviewing an applicant with consent;
 - a resident reviewing a professional, principal, Property, or Unit;
 - a guest and host evaluating a booking context;
@@ -75,4 +75,4 @@ Leja does not use a fixed universal trust ladder. Verification assurance may aff
 - a firm reviewing a consented professional record;
 - an institution receiving a purpose-specific, consented report.
 
-Each view is different because the purpose is different.
+Each view is different because the purpose is different. This list is a permission model, not a release checklist. Current Workspace and Presence outcomes must not wait for a Resident interface, and institutional use requires a separate approved release. Limited evidence must remain limited evidence; publication or professional self-report cannot manufacture a confirmed history.

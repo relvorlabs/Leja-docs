@@ -8,6 +8,10 @@ sidebarTitle: "The Trust Graph"
 
 The Property Domain Constitution governs physical hierarchy. The same evidence can produce different views by relationship, authority, purpose, and consent. A view never changes the underlying record.
 
+## Current scope and future views
+
+This matrix defines permission and evidence boundaries, not the list of applications being released. Current professional work and Presence use the relevant lenses without requiring Resident accounts. References to a resident, buyer, guest, or requester describe a real relationship and may apply to a supported external interaction. Full Resident discovery and personal-history interfaces remain deferred. Institution access requires its own approved purpose and release gate.
+
 ## Universal lens rules
 
 - Property, Unit, Offer, Listing, mandate, Agreement, Booking, and Payment are separate records.

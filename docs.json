@@ -2,7 +2,7 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "name": "Leja",
-  "description": "Public product documentation for Leja, a connected property and residential platform for Africa.",
+  "description": "Public documentation for Leja, one product for professional property work and evidence-qualified market visibility in Africa.",
   "colors": {
     "primary": "#C0563E",
     "light": "#C97A5A",
@@ -21,16 +21,10 @@
         ]
       },
       {
-        "group": "Workspace",
+        "group": "Leja for professionals",
         "pages": [
           "workspace",
-          "presence"
-        ]
-      },
-      {
-        "group": "Resident",
-        "pages": [
-          "resident",
+          "presence",
           "property-services"
         ]
       },
@@ -48,11 +42,6 @@
       }
     ]
   },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg",
-    "href": "https://leja.com.ng"
-  },
   "background": {
     "color": {
       "light": "#f6f3ef",
@@ -64,10 +53,6 @@
       {
         "label": "Workspace",
         "href": "https://work.leja.com.ng"
-      },
-      {
-        "label": "Resident",
-        "href": "https://resident.leja.com.ng"
       }
     ],
     "primary": {

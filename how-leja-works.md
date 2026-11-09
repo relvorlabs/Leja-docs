@@ -4,15 +4,15 @@ description: "A high-level view of how people and property activity connect in L
 icon: "arrows-rotate"
 ---
 
-# A connected experience, not another pile of tools
+# From professional work to useful continuity
 
 Leja is designed around real property relationships and the outcomes people are trying to complete.
 
 ## 1. Start from the participant and their role
 
-A person may be acting as a professional, firm staff member, owner, resident, applicant, guest, provider, requester, or another legitimate participant.
+The current product starts with an independent professional, firm staff member or owner, property owner, hospitality operator, or property service provider. Their authority and responsibility determine what they can do.
 
-Leja presents the actions and information relevant to that role and current relationship.
+Clients, occupants, applicants, guests, and requesters can remain external participants. A professional must not need a Resident account or a counterparty signup to begin useful work.
 
 ## 2. Keep the property context clear
 
@@ -20,19 +20,19 @@ Work and participation are connected to the relevant property or independently u
 
 ## 3. Coordinate the activity
 
-Depending on the situation, Leja may help participants manage opportunities, communication, applications, agreements, stays, payments, maintenance, services, or team responsibilities.
+Depending on the situation, Workspace may help manage opportunities, communication, applications, agreements, operator-managed stays, payment records, maintenance, services, or team responsibilities. For example, a property manager can log a repair request, assign a provider, retain scope and cost approval, and track the completion evidence.
 
 ## 4. Keep important outcomes understandable
 
 Leja distinguishes between something that was requested, something still in progress, something confirmed, and something disputed or corrected.
 
-A message or draft does not silently become a confirmed outcome.
+A message, imported receipt, draft agreement, or professional-entered completion claim does not silently become an independently confirmed outcome. The source, actor, evidence, and any disagreement must remain clear. Where confirmation is needed, the product must support an appropriate scoped process without requiring the full Resident application.
 
-## 5. Preserve useful continuity
+## 5. Publish selectively and preserve continuity
 
-When legitimate activity is completed, the relevant participants can retain the records and proof appropriate to them.
+The professional can retain useful operational history even while a confirmation is pending. Presence may publish an approved capability, opportunity, or selected outcome only with the evidence label and permission appropriate to it. Private details stay private.
 
-That continuity can help professionals demonstrate work, firms retain operational history, and individuals understand their own residential or property participation.
+A market enquiry can then return to Workspace for follow-up and new work. This is one Leja workflow. It does not depend on launching Resident or on automatic acceptance of Leja records by banks, insurers, or other third parties.
 
 ## Human control remains central
 

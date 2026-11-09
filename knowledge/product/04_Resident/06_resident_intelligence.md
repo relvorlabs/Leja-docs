@@ -4,6 +4,13 @@ sidebarTitle: "AI Assistance"
 ---
 
 # Resident Intelligence Layer
+
+## Status: DEFERRED individual experience
+
+This is retained design context for a possible future Resident experience. It is outside the current build, public navigation, release gates, and commercial offering. Current professional work uses Workspace and its Presence publishing capability without requiring Resident activation. The [Workspace-first decision](../00_Foundation/05_product_decision_register.md#workspace-first-scope) governs any reconsideration.
+
+The permission, evidence, privacy, correction, and dispute principles still constrain records about individuals. They do not depend on launching this application.
+
 ## AI Dimension C: The Resident’s Advocate
 
 Read the Property Domain Constitution and Trust Graph Lens Matrix before this file.

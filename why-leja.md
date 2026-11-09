@@ -22,21 +22,18 @@ Leja is being built to help property-side participants:
 - understand operational and commercial outcomes;
 - build credible professional visibility from real work.
 
-## For residents and other individuals
+## Useful before everyone joins
 
-Leja is being built to help people:
+An independent professional should be able to organise an enquiry, prepare an agreement, record an external payment reference, coordinate a repair, and retain the result without requiring their counterparties to open Leja accounts. A firm should be able to assign and hand over work with the same clarity.
 
-- participate in property opportunities more clearly;
-- follow applications, stays, services, payments, and requests;
-- keep useful records across their residential life;
-- understand what other participants can see;
-- correct or challenge inaccurate information;
-- carry forward legitimate history without exposing everything.
+Presence adds a controlled way to show capabilities, authorised opportunities, and evidence-qualified work to the market. That attention can become a new enquiry and further work in Workspace. Payment logging is recordkeeping and reconciliation; it is not a promise that Leja collects or holds rent.
+
+The first business test is whether this work is useful enough for professionals to return and pay for supported operating tools. Future network benefits and institutional acceptance cannot substitute for that test.
 
 ## Why the connected model matters
 
-Workspace and Resident are not isolated portals. They are two participant views of connected real-world activity.
+Workspace and Presence use the same underlying professional activity. A public claim must retain the meaning and limits of its source record, even though public viewers receive much less information.
 
-That means an applicant should not need one disconnected story while a professional keeps another. A maintenance request should not vanish between the resident and the person coordinating the work. A confirmed outcome should not mean something different on each side.
+Clients, tenants, applicants, guests, owners, and requesters remain people with rights, whether or not they use Leja. A professional-entered claim is distinguishable from another person's confirmation, and people need appropriate ways to correct or challenge records about them. Deferring Resident does not remove those protections.
 
-Leja's opportunity is to make those interactions easier to operate, easier to understand, and harder to lose.
+Leja's opportunity is to make those interactions easier to operate, easier to understand, and harder to lose. It can support existing communication channels while keeping the work and its evidence in context.
