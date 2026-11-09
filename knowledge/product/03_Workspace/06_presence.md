@@ -67,16 +67,21 @@ Every visible claim identifies whether it is current authority, historical attri
 
 ## One-Sided Value Loop
 
-Presence compounds value from professional activity alone:
+Presence compounds value from professional activity alone. No Resident account, confirmation, or participation is required for the professional to generate, review, and publish durable credibility.
 
-- A service job completed and evidenced in Workspace becomes a reviewable story moment.
-- An agreement drafted, countersigned on the professional side, and logged becomes a credibility signal.
-- Payment or collection records entered in Workspace feed payment-consistency and resolution-quality signals.
-- Mandate and listing activity feeds market-seriousness and witness-depth aggregates.
+Concrete examples drawn only from Workspace records:
 
-The professional approves, edits, or rejects the candidate. Once published, the record is visible on their terms. No Resident account is required for the professional to build and share this track record.
+- A service job logged in Workspace (type, property class, completion evidence, quoted-price adherence, resolution time) becomes a reviewable story-moment candidate. The professional approves the narrative; Presence publishes the witnessed outcome and updates service-capability aggregates.
+- An agreement drafted from a Workspace template, countersigned by the professional side, and stored as a source record becomes a credibility signal for agreement quality and resolution patterns.
+- Payment or collection records entered and matched in Workspace feed payment-consistency, resolution-quality, and witness-depth signals without any external payer account.
+- Mandate creation, listing publication, and response outcomes recorded in Workspace feed market-seriousness and active-authority aggregates.
+- Team assignment and staff contribution records inside Workspace become organisation-level capability and continuity signals when the firm publishes them.
 
-This is the same loop as service-provider visibility: the provider (operating in Workspace) builds the record; Presence surfaces it. Requester confirmation, when needed, can occur through existing Workspace channels without a full Resident surface.
+The professional is the sole editor: they approve, edit, or reject each candidate. Once published, the claim is visible on their terms to the audiences they choose. The same records later remain available for Resident consumption if the surface is reintroduced, but that consumption is not a prerequisite.
+
+This is the same loop as service-provider visibility (see professional capabilities): the provider operating in Workspace builds the record; Presence surfaces the approved track record. Requester confirmation, when operationally useful, occurs through Workspace communication or simple confirmation flows; a full Resident account is never required for the professional's Presence value.
+
+Cross-reference: Workspace overview (source pages that own the records) and professional capabilities (service-provider section).
 
 ---
 
