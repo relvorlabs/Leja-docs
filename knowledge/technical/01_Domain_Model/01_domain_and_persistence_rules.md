@@ -8,13 +8,14 @@ sidebarTitle: "Data Model Doctrine"
 > **Product authority:**
 > - [01 product constitution](../../product/00_Foundation/01_product_constitution.md)
 > - [06 property domain constitution](../../product/00_Foundation/06_property_domain_constitution.md)
+> - [03 witnessing model](../../product/00_Foundation/03_witnessing_model.md)
 >
 > This technical record implements those product truths. Product meaning, user rights, audiences, and priority remain owned by product knowledge.
 ## Principles governing every Leja entity and projection
 
 This folder describes target domain entities, relationships, and invariants. The application's canonical persisted schema is `packages/shared-types/prisma/schema.prisma`; `backend/prisma/schema.prisma` is an explanatory placeholder in the [audited snapshot](../00_Foundation/03_implementation_status.md). That snapshot is auth and identity only. Describing Property, financial, service, or evidence entities here does not establish that their tables, modules, or contracts exist. The Property Domain Constitution governs property-related modelling.
 
-The current delivery scope is Workspace with Presence and approved external-participant access. Domain records must not require a Resident activation row, a Resident session, or a second identity. A future Resident projection may reuse them only under its own relationship, purpose, and access rules.
+The current delivery scope is professional work in Workspace with Presence and approved external-participant access. Resident is retired with no assumed relaunch. Shared source records support current work and participant rights; they must not require a Resident activation row, a Resident session or a second identity. One professional can work with existing external clients and providers without publication, AI, matching or an established witnessed history.
 
 ## Rule 0: Separate Model Boundaries
 
@@ -40,10 +41,12 @@ Workspace access is resolved through:
 - BRN Membership where applicable;
 - Ownership Interest, Management Mandate or Representation Mandate;
 - exact Property, Building, Unit, Offer or service scope;
-- Staff Assignment;
+- Staff Assignment where applicable;
 - role, approval, purpose and consent.
 
 Records may carry organisation attribution for indexing, billing or audit without making the organisation their universal owner. Organisation isolation must not erase cross-organisation physical identity or lawful shared relationships.
+
+An external response is not a Workspace session. It uses the appropriate scoped participant reference and proportionate identity and authority assurance for the exact action, source version and purpose. A recorded contact need not have a Personal RIN or subscription. Recording a name, opening a link or knowing a property address does not establish authority, identity verification or consent. See [Identity Entities](02_identity_entities.md) and the [service response contract](06_service_participation_entities.md#external-decisions-confirmation-and-recovery).
 
 ## Rule 2: Canonical Physical Hierarchy
 
@@ -148,11 +151,13 @@ AI cannot directly create or change consequential truth such as:
 - deposit deduction;
 - fraud or dispute outcome.
 
-The flow is candidate/review → authorised confirmation or verified provider result → atomic domain update and witnessed event.
+The owning application service validates the source version, current authority and the decision required for that operation before accepting a transition. A provider result can establish only the facts covered by that provider's verified contract; it cannot supply unrelated human approval, signature or acceptance.
+
+A source transition commits its applicable domain changes, audit and required outbox effects consistently. Qualified witnessed evidence is additional: it is created only when the precise claim, confirmer, scope and evidence meet the [witnessing contract](../../product/00_Foundation/03_witnessing_model.md). Recording a report, confirming a Payment, inspecting a job, accepting work or approving publication does not automatically establish the other outcomes. Ordinary attributed work remains useful before qualified witnessing; missing required decisions remain pending.
 
 ## Rule 11: Atomic Financial Operations
 
-A confirmed financial operation commits its Payment, allocations, Charge effects, audit entry, witnessed event and outbox event consistently.
+A confirmed financial operation commits its applicable Payment, allocations, Charge effects, audit and required outbox records consistently. It preserves whether its evidence is an authorised human acknowledgement or a verified provider result. Witness qualification is separate; only an eligible qualified assertion adds its witness records and associated effects. No required financial write depends on inventing a witness or a provider transaction for an external payment.
 
 Do not mutate a historical Payment to correct it. Create reversal, refund, reallocation or correction entries.
 

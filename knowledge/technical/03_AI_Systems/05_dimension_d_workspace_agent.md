@@ -12,6 +12,8 @@
 
 Workspace intelligence may summarise scoped records, draft communication and documents, identify missing information, explain anomalies, suggest matches, and propose next actions.
 
+It is optional. Both a provider with an external client and a coordinator with an external provider can use the [professional service workflow](../../product/03_Workspace/07_service_delivery.md) without AI, matching or publication. A failed model or exhausted budget does not remove the supported manual path or satisfy a pending decision.
+
 ## Context boundary
 
 Every execution receives an authenticated actor, operating mode, firm context where applicable, mandate or assignment, precise Property or Unit scope, purpose, and permitted tools. It cannot query an unrestricted organisation-wide data pool merely because the actor belongs to the organisation.
@@ -62,7 +64,7 @@ It cannot infer authority from organisation membership, Portfolio membership, Li
 
 Dimension D may:
 
-- shortlist Applications for human review using permitted signals;
+- organise information and documents legitimately supplied for the current Application, explain source qualifications and outstanding questions, and prepare a shortlist for human review;
 - draft Agreements from confirmed Property, Unit, Offer, and party data;
 - monitor Offer and Listing lifecycle separately;
 - suggest that an accepted Application and confirmed deposit move an Offer to `UNDER_OFFER` and the target Unit to `RESERVED`;
@@ -72,6 +74,10 @@ Dimension D may:
 - produce assignment-scoped Portfolio and revenue summaries.
 
 It must not suggest changing the whole multi-unit Property to `UNDER_OFFER`, `OCCUPIED`, or `SHORT_LET_ACTIVE`.
+
+Application support must not reconstruct the retired consumer Fingerprint or use residential stability, payment consistency, market seriousness, unrelated personal history, missing Leja accounts or non-response as adverse signals. The [purpose-limited views](../../product/02_Trust_and_Safety/02_contextual_trust_views.md) define the current-case boundary.
+
+Service assistance preserves scope and quote versions, real spending and access approvals, provider acceptance, partial work, inspection, contractual acceptance, payment and publication permission as distinct. A coordinator's report stays attributed to its source. AI can prepare a response or correction request, but cannot supply missing authority, reinterpret a superseded reply as approval of current terms, or carry old consent into repeat work. Required decisions and recovery follow the [external-response contract](../02_System_Architecture/02_workspace_application.md#professional-workflows-with-external-participants).
 
 ---
 

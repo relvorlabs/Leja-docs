@@ -5,6 +5,7 @@
 > **Product authority:**
 > - [05 ai decision limits](../../product/07_Compliance_and_Consent/05_ai_decision_limits.md)
 > - [02 surface model](../../product/00_Foundation/02_surface_model.md)
+> - [Partner and developer access](../../product/06_Revenue_and_Pricing/04_partner_and_developer_access.md)
 >
 > This technical record implements those product truths. Product meaning, user rights, audiences, and priority remain owned by product knowledge.
 ---
@@ -12,6 +13,8 @@
 ## Summary
 
 The proposed capability would let an approved institution request a bounded computation against specifically permitted records, with an approved output and an audited purpose. It is not an existing endpoint, a guarantee of anonymisation, a universal score, or authority to combine every role held by one person.
+
+Ordinary professional/B2B use of Workspace and Presence is independent of institutional access, reports or acceptance. Resident and its consumer profiling are retired; retaining this separate institutional possibility does not reinstate their collection, scores, tasks or relaunch.
 
 Full technical specification and measurable thresholds belong to an explicit institutional capability decision. Reconsideration requires:
 

@@ -10,6 +10,7 @@ sidebarTitle: "Fraud Detection AI"
 > **Product authority:**
 > - [05 ai decision limits](../../product/07_Compliance_and_Consent/05_ai_decision_limits.md)
 > - [02 surface model](../../product/00_Foundation/02_surface_model.md)
+> - [Fraud and dispute rules](../../product/02_Trust_and_Safety/04_fraud_and_disputes.md)
 >
 > This technical record implements those product truths. Product meaning, user rights, audiences, and priority remain owned by product knowledge.
 
@@ -29,6 +30,8 @@ An approved implementation may schedule a check after payment confirmation throu
 Any finding remains an anomaly or review candidate until the authorised process resolves it. Preserve benign explanations, evidence, uncertainty, notice, correction, and appeal. Review state is defined in [Evidence Entities](../01_Domain_Model/05_evidence_and_trust_entities.md) and [Admin Architecture](../02_System_Architecture/04_admin_application.md).
 
 Cross-organisation analysis requires its own lawful purpose, minimised input, access policy, evaluation, and release approval. Being connected to Leja does not authorise unrestricted graph inspection. No detection job requires a Resident account or treats absence of enrolment as suspicious.
+
+Detection must not reconstruct retired consumer Fingerprint dimensions, requester or guest reputation, a hidden blacklist or an adverse label from silence. Current-case review preserves the exact source and claim version, actor assurance, uncertainty and correction. Neither a model alert nor a contested allegation becomes a verified professional or public outcome.
 
 ## Broader scoped review candidates
 

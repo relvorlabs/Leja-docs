@@ -1,95 +1,41 @@
 ---
-title: "Resident Application Architecture"
-sidebarTitle: "Resident Application"
+title: "Resident Retirement and Compatibility"
+sidebarTitle: "Resident Retirement"
 ---
 
-# Resident Application Architecture
+# Resident retirement and compatibility
 
-> **DEFERRED REFERENCE.** This is not a current build, deployment, onboarding, or release requirement. Current professional work and service delivery must succeed without Resident. These flows describe what a later, explicitly approved individual projection could do. The [source audit](../00_Foundation/03_implementation_status.md) separately records existing Resident code and the uncompleted isolation work.
+## Status: RETIRED product; application retirement requires separate implementation
 
-> **Product authority:**
-> - [02 surface model](../../product/00_Foundation/02_surface_model.md)
-> - [01 resident overview](../../product/04_Resident/01_resident_overview.md)
->
-> This record implements those product truths without creating Resident-owned copies of shared records.
+Resident is retired as a separate product and acquisition market, with no assumed relaunch. This path records the technical boundary so earlier links cannot be mistaken for a consumer feature backlog. Previous discovery, individual housing-history, booking, household-service, consumer AI and Trust Fingerprint designs remain in Git history.
 
-## Scope
+The [professional scope decision](../../product/00_Foundation/05_product_decision_register.md#workspace-first-scope), [surface model](../../product/00_Foundation/02_surface_model.md) and [Resident retirement record](../../product/04_Resident/01_resident_overview.md) own the product decision. The [pinned source audit](../00_Foundation/03_implementation_status.md) owns observations about existing application code and unfinished retirement work. This documentation does not disable routes, change a database or prove a deployed service has been retired.
 
-If reactivated by an explicit product decision, Resident could present individual identity, residential records, property discovery, Applications, stays, payments, communication, consent, correction, and AI-assisted explanation. Current provider operations and market visibility belong to [Workspace service delivery](../../product/03_Workspace/07_service_delivery.md) and Presence.
+## Shared identity and records continue
 
-The Resident frontend renders authorised application operations from the same backend core used by Workspace and Admin.
+Professional work, private handovers and affected participants' rights still need legitimate person, property, authority, agreement, booking, occupancy, service, money, communication and evidence records. Their domain owners remain authoritative. Retiring a presentation or activation path does not transfer that ownership to Workspace, Presence or a universal activity log.
 
-It does not own identity, Property, Application, Agreement, Booking, Payment, communication, consent, maintenance, dispute, or evidence truth.
+The audited application uses the source name `ResidentIdentity` for shared RIN and professional activation data, and a separate `Resident` activation record. A product label does not authorise deleting, duplicating or silently renaming those identities. Account access, person identity, professional activation and case participation are different facts. Any necessary migration, association or deprecation must preserve provenance, reconcile legitimate records and have a tested compatibility and rollback plan under [Identity Entities](../01_Domain_Model/02_identity_entities.md).
 
-## Application boundaries
+An external contact is not automatically a verified identity, activated account, mandate or consent. Similar names or phone numbers do not justify identity merges. Historical attribution remains valid within the appropriate retention and permission rules even when current professional access or an invitation ends.
 
-- Identity operations claim and review Personal RIN and assurance state.
-- Residential operations present purpose-limited Agreements, Bookings, occupancy, Charges, Payments, deposits, maintenance, exits, disputes, and resolutions.
-- Property-consumer operations handle discovery, saves, viewing requests, Applications, Bookings, and purchase enquiries over Property, Unit, Offer, and Listing truth.
-- A future individual service view may expose only the participant's permitted part of existing service requests, quotes, acceptance, completion evidence, Payment context, review, and resolution. It must not replace the current Workspace service owner or become a prerequisite for a provider or requester.
-- Consent operations grant, inspect, expire, revoke, and audit purpose-limited access.
-- Intelligence operations explain scoped records and prepare actions through governed tools.
+## Current external participation
 
-## Shared-record flows
+A client, applicant, occupant, guest, principal, payer or provider can take part in a professional relationship without a Resident product. [Workspace Architecture](02_workspace_application.md#professional-workflows-with-external-participants) defines supported, purpose-limited interactions with those people. A provider with an existing client and a coordinator with an existing provider must both obtain useful professional value without recruiting another market or requiring a second subscription.
 
-### Listing to Application
+Required authority, cost and scope approval, signature, access permission and contractual acceptance remain real. A missing response stays pending. The responsible professional may still organise and follow up attributed work; optional corroboration cannot manufacture the missing decision or a witnessed outcome. Exact terms, claim version, responder assurance, source, time, covered scope and recovery remain explicit.
 
-Resident discovery reads an authorised publication produced from Workspace Offer and Listing records. Submitting an Application creates one Pipeline record. Workspace receives an authorised professional view; Resident receives the applicant view.
+Retirement does not remove practical access to relevant information, correction, challenge, privacy or human support. Those rights do not depend on consumer signup, an AI feature or a paid plan. [Admin](04_admin_application.md) supports proportionate relationship and identity checks without inventing authority or exposing unrelated records.
 
-### Agreement and occupancy
+## Application retirement acceptance
 
-Resident review or signature acts on the Agreement created through the shared agreement capability. Occupancy starts only through the authorised source workflow and affects the exact Unit and period.
+The source audit identifies the actual callers, schema, frontend and build consumers that need a separate implementation change. That work must demonstrate:
 
-### Maintenance
+- acquisition and onboarding no longer offer or silently activate Resident, and server-side activation policy enforces the decision;
+- existing sessions, profile fields, clients, callbacks and deep links have a deliberate compatibility or deprecation path rather than a hidden frontend-only restriction;
+- professional identity, valid history and attribution survive with reconciled data and access, while obsolete consumer tasks and scoring do not remain active under new labels;
+- build, CI, deployment and operational configuration no longer make retired consumer delivery a dependency of the professional release;
+- offered external responses and participant-rights routes work with proportionate assurance, honest pending/failure states and practical recovery;
+- observability, support ownership, rollout and rollback protect legitimate records and rights without silently restoring consumer acquisition.
 
-A Resident maintenance request creates one operations record with exact physical scope. Workspace coordinates assignment, approval, provider work, inspection, and resolution. Resident sees the permitted status and may confirm or dispute the outcome.
-
-### Payment
-
-Resident may initiate payment or submit evidence. A provider result, reconciliation process, or authorised review produces one confirmed Payment. Resident and Workspace read the same financial outcome through different projections.
-
-### Communication
-
-Resident conversation views and Workspace Communications views use one contextual thread. Channel transport does not create a separate canonical conversation.
-
-## API contracts
-
-First-party screens may use GraphQL for composed views. Resolvers call application services and enforce the same identity, relationship, authority, consent, scope, and state rules as every other entry point.
-
-Asynchronous operations expose pending, failed, disputed, corrected, cancelled, and completed states. A request submission, external redirect, message, or workflow result is not confirmation of the source outcome.
-
-## Identity and privacy
-
-Authentication accounts and Personal RIN remain separate.
-
-Queries return the minimum information required for the current participant and purpose. Exact addresses, unrelated Applications, private searches, raw counterparty evidence, internal firm discussion, and sibling Unit records remain outside the response unless explicitly authorised.
-
-A Workspace professional acting through Resident remains one person, but firm authority and firm memory do not automatically enter the individual Resident context.
-
-## Resident intelligence and memory
-
-Ask Leja may use current page context, permitted source records, temporary conversation state, explicit personal preferences, and consented memories.
-
-It must not:
-
-- treat chat history as permanent domain truth;
-- expose firm-owned memory or confidential records;
-- make missing history adverse evidence;
-- turn a private AI conversation into shared communication without deliberate user action;
-- perform consequential source transitions without the required human or provider authority.
-
-Personal memory entries retain purpose, provenance, scope, confidence where inferred, correction, expiry, and deletion or restriction behaviour where applicable.
-
-## Trust Fingerprint
-
-Resident receives contextual Trust Fingerprint views with source coverage, evidence depth, freshness, direction, uncertainty, disputes, and correction routes. There is no universal score ladder.
-
-## Booking and service boundaries
-
-Availability is derived from Unit commitments and the requested period. A Booking affects its Unit and date range, not a whole multi-unit Property.
-
-Payments, holds, refunds, payouts, custody, and escrow follow separately approved product and technical capabilities. Resident presentation must not imply a capability that is only planned or represented by a provider redirect.
-
-## Implementation status
-
-The audience and its new capability work remain DEFERRED. This reference is not evidence that Resident isolation has already been implemented, that existing routes have been removed, or that these flows are live. Existing identities, activation records, source history, and participant rights need explicit migration/compatibility treatment as described in the [source audit](../00_Foundation/03_implementation_status.md).
+These are acceptance requirements, not completed migration or runtime results. Retained code, filenames and history do not schedule a Resident return. New professional assistance belongs to [Workspace Intelligence](../03_AI_Systems/05_dimension_d_workspace_agent.md); the [retired Advocate boundary](../03_AI_Systems/04_dimension_c_resident_advocate.md) does not authorise replacement consumer profiling.

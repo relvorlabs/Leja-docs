@@ -5,9 +5,11 @@ sidebarTitle: "Partner Access"
 
 # Partner and Independent Developer Access
 
-## Status: ACTIVE product direction; production scope PROVISIONAL
+## Status: PROVISIONAL partner direction; each production capability separately gated
 
 This product area serves external institutions, companies, and independent developers that want to use approved Leja capabilities through an API or another documented integration.
+
+It is distinct from Leja's professional/B2B customer model. A property firm or provider can use Workspace and Presence without buying institutional reports, becoming an integration partner, or securing a bank's recognition of Leja records. Partner access is not a prerequisite for first professional value or a consumer product waiting to be launched.
 
 These users are not members of Leja's engineering team and do not receive internal system access.
 
@@ -40,6 +42,8 @@ Testing access may be free or low-cost. Production access may use a monthly plan
 
 No plan grants unrestricted raw records, hidden Trust Graph access, or ownership of Leja data.
 
+An integration must identify its supported records and actions, permissions, update direction, conflict and failure handling, operating owner, and termination/export implications. A link, manual import, or agreed future collaboration does not establish a live integration. A partner agreement or funding relationship does not by itself establish institutional acceptance of records or adoption by that partner's customers.
+
 ## Audience rule
 
-Institutions and independent developers are partner contexts, not a third primary Leja surface. Their products must still respect the same Personal RIN, BRN, Property PIN, Unit PIN, authority, consent, evidence, and correction meanings used by Workspace and its Presence projection. A future Resident experience must reuse those meanings; partner access is not contingent on that application.
+Institutions and independent developers are purpose-limited partner contexts. Their capabilities must respect the same Personal RIN, BRN, Property PIN, Unit PIN, authority, consent, evidence, and correction meanings used by Workspace and its Presence projection. Resident is retired with no assumed relaunch; partner access neither depends on nor reactivates that product.

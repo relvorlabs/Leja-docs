@@ -1,51 +1,22 @@
 ---
-title: "Your Housing History"
-sidebarTitle: "Residential Identity"
+title: "Retired Residential Identity Experience"
+sidebarTitle: "Retired Residential Identity"
 ---
 
-# Residential Identity
+# Residential Identity experience: retired
 
-## Status: DEFERRED individual experience
+## Status: RETIRED consumer experience
 
-This is retained design context for a possible future Resident experience. It is outside the current build, public navigation, release gates, and commercial offering. Current professional work uses Workspace and its Presence publishing capability without requiring Resident activation. The [Workspace-first decision](../00_Foundation/05_product_decision_register.md#workspace-first-scope) governs any reconsideration.
+The former Resident housing-history dashboard and consumer reputation presentation are retired with the [Resident product](01_resident_overview.md). They are not part of a later launch commitment or the professional release backlog. Earlier design details remain in Git history.
 
-The permission, evidence, privacy, correction, and dispute principles still constrain records about individuals. They do not depend on launching this application.
+## Relationship records remain legitimate
 
-Residential Identity is the person's purpose-limited history of living, staying, paying, maintaining, communicating, exiting, and resolving issues in residential contexts.
+A professional may still need Agreement or Booking context, occupancy dates, obligations, payment evidence, deposits, maintenance, inspections, notices, exits, and dispute outcomes for authorised work. Those records retain their domain owners and purpose-limited visibility. They do not become a general consumer profile, a residential-stability score, or a right to inspect a person's unrelated history.
 
-## What may contribute
+A natural person retains their [continuing identity](../01_Identity/01_rin_model.md) where legitimately linked. A recorded relationship does not automatically create an authenticated account or publish a personal history.
 
-- agreements, bookings, and occupancy periods;
-- rent or stay obligations and payment outcomes;
-- deposits, refunds, and deductions;
-- maintenance requests and responses;
-- inspections and condition evidence;
-- renewals, notices, check-in, check-out, and exits;
-- disputes, corrections, and resolutions;
-- consented reviews and counterparty evidence.
+## Rights remain active
 
-A counterparty record does not become unquestionable fact. The person can inspect, challenge, and contextualise relevant information.
+People represented in these records must have appropriate ways to understand relevant information, correct inaccuracies, challenge claims, review permitted sharing, and obtain support. A professional-entered statement remains distinct from the person's own response or a verified result. Silence and thin history are not negative evidence.
 
-## What the person sees
-
-The person may see:
-
-- current and historical residential chapters;
-- evidence strength and source;
-- payment consistency and recent direction;
-- maintenance and response history;
-- deposit outcomes;
-- active disputes and resolutions;
-- what is helping or limiting a Trust Fingerprint view;
-- who received purpose-limited access;
-- actions needed to correct, complete, or share information.
-
-## What another party may see
-
-With a valid purpose and consent, a principal, professional, host, or institution may receive a limited view such as identity assurance, relevant payment consistency, occupancy or stay continuity, evidence depth, active disputes, and readiness.
-
-They do not automatically receive exact previous addresses, raw payment history, unrelated counterparties, private documents, or activity outside the current purpose.
-
-## No universal score
-
-Residential Identity does not collapse into one permanent score or fixed status tier. Leja shows relevant dimensions, evidence coverage, trajectory, uncertainty, and disputes for the current purpose.
+These protections are owned by [data control and consent](../02_Trust_and_Safety/03_data_control_and_consent.md), [consent and data rights](../07_Compliance_and_Consent/01_consent_and_data_rights.md), and the [trust model](../02_Trust_and_Safety/01_trust_model.md). They do not depend on a personal dashboard, a Resident account, or a paid plan.

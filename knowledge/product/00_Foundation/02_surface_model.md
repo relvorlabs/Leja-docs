@@ -1,38 +1,35 @@
 # Leja Product Surface Model
 
-## Status: LOCKED shared-record boundary; ACTIVE Workspace-first scope
+## Status: ACTIVE professional audience model; shared-record rules LOCKED
 
 ## Why surfaces exist
 
 Surfaces organise the experience around what a person is trying to do. They do not create separate versions of the same person, Property, Unit, Offer, Listing, Agreement, Booking, Payment, communication, or history.
 
-Leja is one product. Its current professional experience combines:
+Leja has one professional product with connected working and market-facing capabilities:
 
-- **Workspace**, where independent professionals, firms, owners, hospitality operators, and service professionals organise authorised work;
-- **Presence**, the approved market-facing projection of that work, used for visibility, credible claims, enquiries, and professional follow-up.
+- **Workspace** for authorised property-side work;
+- **Presence** for approved professional representation, publication, and enquiry follow-up from that work;
+- **Admin** for internal support, review, compliance, recovery, and platform operations.
 
-Presence is part of Leja's professional workflow. It does not require a second product signup, a separate identity, or Resident participation. Private work can create useful operational value before anyone confirms it or sees it in Presence; publication and evidence labels still have their own approval and confirmation rules.
-
-**Resident is deferred.** It is not a current product choice, release dependency, onboarding destination, or requirement for counterparties. The retained reference design does not instruct teams to build it now. See [Product Priorities](07_product_priorities_and_release.md) and the [Decision Register](05_product_decision_register.md).
-
-Admin remains an internal support, review, compliance, recovery, and platform-operations context. Public pages, Marketplace, Presence, and approved partner access are projections or access channels, not competing sources of truth.
+Workspace and Presence are parts of the same professional journey, not distinct products or acquisition markets. Admin is an internal context. Public views and separately approved partner access have their own visibility boundaries without becoming additional sources of truth. Resident is retired as a separate product and acquisition market, with no assumed relaunch.
 
 ## Shared-record rule
 
-Leja records each relationship or transaction once in its owning domain. Workspace, Presence, and authorised external-participant access show only the information appropriate to their job, rights, purpose, and visibility.
+The same underlying relationship or transaction may appear in a professional workflow, an approved Presence view, a permitted client output, or a support process. Each view follows the participant's actual rights and purpose. Preserving shared identity and records is useful for current work; it is not a reason to reserve a consumer product in the roadmap.
 
 Examples:
 
-- a professional records an enquiry or Application from an external channel and keeps its applicant, source, responsible person, next action, and outcome together;
-- Workspace prepares an Agreement and records authorised review or signature evidence through the approved channel; an unsigned draft remains a draft;
-- staff records a reported maintenance issue and coordinates a service job, even when the requester has no Leja account;
-- a professional logs a payment report and reconciles its evidence without requiring the payer to activate Resident or Leja to hold the funds;
-- an approved Presence publication references its source opportunity, capability, or qualified outcome; the resulting enquiry returns to the same professional pipeline;
-- a participant may confirm or challenge the precise record through an approved scoped process without gaining access to unrelated records.
+- a professional follows an enquiry from an existing website or referral and keeps its source and responsible person clear;
+- a professional prepares an Agreement and records the appropriate review and signing evidence through a supported process;
+- an external occupant reports maintenance through an existing or supported channel and Workspace coordinates the work;
+- a professional matches external payment evidence to an obligation without claiming Leja held or settled the funds;
+- an approved opportunity view reflects the current source terms and authority while private client details remain hidden;
+- an external provider supplies a completion report, which remains distinct from inspection or acceptance.
 
 The presentation may differ. The meaning and source record must not.
 
-A non-member contact is not automatically a Personal RIN, an authenticated user, or a Resident profile. Declining to enrol or confirm does not erase the professional's operational record, convert it into witnessed truth, or make the other person untrustworthy. Essential correction, dispute, privacy, and support routes must remain available without compulsory Resident enrolment.
+Useful professional coordination does not require the client, owner, requester, or provider to subscribe or activate an account. When a real approval or confirmation is missing, its state stays pending. Where scoped external interaction is needed, release must provide an operable notice, response, support, and recovery path; a document describing it does not prove a channel exists.
 
 ## Workspace
 
@@ -58,19 +55,15 @@ A principal or owner may self-manage, delegate selected services, approve action
 
 A hotel, guesthouse, or serviced-apartment operator uses the same Property and Unit truth as the rest of Leja, with Booking, stay, cleaning, maintenance, guest, payment, and hospitality-team experiences added.
 
-## Service professional
+### Property service professional
 
-A provider organises enquiries, quotes, scope, schedule, work evidence, payment records, follow-up, and repeat jobs through Workspace. Presence communicates their approved capabilities and qualified work. Requesters may remain external participants. Operational service delivery and market visibility use the [same service lifecycle](../03_Workspace/07_service_delivery.md).
+A provider who adopts Leja manages professional capability, enquiries, quotes, scheduling, delivery, and follow-up in Workspace and represents eligible work through Presence. A customer can also coordinate a provider it already uses without recruiting that provider into Leja. Service execution and market representation are connected functions, not the same act or a separate provider marketplace.
 
-## Resident: deferred reference audience
+## Resident
 
-The future individual audience may allow residents, applicants, guests, buyers, and other legitimate participants to understand and act on their own records. That possibility preserves the shared-record boundary; it does not create a current dependency or a separate data domain.
+The former Resident surface and its consumer tracks are retired. Retained document paths or existing application names are historical context, not active audience definitions, release tasks, or promises of a return. See the [retirement decision](05_product_decision_register.md#retired-resident-boundary).
 
-One person keeps one Personal RIN across professional and individual contexts. If Resident is reconsidered, its access must be granted for the specific individual relationship and purpose. Firm authority, confidential work, internal notes, credentials, and firm memory do not transfer automatically into that context.
-
-The [Resident reference](../04_Resident/01_resident_overview.md) is retained for continuity. Current service delivery belongs to Workspace and Presence, not to a deferred Resident track. Preserving identity and provenance does not require building Resident routes, screens, sessions, or activation into the current professional release.
-
-This is release policy, not a statement that the application contains no Resident code. The [pinned implementation audit](../../technical/00_Foundation/03_implementation_status.md) records existing activation and frontend paths and the application work required to isolate them.
+Residents, applicants, buyers, guests, payers, hosts, owners, and requesters still exist as real roles in property relationships. They retain relevant information, privacy, correction, dispute, and support rights. Exercising a right or responding to a specific professional request must not require joining a consumer product, buying a plan, or exposing unrelated history.
 
 ## Workspace page classes
 
@@ -104,7 +97,7 @@ A specialised staff member must not see unrelated financial, applicant, Property
 
 ## Shared capability families
 
-The following capability families support professional work and scoped external participation. Their shared records can serve a future individual projection without duplicating domain ownership:
+The following capabilities support professional work and its authorised interactions. They do not define additional acquisition markets:
 
 - identity and verification;
 - property and authority records;
@@ -120,17 +113,15 @@ The following capability families support professional work and scoped external 
 
 An independent developer, institution, or business may consume approved Leja capabilities as an external product user. They are not part of Leja's engineering team and do not receive internal system access.
 
-Their experience may include testing access, production access, verification, reports, consented checks, or integrations. The product promise remains scoped access, clear purpose, explainable outputs, and respect for consent.
+Their separately approved experience may include testing access, production access, verification, reports, consented checks, or integrations. The product promise remains scoped access, clear purpose, explainable outputs, and respect for consent. Ordinary B2B customers use the professional product without needing institutional access or third-party recognition of its records.
 
 ## Assignment rules
 
 1. Every capability serves a named participant and valuable outcome.
-2. Workspace, Presence, and any later approved audience projection may present the same underlying truth differently without changing its meaning.
+2. Workspace, Presence, and permitted participant outputs may present the same underlying truth differently without changing its meaning.
 3. A role does not become a new product merely because it has dedicated tools.
 4. A sidebar page does not automatically become a new source record.
 5. A shared capability does not become a separate physical inventory or identity system.
-6. Product names such as Marketplace, Portfolio, Stay, Presence, and Room Showcase describe experiences or views, not new sources of truth.
+6. Product names such as Marketplace, Portfolio, Presence, and Room Showcase describe experiences or views, not new sources of truth. A retired consumer name such as Leja Stay does not remain a release commitment merely because Booking and hospitality work continue.
 7. Visibility follows relationship, authority, purpose, and consent.
 8. Human approval remains visible wherever an action may materially affect another participant or source record.
-9. No current professional capability may require a Resident account, session, activation, or reciprocal enrolment.
-10. An event feed supports continuity and integration; it does not replace the domain owners of identity, authority, property, finance, service work, or evidence.

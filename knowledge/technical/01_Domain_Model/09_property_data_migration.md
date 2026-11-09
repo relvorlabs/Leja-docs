@@ -24,10 +24,12 @@ When existing records use a flatter or interface-shaped model:
 
 A migration is complete only when the new records pass domain invariants, current authority can be derived, old shortcuts are no longer used by application commands, and rollback or repair evidence is retained.
 
-## Workspace-first identity and access migration
+## Identity continuity and application retirement
 
-Deferring an audience does not authorise deleting identities, existing activation rows, lawful records, or their correction history. Keep stable RINs and source references; do not rename `ResidentIdentity` as an incidental documentation cleanup. Any intentional schema change needs its own mapping, compatibility period, verification, and rollback plan.
+Retiring Resident as a product does not authorise deleting identities, existing activation history, lawful records or correction history. Keep stable RINs and source references; do not rename `ResidentIdentity` as an incidental documentation cleanup. Any intentional schema change needs its own mapping, compatibility period, verification and rollback plan. Preserving these records supports current participation and rights, with no assumed consumer relaunch.
 
 Before changing activation or deployment, inventory existing accounts and consumers, identify affected routes and contracts, preserve required support and data-right access, test direct server-side policy enforcement, and reconcile before/after identifiers and access grants. Treat unverified external contacts separately from claimed identities.
 
-A later individual projection must apply purpose, relationship, and consent rules again. It must not inherit a professional's firm permissions, confidential records, or memory. New identity linking must preserve provenance and support audited correction and duplicate resolution.
+Current views and any new identity association must apply purpose, relationship and consent rules. Shared identity does not transfer a professional's firm permissions, confidential records or memory to a client or personal context. External clients and providers remain source-aware contacts until a reviewed identity association is justified; migration must not manufacture verification or consent. Identity linking preserves provenance and supports audited correction and duplicate resolution.
+
+Reconcile active work, outstanding decisions, person/firm attribution and required support paths when an account, assignment or invitation changes. Previously accepted terms remain attributable to their version; a new job or changed scope cannot inherit old approval or access by migration. Application retirement and compatibility checks are recorded in the [source audit](../00_Foundation/03_implementation_status.md); this document does not assert that those changes have run.

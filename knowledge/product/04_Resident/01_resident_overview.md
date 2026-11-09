@@ -1,139 +1,39 @@
 ---
-title: "Resident Overview"
-sidebarTitle: "Overview"
+title: "Resident Retirement"
+sidebarTitle: "Retired Resident"
 ---
 
-# Leja Resident
+# Resident is retired
 
-## Status: DEFERRED individual experience
+## Status: RETIRED product and acquisition market
 
-This is retained design context for a possible future Resident experience. It is outside the current build, public navigation, release gates, and commercial offering. Current professional work uses Workspace and its Presence publishing capability without requiring Resident activation. The [Workspace-first decision](../00_Foundation/05_product_decision_register.md#workspace-first-scope) governs any reconsideration.
+Resident is retired as a separate Leja product. It is not a deferred launch, a consumer acquisition programme, a release dependency, or an assumed next phase after professional adoption. Earlier designs remain available in Git history; their presence in an old document or application route does not make them current build instructions.
 
-The permission, evidence, privacy, correction, and dispute principles still constrain records about individuals. They do not depend on launching this application.
+The [professional scope decision](../00_Foundation/05_product_decision_register.md#workspace-first-scope) and [product surface model](../00_Foundation/02_surface_model.md) govern the current product. Workspace supports professional execution. Presence represents approved capabilities, opportunities, and qualified work within that same Leja product.
 
-Resident is a possible future individual-facing view of Leja. It is not an active product surface or a prerequisite for the professional workflow.
+## What is retired
 
-The proposed individual experience would help a person understand, use, and build evidence from their participation while controlling what other people may see.
+The former Resident offering included personal dashboards, consumer discovery and booking journeys, residential-history presentation, consumer reputation dimensions, Resident intelligence, Living, and Resident paid plans. Those experiences are outside the current product and commercial scope. This folder is retained as a retirement reference, not a future feature backlog.
 
-## Future participation views on one Personal RIN
+## What remains part of professional work
 
-### Residential Identity
+Clients, occupants, applicants, guests, buyers, payers, principals, service requesters, and providers remain real participants. Professionals still need to organise their own work with them, understand authority, obtain required approval, manage communication, and record outcomes.
 
-Housing and stay history, Agreements or Bookings, occupancy, payments, deposits, maintenance, exits, disputes, and resolution.
+A scoped interaction may let an external participant receive relevant information, approve or decline a specific action, supply evidence, confirm a defined event, or raise a challenge. It must have an appropriate basis, clear identity and scope, honest delivery and response status, and practical support. It does not enrol the person into a consumer product or grant access to unrelated records.
 
-### Personal service participation history
+The absence of an account or response must not be interpreted as acceptance, consent, misconduct, or verification. A professional's operational record can remain useful while a required decision or confirmation is pending.
 
-A future individual view may explain the person's permitted service participation and evidence. Current professional service delivery, provider growth, and market publishing belong to [Service Delivery in Workspace](../03_Workspace/07_service_delivery.md); they are not a Resident track.
+## Identity and rights
 
-### Property Consumer Identity
+The same natural person retains one [Personal RIN](../01_Identity/01_rin_model.md) across legitimate roles. A professional-entered contact is not automatically a verified identity or an activated account. Preserving shared identity and domain records does not imply a future Resident product.
 
-Discovery, saving, viewing, Applications, Bookings, purchase enquiries, readiness, communication, and follow-through.
+Information, privacy, consent, correction, challenge, and support rights remain available as appropriate to people represented in records. They do not depend on a Resident account or a paid plan. [Data control](../02_Trust_and_Safety/03_data_control_and_consent.md) and [consent and rights](../07_Compliance_and_Consent/01_consent_and_data_rights.md) remain the governing owners.
 
-These participation views belong to one person but do not become one unrestricted profile. Sharing remains specific to the purpose.
+## Active owners and implementation boundary
 
-## Potential future participants
+- Professional work: [Workspace capabilities](../03_Workspace/02_professional_capabilities.md). Provider jobs and coordination of external providers: [Service Delivery in Workspace](../03_Workspace/07_service_delivery.md).
+- Operator-managed Bookings and stays: [hospitality operations](../05_Hospitality/01_hospitality_operations.md).
+- Property, Unit, Offer, Agreement, Booking, and occupancy meaning: [Property Domain Constitution](../00_Foundation/06_property_domain_constitution.md).
+- External communication and its limits: [Communications](../08_Communication/01_communication_and_reviews.md).
 
-- residents and occupants;
-- property seekers and applicants;
-- service providers and requesters;
-- guests and travellers;
-- buyers;
-- diaspora payers;
-- individual hosts;
-- Workspace users acting in an individual context.
-
-If Resident is approved later, a Workspace professional could use that individual view without creating a second identity or weakening the exclusive solo-or-firm professional operating rule. This does not grant access to firm-owned or unrelated records.
-
-## Future shared-record examples
-
-A future Resident view must not create separate copies of the same Application, Agreement, Booking, maintenance request, Charge, Payment, communication thread, dispute, or resolution. The examples below are future reference flows. Current professional workflows must work with external participants and supported scoped interactions without Resident.
-
-They present the same source record to different participants with different rights and responsibilities.
-
-### Discovery to application
-
-```text
-Workspace publishes an authorised Offer and Listing
-→ Resident discovers and applies
-→ Workspace Pipeline receives the Application
-→ both sides communicate through the related thread
-→ an authorised human records the decision
-```
-
-### Agreement and occupancy
-
-```text
-Workspace prepares the Agreement
-→ Resident reviews or signs
-→ the Agreement becomes active
-→ occupancy begins for the exact Unit
-→ Workspace Portfolio and Resident show their permitted views of the same outcome
-```
-
-### Maintenance
-
-```text
-Resident reports an issue
-→ one maintenance request is created
-→ Workspace coordinates scope, assignment, approval, work, and inspection
-→ Resident confirms or disputes the outcome
-→ the relevant Property or Unit condition is updated
-```
-
-### Payment
-
-```text
-Resident submits or completes payment
-→ the payment signal is reviewed and matched to an obligation
-→ a verified provider result or authorised person confirms uncertainty
-→ Resident and Workspace receive the same confirmed financial result through their permitted views
-```
-
-### Communication
-
-The Resident conversation view, Workspace Communications page, quick chat, and contextual source-page thread are different entrances into the same authorised relationship thread.
-
-A message does not by itself confirm Payment, sign an Agreement, change availability, accept an Application, or resolve a dispute.
-
-## What Resident should help people answer
-
-- What history does Leja hold about me?
-- Which parts are claims, confirmations, disputes, or resolutions?
-- Who can see which information and why?
-- What consent have I granted?
-- What needs correction or action?
-- What is the current status of my Application, Agreement, Booking, service request, maintenance issue, or Payment?
-- What can I do next?
-- How can my evidence help in a current interaction?
-- What information remains private?
-
-## Deferred experience candidates
-
-If separately approved, Resident may support:
-
-- claiming and reviewing a Personal RIN;
-- understanding residential and professional chapters;
-- viewing access and consent;
-- correcting or disputing records;
-- finding and comparing Property and Unit Offers;
-- viewing, applying, booking, or making purchase enquiries;
-- requesting services or reviewing personal service participation;
-- paying obligations and understanding receipts;
-- communicating with authorised counterparties;
-- receiving AI-assisted explanation and preparation;
-- sharing a purpose-limited profile or report;
-- using optional paid tools without buying trust or favourable treatment.
-
-## Leja Intelligence in Resident
-
-Leja Intelligence may explain records, compare Offers, prepare Applications, summarise a thread, help request maintenance or services, and explain evidence or Trust Fingerprint context.
-
-It must not expose unrelated history, decide consequential outcomes, or turn a private Ask Leja conversation into a shared thread without the person's deliberate action.
-
-Personal preferences and deliberately saved memories remain separate from permanent domain records. Firm-owned memory does not follow a professional into Resident merely because the same person has a Personal RIN.
-
-## Safety and fairness
-
-Resident does not expose exact address history, private searches, unrelated Applications, unrestricted income, counterparty identity, or raw evidence merely because another participant asks.
-
-Thin history must be labelled as thin history. Lack of Leja data must not be treated as proof of risk or bad behaviour.
+This retirement is a product decision. It does not establish that existing application routes, activation logic, deployments, or stored data have been removed. Application retirement requires its own inspected implementation and validation.

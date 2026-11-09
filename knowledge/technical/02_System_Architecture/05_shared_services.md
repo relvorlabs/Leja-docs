@@ -43,6 +43,8 @@ Every durable memory entry records subject, scope, purpose, source, provenance, 
 
 Firm memory remains with the firm. Portable personal preferences and proof of work cannot reveal private firm records.
 
+Permitted working preferences and scoped professional or current-case context do not authorise consumer reputation. The retired Trust Fingerprint and its dimensions must not be reconstructed as memory, a trajectory, requester difficulty or guest reliability. Source corrections and restrictions qualify affected retrieval and generated outputs under [AI Governance](../03_AI_Systems/09_ai_governance.md).
+
 ## Workflow service
 
 Leja's workflow capability owns product-facing definitions, versions, triggers, conditions, scope, actions, approval requirements, run state, failure handling, ownership, and result references.
@@ -89,7 +91,7 @@ n8n does not own:
 - Action Center approval;
 - canonical Communication threads;
 - durable user or firm memory;
-- Trust Fingerprint, witnessed events, or integrity policy;
+- qualified evidence views, witnessed events, or integrity policy;
 - Leja's canonical workflow definition or run result.
 
 The editor is not exposed to ordinary Leja users. Product users configure Leja-domain workflows, not raw nodes, credentials, code, or webhook URLs.
@@ -106,11 +108,13 @@ Delivery state remains explicit: queued, sent, delivered, failed, retrying, expi
 
 A delivery result cannot change Payment, Agreement, Booking, Application, mandate, or dispute state by itself.
 
+Manual entry, imported evidence, directly received messages and supported synchronized channels retain their different sources and delivery guarantees. A coordinator's account of an external provider's response is not a direct provider submission. Supported response handling binds the exact request and version, action, purpose, responder assurance and covered scope under the [external-response contract](02_workspace_application.md#professional-workflows-with-external-participants). Expiry, withdrawal, forwarding, replay, superseded terms, partial responses, failed delivery and non-response require explicit pending/failure state and a supported recovery or human alternative. A shared adapter never creates authority or acceptance.
+
 ## Audit and evidence
 
 Audit records who invoked which operation, under which context, against which source version, and with what result.
 
-Witnessed events and integrity records remain in the evidence-and-trust capability.
+Qualified witnessed events and integrity records remain in the evidence-and-trust capability. An audit event, message, source update, model output or uploaded file is not automatically a witnessed outcome. Qualification preserves the exact source claim, version, authority, confirmation and correction state; it does not collapse report, inspection, contractual acceptance, money and publication permission into one status.
 
 Audit failure handling follows risk:
 
@@ -165,3 +169,5 @@ If n8n, a model provider, a channel, Redis, or blockchain is unavailable:
 - users see honest pending or failed state;
 - retries resume through Leja-controlled state;
 - an adapter outage does not rewrite source truth.
+
+The supported manual or deterministic professional workflow must remain useful without optional AI, matching, publication or anchoring. This does not remove a real approval, signature or acceptance requirement: the affected action remains pending until its source contract is satisfied. A degraded route must state its actual delivery and evidence limits.

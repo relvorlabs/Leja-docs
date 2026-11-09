@@ -22,7 +22,8 @@ Leja uses one backend application core for professional operations, approved Pre
 | Presence/public projection | Approved visibility and enquiry intake supporting that professional work | Publishes scoped projections; does not own identity, property, money, or job truth |
 | Admin | Internal support, review, correction, and platform operations | Uses governed operations in the same application core |
 | External participant or approved partner | Narrow purpose and relationship access without required Resident enrolment | Acts only through scoped contracts, with identity and evidence qualification |
-| Resident | Deferred reference audience, excluded from current delivery dependencies | A later approved projection would reuse the same source records |
+
+Resident is retired as a product and acquisition market, with no assumed relaunch. Existing application paths and shared identity names require the [retirement and compatibility boundary](03_resident_application.md); retaining legitimate records does not create a consumer roadmap. An ordinary professional customer is not an institutional data-access partner. Each external capability needs its own defined purpose and supported contract.
 
 The application core owns domain rules and persistence. API, worker, scheduler, and external adapters are target process boundaries. The [source audit](../00_Foundation/03_implementation_status.md) records which code exists and which parts are not implemented; this table is not a deployed-topology inventory.
 
@@ -97,7 +98,7 @@ Some capabilities may share a module while the product is small. They may not sh
 
 - `frontend/web`: landing, authentication entry, onboarding, public and partner-facing pages
 - `frontend/workspace`: professional and firm operating experience
-- `frontend/resident`: existing application code for a deferred audience; current release isolation must be implemented and verified separately
+- `frontend/resident`: existing code for the retired product; removal from active acquisition, activation, build and deployment requires separate implementation and compatibility evidence
 - `frontend/admin`: internal support, review, compliance, recovery, and platform operations
 
 Frontends render authorised state and submit commands. They do not call Prisma, own financial calculations, or implement domain transitions.
@@ -125,7 +126,7 @@ In local development these processes may run together. Production isolation does
 
 ### First-party applications
 
-Workspace and Admin may use GraphQL for composed views and commands where the graph shape is useful. Public Presence and external-participant operations use only their scoped contracts. A future Resident projection would reuse application services but is not a current contract consumer to implement.
+Workspace and Admin may use GraphQL for composed views and commands where the graph shape is useful. Public Presence and external-participant operations use only their scoped contracts. Existing Resident clients and session fields require an explicit compatibility or deprecation decision during retirement; this does not authorise new consumer contracts.
 
 Persisted operations, depth and complexity limits, cursor pagination, batching, response-size limits, timeouts, and per-operation observability apply.
 
@@ -145,19 +146,18 @@ The internal GraphQL graph is not the external developer contract.
 
 ## Authorisation
 
-Every application operation resolves:
+Every application operation resolves the appropriate principal and assurance for its consequence:
 
-- authenticated account and Personal RIN;
-- active professional operating mode;
-- Organisation BRN and Membership where applicable;
-- Ownership Interest, Management Mandate, or Representation Mandate;
-- Staff Assignment;
-- role and approval boundary;
-- exact Property, Unit, Offer, participant, transaction, or service scope;
-- purpose and consent;
-- current source-record version and state.
+| Principal | Required context |
+|---|---|
+| Workspace professional | Authenticated account and Personal RIN, active professional context, Organisation BRN and Membership where applicable, and the relevant mandate, assignment and approval limits |
+| Internal operator | Authenticated internal role, named support or operational purpose, exact scope and any elevated approval |
+| Service or integration | Authenticated service identity, approved contract, limited credentials, source binding and permitted operation |
+| External participant | Source-aware party reference, proportionate responder identity and authority assurance, and access limited to the particular request and relationship |
 
-Organisation identifiers, actor identifiers, mandate identifiers, and approval claims from request payloads are references to validate, not authority to trust.
+Each operation also checks the exact Property, Unit, Offer, participant, transaction or job scope; required permission and consent; current source and claim version; validity; and the decision or state transition being requested. A professional session or Personal RIN is not a universal prerequisite for an external client's or provider's scoped response. Recording a contact does not create a verified identity, account, mandate or consent.
+
+Organisation identifiers, actor identifiers, mandate identifiers, and approval claims from request payloads are references to validate, not authority to trust. Possession of an invitation or opening a link does not establish authority. Responses preserve the claim version, responder, source, time and covered scope. Expired, forwarded, duplicate, superseded, partial, disputed and unanswered requests follow the [external-response contract](02_workspace_application.md#professional-workflows-with-external-participants). Required approval stays pending when absent; optional corroboration is not a substitute.
 
 ## Data and consistency
 
@@ -224,7 +224,7 @@ Customer-owned third-party credentials require explicit licensing, security, iso
 
 All production model access goes through the AI module's ModelGateway and task registry.
 
-Callers submit a task with actor, active professional or internal context, source references, purpose, requested output, budget, and correlation identifier. Resident task contexts remain deferred. They do not supply an unrestricted provider prompt or generic database tool.
+Callers submit a task with actor, active professional or internal context, source references, purpose, requested output, budget, and correlation identifier. Consumer Resident tasks and consumer reputation profiling are retired. Callers do not supply an unrestricted provider prompt or generic database tool. Optional AI failure or unavailability must leave the supported professional workflow usable through its manual or deterministic path.
 
 The gateway owns:
 
@@ -260,25 +260,26 @@ Domain truth remains in source modules. Firm memory remains with the firm. A per
 
 ## Payments
 
-The finance module owns obligations, payment intents, payment signals, confirmed Payments, allocations, refunds, reconciliation, receipts, and settlement context.
+The finance module owns obligations, source-attributed external payment evidence, review and reconciliation, Payments, allocations, reversals, refunds and receipt context. A recorded external transfer or cash acknowledgement does not require a fabricated payment intent or provider transaction. Its evidence class and any unresolved amount remain visible under [Financial Entities](../01_Domain_Model/04_financial_entities.md).
 
-Paystack is the current fiat adapter, not Leja's product identity.
+Payment intents, verified provider results and settlement operations apply only to a separately supported execution capability. Paystack is the nominated fiat adapter in that design; this does not establish an implemented integration. Leja's professional value is not dependent on collecting or holding money.
 
 Fiat payment, crypto payment, wallet, custody, escrow, settlement, and integrity anchoring remain separate capabilities with separate approval and compliance requirements.
 
 ## Witnessing and blockchain
 
-Leja qualifies and records a witnessed event before any blockchain action.
+Source changes preserve the required audit and transactional outbox consistency. They do not automatically become witnessed truth. Qualification establishes the exact claim, scope, evidence and authorised confirmation under the [witnessing model](../../product/00_Foundation/03_witnessing_model.md).
 
-```text
-source action
-→ Leja validates and commits domain outcome
-→ witnessed event and outbox record
-→ integrity policy selects treatment
-→ optional signing, batching, anchoring, or smart-contract action
-→ verification and reconciliation
-→ linked integrity proof
+```mermaid
+flowchart TD
+  S["Source action"] --> C["Source, audit and required outbox"]
+  C --> Q{"Claim qualifies?"}
+  Q -->|No| A["Attributed record; missing confirmation visible"]
+  Q -->|Yes| W["Qualified witnessed event"]
+  W --> I["Selected integrity treatment"]
 ```
+
+When qualification is satisfied in the source command, the required source, audit, witness and outbox writes share the appropriate atomic boundary. Later confirmation is a separate attributed operation that revalidates authority and claim version. A provider's completion report, inspection, contractual acceptance, payment confirmation and publication approval establish different facts; none supplies the others. Private work remains useful before a witnessed event exists.
 
 Possible treatments are:
 
@@ -288,7 +289,7 @@ Possible treatments are:
 - individual anchoring;
 - smart-contract execution for a justified shared rule.
 
-Blockchain does not decide whether a Payment, viewing, mandate, maintenance completion, or dispute outcome is true. It may provide independently verifiable integrity for selected final records.
+Blockchain does not decide whether a Payment, viewing, mandate, maintenance completion, or dispute outcome is true. It may provide independently verifiable integrity for selected records after the separately approved signing, verification and reconciliation path works. Integrity is not title, consent, acceptance or institutional recognition. Corrections remain linked and qualify affected Leja-controlled views; external downloads and independently published copies cannot be assumed recalled.
 
 ## Admin boundary
 
@@ -304,4 +305,4 @@ Technology fashion, sidebar structure, or the existence of an external integrati
 
 ## Current implementation status
 
-The architecture describes approved direction and boundaries. Each capability must state whether it is implemented, partial, scaffolded, approved, experimental, or deferred. A diagram, route, model, or provider account is not proof that the complete product capability is live. The [dated source audit](../00_Foundation/03_implementation_status.md) identifies the current auth/identity schema, no-op witness helper, and existing Resident paths; its isolation checklist is required application follow-up. Architecture diagrams and this documentation update do not disable those paths.
+The architecture describes approved direction and boundaries. Each capability must state whether it is implemented, partial, scaffolded, approved, experimental, deferred or retired. A diagram, route, model, or provider account is not proof that the complete product capability is live. The [dated source audit](../00_Foundation/03_implementation_status.md) identifies the current auth/identity schema, no-op witness helper, and existing Resident paths; its retirement and compatibility requirements are application follow-up. Architecture diagrams and this documentation update do not disable those paths. AI, matching, paid distribution, institutional access and payment execution have separate release gates and cannot become prerequisites for useful existing professional work.

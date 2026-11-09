@@ -16,7 +16,7 @@ sidebarTitle: "Service Matching"
 
 This is a target capability supporting professional service delivery through Workspace and approved discovery through Presence. The [source audit](../00_Foundation/03_implementation_status.md) does not establish an implemented service domain or matching function. No Resident backend, Resident account, institutional signal, or federated-computation capability is a prerequisite.
 
-The current professional workflow must remain useful through known-provider selection, enquiries, quotes, scheduling, work records, and follow-up. Basic category, service-area, availability, and job-scope filters can be defined when their source contracts are delivered. Evidence-dependent ranking is an additional evaluated capability, not a condition for a new provider to work or publish an honest capability profile.
+The current professional workflow must remain useful for a provider with an existing external client and a coordinator engaging an existing external provider through enquiries, quotes, scheduling, work records and follow-up. Neither route depends on matching, publication or another subscription. Basic category, service-area, availability, and job-scope filters can be defined when their source contracts are delivered. Evidence-dependent ranking is an additional evaluated capability, not a condition for a new provider to work or publish an honest capability profile.
 
 ## Inputs and ownership
 
@@ -27,14 +27,16 @@ Candidate matching may use:
 - approximate service area and availability;
 - relevant Property, Building, Unit, Room, fixture, or shared-area context;
 - budget and scheduling constraints;
-- permitted completion, repeat-engagement, payment, dispute, and resolution evidence;
+- permitted evidence of the relevant provider's professional work or the current job, including attributed completion, repeat engagement, money and resolution status without treating one as proof of another;
 - source class, period, freshness, coverage, and uncertainty.
 
-The service domain owns the request, quote, job, and outcome. Identity owns the person and organisation. Property owns the physical context. Evidence owns qualified assertions and challenges. Presence exposes an approved projection, and the matcher produces a recommendation; neither creates source truth or a second provider profile.
+The service capability within operations owns the request, quote, job and outcome. Identity owns the person and organisation; an external-party reference does not manufacture a verified identity. Property owns the physical context. Evidence owns qualified assertions and challenges. Presence exposes an approved projection, and the matcher produces a recommendation; neither creates source truth or a second provider profile. Inputs cannot reconstruct consumer Fingerprint dimensions or requester, occupant, applicant or guest reputation across unrelated cases.
 
-## External requester boundary
+## External participant boundary
 
-A requester may remain an external contact. Record the source and scope of supplied information without silently creating Resident activation or verified identity. Confirmation and correction use the approved scoped process, with responder verification proportionate to the action. Silence or refusal does not become acceptance, misconduct, or a negative ranking signal.
+A client, requester or existing provider may remain external. Record the source and scope of supplied information without creating Resident activation, a subscription or verified identity. A professional-entered account remains distinguishable from a direct statement. Confirmation and correction follow the [versioned response and recovery contract](../../product/03_Workspace/07_service_delivery.md#5-obtain-required-decisions-and-offer-scoped-confirmation-or-challenge), with identity and authority assurance proportionate to the action. Expired, forwarded, replayed, superseded and partial responses keep honest state. Silence or refusal does not become acceptance, misconduct, or a negative ranking signal.
+
+Required cost, scope, access and acceptance decisions remain real. A recommendation cannot satisfy them. Source corrections qualify affected recommendations and Leja-controlled claims, and repeat jobs require their own applicable approval, access and consent. Prior relationship evidence is not permission to build a consumer profile.
 
 Only disclose precise location or private evidence when the service relationship and purpose justify it. A public capability profile does not grant access to unrelated clients, jobs, payments, addresses, or history.
 
