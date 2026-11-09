@@ -6,13 +6,16 @@ sidebarTitle: "Property Domain Entities"
 # Property Domain Entities
 
 > **Product authority:**
-> - `.knowledge/product/00_Foundation/01_product_constitution.md`
-> - `.knowledge/product/00_Foundation/06_property_domain_constitution.md`
 >
-> This technical record implements those product truths. Product meaning, user rights, audiences, and priority remain owned by product knowledge.
+> - [Product Constitution](../../product/00_Foundation/01_product_constitution.md)
+> - [Property Domain Constitution](../../product/00_Foundation/06_property_domain_constitution.md)
+> - [Contextual authority and assignment filter](../../product/02_Trust_and_Safety/02_contextual_trust_views.md#mandate-and-assignment-filter)
+>
+> This technical record maps those product rules to conceptual entities. Product meaning, user rights, audiences, and priority remain owned by product knowledge.
+
 ## Physical truth, rights, commercial activity, occupancy, records, and projections
 
-Conceptual domain model only. Persistence lives in `backend/prisma`. The Property Domain Constitution is authoritative.
+Conceptual domain model only. Persistence lives in `backend/prisma`. These definitions do not establish implemented access enforcement. The Property Domain Constitution is authoritative.
 
 ## Physical truth
 
@@ -20,7 +23,7 @@ Conceptual domain model only. Persistence lives in `backend/prisma`. The Propert
 
 The root physical asset or site linked to a Property PIN. It holds physical classification, root location evidence, verification tier, Buildings or Blocks, shared areas, and property-wide condition.
 
-A Property is not org-owned by default and is not soft-deleted merely because a Workspace stops managing it. Workspace visibility comes through ownership, mandates, assignments, and consent.
+A Property is not org-owned by default and is not soft-deleted merely because a Workspace stops managing it. Professional Workspace access to its protected records follows the applicable authority relationship, exact scope, role, approval limits, and purpose-specific consent. Ownership, mandates, and staff assignment are evaluated in their relevant operating contexts rather than imposed as cumulative prerequisites on every actor. External clients retain the permissions of their own supported interactions.
 
 ### Building or Block
 
@@ -77,13 +80,13 @@ Authority to create or negotiate an Offer, publish Listings, conduct viewings, r
 
 ### Staff Assignment
 
-Assignment of a Workspace member to work inside an active mandate. Assignment cannot expand mandate authority.
+Assignment of a current firm member to work within the firm's valid authority and the assignment's exact scope. For delegated work, it remains inside the active mandate. Assignment cannot expand the firm's authority.
 
 ## Commercial activity
 
 ### Offer
 
-The commercial proposition over a Property or Unit. It records target, intent, tenure, price, currency, frequency, deposits, fees, available dates, duration rules, eligibility, cancellation terms, negotiation rules, and responsible mandate.
+The commercial proposition over a Property or Unit. It records target, intent, tenure, price, currency, frequency, deposits, fees, available dates, duration rules, eligibility, cancellation terms, negotiation rules, and the responsible authority relationship for the operating context.
 
 Canonical intents include long-term residential rent, furnished or serviced residence, short-term stay, commercial lease, sale, land sale or lease, event booking, and workspace booking.
 
@@ -103,7 +106,7 @@ Time-based availability for Units used by stays, hotels, venues, and other booka
 
 A time-bounded relationship between a person or organisation and a Unit. It records occupancy type, dates, state, and source Agreement or Booking.
 
-`Resident` is a product audience and person context, not the occupancy row itself.
+A resident or guest describes a person's relationship to the Unit. Recording that relationship does not require or create an account. Resident is retired as a separate product; the Occupancy record remains part of the professional property context.
 
 ### Agreement
 
@@ -111,7 +114,7 @@ A tenancy, lease, licence, management, sale, or other formal agreement. It refer
 
 ### Application
 
-A person's request to proceed under an Offer. It references Offer, Listing source, target Unit or Property, consent, document readiness, derived signals, decision, and timestamps.
+A person's request to proceed under an Offer. It references Offer, Listing source, target Unit or Property, purpose-specific consent, supplied requirements, document readiness, decision, and timestamps. Any derived view stays within the [current Application's information and authority boundaries](../../product/02_Trust_and_Safety/02_contextual_trust_views.md#principal-or-professional-viewing-an-applicant), retaining source, verification, correction, and dispute status. It does not create a consumer reputation profile or treat missing Leja history as a negative signal.
 
 ### Reservation
 
@@ -185,7 +188,7 @@ Read models derived from source records. Every aggregate declares its scope, per
 
 ### Presence profile
 
-Public or consented projection of professional identity, active mandates, represented property classes, witnessed outcomes, response behaviour, and Listings. It cannot exaggerate mandate scope.
+Public or consented projection of professional identity, current authority, represented property classes, witnessed outcomes, response behaviour, and Listings. It cannot exaggerate the scope of that authority or turn historical attribution into current permission.
 
 ## Invariants
 
@@ -196,5 +199,7 @@ Public or consented projection of professional identity, active mandates, repres
 - Listing and Portfolio do not own physical records.
 - Media remains attached to physical scope.
 - All events preserve the most precise applicable scope.
-- Workspace access requires mandate and assignment authority.
+- Professional Workspace access to protected scoped records and bounded service participation require the [authority applicable to the actor and action](../../product/02_Trust_and_Safety/02_contextual_trust_views.md#mandate-and-assignment-filter): valid solo mandate, verified Ownership Interest with explicit self-management, staff membership and assignment within the firm's valid authority, or permission for the specific service request or engagement.
+- External client interactions use their own relationship-specific record/action permissions, purpose, and appropriate consent. They require no ownership, property mandate, firm membership, or Staff Assignment; they preserve privacy, correction, and dispute rights without granting professional authority, exposing unrelated records, or automatically creating an account. Ordinary account and personal-profile operations likewise do not require property authority or grant it.
+- Expiry or revocation ends access granted by the affected relationship while preserving legitimate historical attribution.
 - UI category names cannot become persistence entities without a domain reason.
