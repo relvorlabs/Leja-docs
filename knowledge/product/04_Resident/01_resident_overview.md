@@ -19,6 +19,10 @@ Housing and stay history, Agreements or Bookings, occupancy, payments, deposits,
 
 ### Service Provider Identity
 
+**Workspace-first note:** Service provider capability is currently implemented as a Workspace + Presence feature, not a Resident surface track. Providers operate inside Workspace and publish track records via Presence. Requester confirmation does not require a Resident account. This section remains for future reference when the Resident surface is reintroduced.
+
+
+
 Property-adjacent work, communication, completion evidence, payment outcomes, repeat engagement, and disputes.
 
 ### Property Consumer Identity

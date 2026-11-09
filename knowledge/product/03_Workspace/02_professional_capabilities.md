@@ -296,3 +296,15 @@ The product must never present staff as unable to manage leads, Listings, collec
 - Staff capability is preserved inside assigned scope.
 - One Unit’s state cannot change sibling Units or the whole multi-unit Property.
 - AI prepares and recommends; authorised humans confirm consequential truth.
+
+
+## Service Provider Capability (Workspace + Presence)
+
+Service providers (plumbers, electricians, cleaners, movers, etc.) operate as professionals inside Workspace.
+
+- They log jobs, completion evidence, pricing adherence, and outcomes directly in Workspace.
+- Presence surfaces the resulting track record as approved story moments and service capability claims.
+- Requester confirmation, when required, occurs through Workspace communication or simple confirmation flows; a full Resident account is not required.
+- This is the same one-sided loop described in Presence: the provider builds the record, Presence publishes it.
+
+This capability is part of the single Leja product for professionals. It is not a separate product or a current Resident track.
