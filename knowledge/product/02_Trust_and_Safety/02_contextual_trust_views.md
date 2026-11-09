@@ -19,7 +19,7 @@ Resident is retired as a separate product. The former consumer Trust Fingerprint
 - Property, Unit, Offer, Listing, mandate, Agreement, Booking, and Payment are separate records.
 - Third parties receive qualified or derived signals unless raw evidence is explicitly required and consented.
 - Exact addresses, identities, ownership evidence, and financial details are not public merely because a Listing exists.
-- Workspace visibility is filtered by active mandate and Staff Assignment before role permissions are evaluated.
+- Workspace visibility follows the [authority and assignment filter](#mandate-and-assignment-filter) for the relevant operating context before role permissions are evaluated.
 - Every signal retains its source actor, physical scope, source record, outcome, and consent.
 - A professional claim, source document, participant confirmation, inspection, inference, and publication approval retain distinct labels.
 - Current authority and historical attribution remain distinct. Expiry, correction, or dispute qualifies the relevant view; an old result does not grant current authority.
@@ -72,7 +72,7 @@ This does not authorise a residential-stability, payment-consistency, market-ser
 
 Must not see exact previous addresses, unrelated counterparties, unrestricted income or bank details, private searches, other applications, or records unrelated to the Offer.
 
-A professional can view only applicants inside an active Representation or Management Mandate and current Staff Assignment.
+A solo professional may view only applicants within an active Representation or Management Mandate that permits the action. A self-managing principal instead needs a verified Ownership Interest and explicit self-management context for that Property or Unit. Staff additionally need current firm membership and a Staff Assignment within the firm's valid authority. All access remains limited to the relevant Application and Offer, purpose, and permission.
 
 ## Institution viewing a person
 
@@ -104,13 +104,15 @@ Must not see unrelated residential, financial, search, service, or application r
 
 Before Workspace access, Leja resolves:
 
-1. active ownership, Management Mandate, or Representation Mandate;
+1. the actor's applicable authority and relationship: a verified Ownership Interest with explicit self-management, a valid Management or Representation Mandate, or permitted participation in a specific service request or engagement;
 2. exact Property, Unit, Offer, or service scope;
-3. current Staff Assignment;
+3. for staff actions, current firm membership and Staff Assignment within the firm's valid authority;
 4. role and approval boundary;
 5. valid purpose-specific consent.
 
-Organisation membership alone does not grant access to every record.
+The [professional capability model](../03_Workspace/02_professional_capabilities.md#one-professional-capability-model) and [principal operating contexts](../03_Workspace/03_principal_and_owner_capabilities.md#self-managing-principal) define these authority rules. A recorded ownership claim does not establish a verified Ownership Interest or activate self-management. Organisation membership alone does not grant access to every record, and a Staff Assignment cannot expand the firm's authority.
+
+For service work, the [request-specific view](#service-provider-viewing-a-request) limits disclosure before agreement and during an accepted engagement. A request or job does not grant ownership, management authority, applicant access, or permission to enter a property. Required scope, spending, and access approvals still apply. An external provider's participation does not require a Workspace account or create one.
 
 ## Consent
 
