@@ -6,26 +6,25 @@ sidebarTitle: "Architecture Overview"
 # Architecture Overview
 
 > **Product authority:**
-> - `.knowledge/product/00_Foundation/01_product_constitution.md`
-> - `.knowledge/product/00_Foundation/02_surface_model.md`
-> - `.knowledge/product/00_Foundation/07_product_priorities_and_release.md`
+> - [01 product constitution](../../product/00_Foundation/01_product_constitution.md)
+> - [02 surface model](../../product/00_Foundation/02_surface_model.md)
+> - [07 product priorities and release](../../product/00_Foundation/07_product_priorities_and_release.md)
 >
 > This technical record implements those product truths. It does not redefine participants, rights, page meaning, or release priority.
 
-## Runtime shape
+## Target runtime shape
 
-Leja uses one backend application core for Workspace, Resident, Admin, public projections, and approved partner access.
+Leja uses one backend application core for professional operations, approved Presence/public projections, internal operations, and scoped external participation. Workspace and Presence are parts of one product. Neither requires a Resident session, activation, or deployment.
 
-```text
-Workspace frontend ─┐
-Resident frontend  ─┼─> NestJS application core
-Admin frontend     ─┤        │
-Public/partner APIs ┘        ├─ domain modules
-                              ├─ application services and policy
-                              ├─ PostgreSQL
-                              ├─ API, worker, scheduler
-                              └─ external adapters
-```
+| Entry point | Current delivery boundary | Source ownership |
+|---|---|---|
+| Workspace | Professional, owner, firm, hospitality, and service operations | Calls shared application services and domain modules |
+| Presence/public projection | Approved visibility and enquiry intake supporting that professional work | Publishes scoped projections; does not own identity, property, money, or job truth |
+| Admin | Internal support, review, correction, and platform operations | Uses governed operations in the same application core |
+| External participant or approved partner | Narrow purpose and relationship access without required Resident enrolment | Acts only through scoped contracts, with identity and evidence qualification |
+| Resident | Deferred reference audience, excluded from current delivery dependencies | A later approved projection would reuse the same source records |
+
+The application core owns domain rules and persistence. API, worker, scheduler, and external adapters are target process boundaries. The [source audit](../00_Foundation/03_implementation_status.md) records which code exists and which parts are not implemented; this table is not a deployed-topology inventory.
 
 The surfaces do not maintain separate copies of Property, Unit, Offer, Listing, Application, Agreement, Booking, Occupancy, Charge, Payment, Communication, or evidence truth.
 
@@ -98,7 +97,7 @@ Some capabilities may share a module while the product is small. They may not sh
 
 - `frontend/web`: landing, authentication entry, onboarding, public and partner-facing pages
 - `frontend/workspace`: professional and firm operating experience
-- `frontend/resident`: individual residential and property participation
+- `frontend/resident`: existing application code for a deferred audience; current release isolation must be implemented and verified separately
 - `frontend/admin`: internal support, review, compliance, recovery, and platform operations
 
 Frontends render authorised state and submit commands. They do not call Prisma, own financial calculations, or implement domain transitions.
@@ -126,7 +125,7 @@ In local development these processes may run together. Production isolation does
 
 ### First-party applications
 
-Workspace, Resident, and Admin may use GraphQL for composed views and commands where the graph shape is useful.
+Workspace and Admin may use GraphQL for composed views and commands where the graph shape is useful. Public Presence and external-participant operations use only their scoped contracts. A future Resident projection would reuse application services but is not a current contract consumer to implement.
 
 Persisted operations, depth and complexity limits, cursor pagination, batching, response-size limits, timeouts, and per-operation observability apply.
 
@@ -225,7 +224,7 @@ Customer-owned third-party credentials require explicit licensing, security, iso
 
 All production model access goes through the AI module's ModelGateway and task registry.
 
-Callers submit a task with actor, Workspace or Resident context, source references, purpose, requested output, budget, and correlation identifier. They do not supply an unrestricted provider prompt or generic database tool.
+Callers submit a task with actor, active professional or internal context, source references, purpose, requested output, budget, and correlation identifier. Resident task contexts remain deferred. They do not supply an unrestricted provider prompt or generic database tool.
 
 The gateway owns:
 
@@ -305,4 +304,4 @@ Technology fashion, sidebar structure, or the existence of an external integrati
 
 ## Current implementation status
 
-The architecture describes approved direction and boundaries. Each capability must state whether it is implemented, partial, scaffolded, approved, experimental, or deferred. A diagram, route, model, or provider account is not proof that the complete product capability is live.
+The architecture describes approved direction and boundaries. Each capability must state whether it is implemented, partial, scaffolded, approved, experimental, or deferred. A diagram, route, model, or provider account is not proof that the complete product capability is live. The [dated source audit](../00_Foundation/03_implementation_status.md) identifies the current auth/identity schema, no-op witness helper, and existing Resident paths; its isolation checklist is required application follow-up. Architecture diagrams and this documentation update do not disable those paths.

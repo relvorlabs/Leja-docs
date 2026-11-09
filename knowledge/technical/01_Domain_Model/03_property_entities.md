@@ -6,13 +6,13 @@ sidebarTitle: "Property Domain Entities"
 # Property Domain Entities
 
 > **Product authority:**
-> - `.knowledge/product/00_Foundation/01_product_constitution.md`
-> - `.knowledge/product/00_Foundation/06_property_domain_constitution.md`
+> - [01 product constitution](../../product/00_Foundation/01_product_constitution.md)
+> - [06 property domain constitution](../../product/00_Foundation/06_property_domain_constitution.md)
 >
 > This technical record implements those product truths. Product meaning, user rights, audiences, and priority remain owned by product knowledge.
 ## Physical truth, rights, commercial activity, occupancy, records, and projections
 
-Conceptual domain model only. Persistence lives in `backend/prisma`. The Property Domain Constitution is authoritative.
+Target domain model only. The canonical application schema is `packages/shared-types/prisma/schema.prisma`; property and business-domain models are absent from the [audited snapshot](../00_Foundation/03_implementation_status.md). The Property Domain Constitution is authoritative. Occupants, applicants, guests, and counterparties can be represented through appropriately scoped participation/contact records without Resident enrolment. Contact information is not proof of identity or authority.
 
 ## Physical truth
 
@@ -103,7 +103,7 @@ Time-based availability for Units used by stays, hotels, venues, and other booka
 
 A time-bounded relationship between a person or organisation and a Unit. It records occupancy type, dates, state, and source Agreement or Booking.
 
-`Resident` is a product audience and person context, not the occupancy row itself.
+The deferred Resident audience is not the occupancy relationship. The current application's `Resident` Prisma model is an activation record, not the target Occupancy entity; an occupant does not need that activation record for a professional to manage a valid relationship.
 
 ### Agreement
 

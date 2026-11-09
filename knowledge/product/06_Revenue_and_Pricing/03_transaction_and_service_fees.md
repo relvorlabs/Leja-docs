@@ -7,7 +7,9 @@ sidebarTitle: "Fees"
 
 ## Status: ACTIVE fee principles; exact rates PROVISIONAL
 
-A payer should see the obligation, amount, Leja fee, applicable tax, total, refund implications, and service provider before authorising payment.
+These are guardrails for a separately supported fee-bearing capability, not a claim that Leja currently collects rent or operates a payment rail. External payment logging and reconciliation must remain understandable without creating a transaction fee merely because a record exists.
+
+Where a released flow does authorise payment, a payer should see the obligation, amount, Leja fee, applicable tax, total, refund implications, and service provider before authorising it.
 
 ## Payment fees
 

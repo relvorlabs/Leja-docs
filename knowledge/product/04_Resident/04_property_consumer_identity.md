@@ -5,9 +5,15 @@ sidebarTitle: "Finding Property"
 
 # Track 3 — Property Market Participation
 
-Track 3 is where Resident consumes Workspace supply. The Property Domain Constitution governs the underlying Property, Unit, Offer, and Listing records.
+## Status: DEFERRED individual experience
 
-Resident does not browse separate separate source of truths called apartments, spaces, short-let, Stay, and listings. It browses published Listings of active Offers over canonical physical inventory.
+This is retained design context for a possible future Resident experience. It is outside the current build, public navigation, release gates, and commercial offering. Current professional work uses Workspace and its Presence publishing capability without requiring Resident activation. The [Workspace-first decision](../00_Foundation/05_product_decision_register.md#workspace-first-scope) governs any reconsideration.
+
+The permission, evidence, privacy, correction, and dispute principles still constrain records about individuals. They do not depend on launching this application.
+
+This deferred design describes how a future Resident view could discover authorised Workspace supply. The Property Domain Constitution governs the underlying Property, Unit, Offer, and Listing records.
+
+A future Resident view must not create separate inventory sources called apartments, spaces, short-let, Stay, and listings. It browses published Listings of active Offers over canonical physical inventory.
 
 ```text
 Property -> Unit -> Offer -> Listing -> Resident discovery result

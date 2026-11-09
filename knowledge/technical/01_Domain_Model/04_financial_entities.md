@@ -6,15 +6,17 @@ sidebarTitle: "Financial Entities"
 # Financial Evidence and Ledger Entities
 
 > **Product authority:**
-> - `.knowledge/product/00_Foundation/01_product_constitution.md`
-> - `.knowledge/product/00_Foundation/06_property_domain_constitution.md`
+> - [01 product constitution](../../product/00_Foundation/01_product_constitution.md)
+> - [06 property domain constitution](../../product/00_Foundation/06_property_domain_constitution.md)
 >
 > This technical record implements those product truths. Product meaning, user rights, audiences, and priority remain owned by product knowledge.
 
-Conceptual model only. Persistence belongs in `backend/prisma`. Money does not
+Target model only. The canonical application schema is `packages/shared-types/prisma/schema.prisma`; these financial models are not present in the [audited snapshot](../00_Foundation/03_implementation_status.md). Money does not
 live in UI state, a GraphQL resolver, or a generic payment status. The financial
 model is the source of truth for obligations, Paystack-confirmed value,
 allocations, fees, refunds, and reconciliation.
+
+Professional payment logging and reconciliation must work for off-platform payments without Resident enrolment or Leja holding funds. Reported value, evidence, review, confirmed value, and reversals remain distinct. Paystack and other provider-specific entities below describe optional approved adapter contracts, not a prerequisite for every record or a claim that collection, settlement, custody, escrow, or provider integration is live.
 
 ## Core entities
 

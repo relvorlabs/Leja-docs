@@ -5,10 +5,12 @@ sidebarTitle: "AI Execution & Memory"
 
 # AI Execution and Memory Entities
 
+**Scope and status:** Target AI structures for Workspace and governed internal operations; see the [source audit](../00_Foundation/03_implementation_status.md) for implementation limits. Resident-specific tasks and memory contexts are deferred. Their future compatibility must not require current Resident activation or data collection.
+
 > **Product authority:**
-> - `.knowledge/product/03_Workspace/05_workspace_intelligence.md`
-> - `.knowledge/product/04_Resident/06_resident_intelligence.md`
-> - `.knowledge/product/07_Compliance_and_Consent/05_ai_decision_limits.md`
+> - [05 workspace intelligence](../../product/03_Workspace/05_workspace_intelligence.md)
+> - [06 resident intelligence](../../product/04_Resident/06_resident_intelligence.md)
+> - [05 ai decision limits](../../product/07_Compliance_and_Consent/05_ai_decision_limits.md)
 >
 > This record models AI operations and memory without turning model output into domain truth.
 
@@ -36,7 +38,7 @@ It includes:
 
 - request and correlation identifiers;
 - actor Personal RIN or service principal;
-- Workspace, Resident, Admin, or system context;
+- Workspace, Admin, or system context; Resident context only after a separate future activation decision;
 - firm or solo operating context where applicable;
 - task definition and version;
 - source references and versions;

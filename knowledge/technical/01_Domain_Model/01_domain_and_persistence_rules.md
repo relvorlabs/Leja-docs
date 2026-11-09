@@ -6,13 +6,15 @@ sidebarTitle: "Data Model Doctrine"
 # Data Model Doctrine
 
 > **Product authority:**
-> - `.knowledge/product/00_Foundation/01_product_constitution.md`
-> - `.knowledge/product/00_Foundation/06_property_domain_constitution.md`
+> - [01 product constitution](../../product/00_Foundation/01_product_constitution.md)
+> - [06 property domain constitution](../../product/00_Foundation/06_property_domain_constitution.md)
 >
 > This technical record implements those product truths. Product meaning, user rights, audiences, and priority remain owned by product knowledge.
 ## Principles governing every Leja entity and projection
 
-This folder describes conceptual domain entities, relationships and invariants. Persistence lives in `backend/prisma`. The Property Domain Constitution governs all property-related modelling.
+This folder describes target domain entities, relationships, and invariants. The application's canonical persisted schema is `packages/shared-types/prisma/schema.prisma`; `backend/prisma/schema.prisma` is an explanatory placeholder in the [audited snapshot](../00_Foundation/03_implementation_status.md). That snapshot is auth and identity only. Describing Property, financial, service, or evidence entities here does not establish that their tables, modules, or contracts exist. The Property Domain Constitution governs property-related modelling.
+
+The current delivery scope is Workspace with Presence and approved external-participant access. Domain records must not require a Resident activation row, a Resident session, or a second identity. A future Resident projection may reuse them only under its own relationship, purpose, and access rules.
 
 ## Rule 0: Separate Model Boundaries
 

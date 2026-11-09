@@ -5,15 +5,17 @@ sidebarTitle: "Resident Application"
 
 # Resident Application Architecture
 
+> **DEFERRED REFERENCE.** This is not a current build, deployment, onboarding, or release requirement. Current professional work and service delivery must succeed without Resident. These flows describe what a later, explicitly approved individual projection could do. The [source audit](../00_Foundation/03_implementation_status.md) separately records existing Resident code and the uncompleted isolation work.
+
 > **Product authority:**
-> - `.knowledge/product/00_Foundation/02_surface_model.md`
-> - `.knowledge/product/04_Resident/01_resident_overview.md`
+> - [02 surface model](../../product/00_Foundation/02_surface_model.md)
+> - [01 resident overview](../../product/04_Resident/01_resident_overview.md)
 >
 > This record implements those product truths without creating Resident-owned copies of shared records.
 
 ## Scope
 
-Resident supports individual identity, residential records, service participation, property discovery, Applications, stays, payments, communication, consent, correction, and AI-assisted explanation.
+If reactivated by an explicit product decision, Resident could present individual identity, residential records, property discovery, Applications, stays, payments, communication, consent, correction, and AI-assisted explanation. Current provider operations and market visibility belong to [Workspace service delivery](../../product/03_Workspace/07_service_delivery.md) and Presence.
 
 The Resident frontend renders authorised application operations from the same backend core used by Workspace and Admin.
 
@@ -24,7 +26,7 @@ It does not own identity, Property, Application, Agreement, Booking, Payment, co
 - Identity operations claim and review Personal RIN and assurance state.
 - Residential operations present purpose-limited Agreements, Bookings, occupancy, Charges, Payments, deposits, maintenance, exits, disputes, and resolutions.
 - Property-consumer operations handle discovery, saves, viewing requests, Applications, Bookings, and purchase enquiries over Property, Unit, Offer, and Listing truth.
-- Service operations handle requests, quotes, acceptance, completion evidence, Payment context, review, and resolution.
+- A future individual service view may expose only the participant's permitted part of existing service requests, quotes, acceptance, completion evidence, Payment context, review, and resolution. It must not replace the current Workspace service owner or become a prerequisite for a provider or requester.
 - Consent operations grant, inspect, expire, revoke, and audit purpose-limited access.
 - Intelligence operations explain scoped records and prepare actions through governed tools.
 
@@ -90,4 +92,4 @@ Payments, holds, refunds, payouts, custody, and escrow follow separately approve
 
 ## Implementation status
 
-Each capability states its own implementation status. The existence of this architecture record does not mean every Resident capability is live.
+The audience and its new capability work remain DEFERRED. This reference is not evidence that Resident isolation has already been implemented, that existing routes have been removed, or that these flows are live. Existing identities, activation records, source history, and participant rights need explicit migration/compatibility treatment as described in the [source audit](../00_Foundation/03_implementation_status.md).

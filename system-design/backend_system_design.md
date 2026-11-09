@@ -1,6 +1,12 @@
 # Leja Backend System Design
 
-**Product:** Leja | **Component:** `apps/backend/` (NestJS) | **Status:** Authoritative | **Date:** 02 Apr 2026
+> **Historical design, not current implementation authority.** This April 2026 record is retained to explain earlier thinking. Its folder trees, API/auth assumptions, sample code, technology versions, and deployment instructions are not the current build contract. Do not execute or copy them as current instructions.
+>
+> Current product scope is one Leja professional experience: Workspace with Presence, with Resident deferred. Use the [technical index](../knowledge/technical/00_Foundation/00_master_index.md), [architecture overview](../knowledge/technical/02_System_Architecture/01_architecture_overview.md), [delivery gates](../knowledge/technical/00_Foundation/02_delivery_and_release.md), and [pinned source audit](../knowledge/technical/00_Foundation/03_implementation_status.md). Existing Resident application paths still require explicit isolation work; this historical document does not prove they are disabled.
+>
+> Authority claims, “locked” labels, example outputs, and implementation statements below belong to this historical snapshot only. They do not override the current shared-domain model, scoped external-participant access, evidence qualification, or human approval rules.
+
+**Product:** Leja | **Component:** `apps/backend/` (NestJS) | **Status:** HISTORICAL / SUPERSEDED | **Date:** 02 Apr 2026
 
 > Backend is the **unified brain**. All business logic, domain entities, AI, and async jobs live here. GraphQL is the only API surface. Frontend has zero business logic.
 

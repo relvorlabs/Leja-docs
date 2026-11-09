@@ -29,9 +29,14 @@ files from `.brand-design`.
 
 ## Product Rule
 
-Leja is one residential ecosystem operating system. Web, Professional, Resident,
-and Admin can have app-shell defaults, but they all draw from the same shared
-theme and component system.
+Leja is one product. The public web experience, Workspace and its Presence
+publishing capability, and internal Admin use the same shared theme and component
+system, with only the permitted app-shell defaults.
+
+Resident is a deferred audience. Retained Resident source may still use the shared
+design system, but it does not create a current build or launch requirement. The
+[Workspace-first decision](../knowledge/product/00_Foundation/05_product_decision_register.md#workspace-first-scope)
+governs current scope.
 
 When a future visual decision is needed, update `packages/ui/src/theme` and the
 relevant shared component in `@leja/ui`, then keep this folder as guidance only.

@@ -26,9 +26,11 @@ This creates recurring problems:
 
 Leja turns qualified activity into attributed, explainable, purpose-limited records that remain connected to the right person, organisation, Property, Unit, agreement, booking, payment, or service context.
 
-## Two product audiences
+## One product, current professional focus
 
-Leja has two audience-facing product surfaces.
+Leja currently focuses on professional work in Workspace. Presence is the approved market-facing projection of that work, not a separate product, account, operating system, or source of domain truth.
+
+Professional work must be useful with no Resident accounts or sessions. Clients, occupants, applicants, guests, payers, and service requesters can remain external participants with appropriate rights and relationship context.
 
 ### Workspace
 
@@ -39,21 +41,22 @@ Workspace is for formal property-side work by:
 - firm owners and authorised supervisors;
 - principals and owners;
 - hospitality operators;
+- independent or firm-based property service providers;
 - authorised accounts and operations staff.
 
-### Resident
+### Deferred individual experience
 
-Resident is for individuals participating as:
+Resident is outside the current build and market offering. A future decision may introduce purpose-limited individual access for:
 
 - residents and occupants;
 - property seekers and applicants;
 - guests and buyers;
-- service providers and requesters;
+- service requesters and providers reviewing their personal participation, without moving current professional service delivery out of Workspace;
 - diaspora payers;
 - individual hosts;
 - people controlling access to their own records.
 
-Resident is not a tenant-only application. Workspace and Resident are two views of one ecosystem.
+These possible future contexts are broader than tenancy. They must reuse the same identities and source records with explicit permission. Their existence in the long-term model does not make Resident a prerequisite for Workspace or Presence.
 
 ### Other contexts
 
@@ -106,7 +109,7 @@ A professional cannot operate as solo and staff at the same time for the same pr
 
 Joining a firm ends or suspends the active solo operating context. Leaving the firm ends current firm access and authority. Neither transition erases the person's earlier work, proof, outcomes, or attribution.
 
-A person may still hold unrelated individual contexts at the same time, such as resident, buyer, guest, service requester, or property owner.
+A person may still hold unrelated real-world individual contexts at the same time, such as resident, buyer, guest, service requester, or property owner. Recognising those relationships does not activate Resident or require a second identity.
 
 ## Identity structure
 
@@ -141,4 +144,6 @@ No product document should require a reader to understand Leja's internal engine
 
 Leja is under active build. The knowledge base defines intended and approved product behaviour, but it must not be used to claim that every described capability is already live.
 
-The current product priority is to complete the smallest trustworthy loop connecting identity, scoped authority, Property and Unit truth, Workspace action, Resident participation, payment or obligation context, communication, and durable evidence.
+The current priority is a complete professional workflow connecting identity, scoped authority, Property and Unit truth, Workspace action, obligation or service context, communication, qualified evidence, and approved Presence publication. Counterparty participation may strengthen evidence but must not be required merely to use the professional tool.
+
+The [release priorities](07_product_priorities_and_release.md) define the current gates. Resident can be reconsidered only through the [Workspace-first decision](05_product_decision_register.md#workspace-first-scope); it is not an implied next release.

@@ -5,7 +5,11 @@ sidebarTitle: "Living"
 
 # Leja Living
 
-## Status: PROVISIONAL product family
+## Status: DEFERRED individual experience
+
+This is retained design context for a possible future Resident experience. It is outside the current build, public navigation, release gates, and commercial offering. Current professional work uses Workspace and its Presence publishing capability without requiring Resident activation. The [Workspace-first decision](../00_Foundation/05_product_decision_register.md#workspace-first-scope) governs any reconsideration.
+
+The permission, evidence, privacy, correction, and dispute principles still constrain records about individuals. They do not depend on launching this application.
 
 Leja Living groups optional home-life capabilities that become useful after a person has an active residential, stay, ownership, or service context.
 
@@ -35,4 +39,4 @@ Leja must not present a referral as a product it owns, a credit decision it make
 
 ## Release rule
 
-A Living capability proceeds only when it strengthens an existing residential or Property loop, has a clear operating owner, protects sensitive information, and does not distract from the core Workspace and Resident experience.
+Living remains deferred. Reconsideration requires the explicit Resident scope decision, a defined participant outcome, a clear operating owner, and privacy and support readiness. Existing Workspace maintenance and service operations are not deferred merely because a similar future household experience appears here.

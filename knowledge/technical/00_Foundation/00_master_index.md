@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Technical knowledge explains how Leja is engineered to deliver the product truth defined in `.knowledge/product/**`.
+Technical knowledge explains how Leja is engineered to deliver the product truth defined in `knowledge/product/**`.
 
 It owns architecture, domain implementation, APIs, integrations, AI systems, payment mechanics, billing mechanics, security controls, integrity proofs, internal operations, migrations, testing, observability, and rollback.
 
@@ -32,34 +32,29 @@ If implementation cannot satisfy product truth, implementation is incomplete. Pr
 - **EXPERIMENTAL**: reversible trial.
 - **DEFERRED**: not being built now.
 
-A detailed design is not proof that working code exists. Every technical record must distinguish decision state from implementation status.
+A detailed design is not proof that working code exists. Every technical record must distinguish decision state from implementation status. Start with the [pinned application source audit](03_implementation_status.md), which records source presence, placeholders, missing domains, existing Resident paths, and the application isolation work still required. Source inspection alone does not meet the IMPLEMENTED definition above.
+
+The active delivery scope is Workspace with Presence in one Leja product. Resident-specific architecture and individual AI are deferred references. Their documents do not add current build, API, deployment, or acceptance prerequisites. The April 2026 files in `system-design/` are superseded historical material; use the current architecture and source audit for implementation decisions.
 
 ## Authority map
 
 1. `01_engineering_decisions.md` owns major architecture choices, reasons, constraints, and review conditions.
 2. `02_delivery_and_release.md` maps product priorities to implementation capabilities and release gates.
-3. `../01_Domain_Model/` owns domain, persistence, event, and migration structures.
-4. `../02_System_Architecture/` owns application, process, frontend, module, and integration boundaries.
-5. `../03_AI_Systems/` owns model access, tools, agents, evaluation, cost, memory, and AI governance.
-6. `../04_Payments_Billing_and_External_Access/` owns provider integration, financial records, usage, entitlements, invoicing, APIs, and external developer access.
-7. `../05_Trust_Integrity_and_Blockchain/` owns evidence lifecycle, signing, integrity commitments, anchoring, and reconciliation.
-8. `../06_Privacy_Compliance_and_Security/` owns consent enforcement, sensitive-data controls, security, bias review, and compliance operations.
-9. `../07_Product_Surface_Contracts/` owns technical readiness contracts for product surfaces and capability families.
-10. `../08_Internal_Operations/` owns Admin, support, review, and platform-operations tooling.
+3. [Application source status](03_implementation_status.md) owns the dated source inventory and release-isolation handoff.
+4. `../01_Domain_Model/` owns target domain, persistence, event, and migration structures.
+5. `../02_System_Architecture/` owns application, process, frontend, module, and integration boundaries.
+6. `../03_AI_Systems/` owns model access, tools, agents, evaluation, cost, memory, and AI governance.
+
+Financial, integrity, consent, surface-contract, and internal-operations boundaries are currently described in the existing domain, architecture, governance, and delivery records. Dedicated folders for those topics have not been established in this repository; planned folder names are not available implementation references.
 
 A scoped file may expand its owner. It may not create a second global authority.
 
 ## Technical map
 
-- `00_Foundation/`: engineering decisions and delivery model
+- `00_Foundation/`: engineering decisions, delivery model, and pinned implementation status
 - `01_Domain_Model/`: domain entities, persistence, events, migrations, and consistency rules
 - `02_System_Architecture/`: application boundaries, processes, shared services, frontends, and module interaction
 - `03_AI_Systems/`: model gateway, tools, agents, evaluation, memory, and derived intelligence
-- `04_Payments_Billing_and_External_Access/`: payment providers, accounting, usage billing, APIs, webhooks, and independent developer access
-- `05_Trust_Integrity_and_Blockchain/`: witness lifecycle, integrity proofs, blockchain intents, retries, and reconciliation
-- `06_Privacy_Compliance_and_Security/`: consent enforcement, security, data protection, payment compliance, and bias audits
-- `07_Product_Surface_Contracts/`: implementation contracts tied to product outcomes
-- `08_Internal_Operations/`: Admin, support, fraud review, compliance review, and operational resolution
 
 Technical numbering restarts independently from product numbering.
 

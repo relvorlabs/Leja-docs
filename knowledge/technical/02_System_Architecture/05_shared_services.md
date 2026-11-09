@@ -5,10 +5,12 @@ sidebarTitle: "Shared Services"
 
 # Shared Services
 
+**Design status:** Target shared capabilities for the professional release. This is not an implemented-service inventory; see the [source audit](../00_Foundation/03_implementation_status.md). These capabilities must not require Resident activation or deployment, and must preserve scoped external-participant access and correction rights.
+
 > **Product authority:**
-> - `.knowledge/product/00_Foundation/02_surface_model.md`
-> - `.knowledge/product/03_Workspace/05_workspace_intelligence.md`
-> - `.knowledge/product/08_Communication/01_communication_and_reviews.md`
+> - [02 surface model](../../product/00_Foundation/02_surface_model.md)
+> - [05 workspace intelligence](../../product/03_Workspace/05_workspace_intelligence.md)
+> - [01 communication and reviews](../../product/08_Communication/01_communication_and_reviews.md)
 >
 > Shared services support multiple capability modules. They do not become alternate owners of product truth.
 

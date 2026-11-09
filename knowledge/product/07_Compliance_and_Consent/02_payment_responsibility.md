@@ -7,12 +7,12 @@ sidebarTitle: "Payments"
 
 ## Status: LOCKED product boundary
 
-Leja connects payments to residential, Property, booking, or service obligations. It does not become a bank, custodian, escrow provider, lender, or settlement guarantor merely because the product displays a payment.
+The current professional workflow connects payment records to residential, Property, booking, or service obligations, including records of payments made outside Leja. It does not require Leja to collect rent or hold money. Leja does not become a bank, custodian, escrow provider, lender, or settlement guarantor merely because the product displays a payment.
 
 ## Product promises
 
 - A payment is not treated as confirmed because a user enters a reference or a redirect succeeds.
-- The payer sees the obligation, amount, fees, total, and refund implications before authorising payment.
+- Where a separately approved capability authorises payment, the payer sees the obligation, amount, fees, total, and refund implications first.
 - A receipt represents matched and reviewed facts, not a substitute for them.
 - Partial, duplicate, failed, refunded, reversed, disputed, and unresolved outcomes remain distinguishable.
 - Manual cash or external-transfer acknowledgement is labelled as human-supplied evidence, not as provider confirmation.

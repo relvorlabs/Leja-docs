@@ -29,9 +29,9 @@ Another participant may initiate a provisional person record when a real transac
 
 Verification may become stronger as better evidence is provided. The product promise is clear assurance and understandable status, not one permanently fixed verification method.
 
-## Resident tracks
+## Participation history
 
-One Personal RIN may accumulate three purpose-separated tracks:
+One Personal RIN may connect purpose-separated participation histories. These are relationship and evidence categories, not a requirement to activate Resident or populate every category before professional work can begin:
 
 ### Residential Identity
 
@@ -45,7 +45,7 @@ Property-adjacent jobs, communication, completion evidence, repeat engagement, p
 
 Search, viewing, applications, bookings, purchase enquiries, readiness, communication, and follow-through.
 
-The tracks may inform one another only where the purpose and consent allow it.
+The categories may inform one another only where purpose and consent allow it. Current provider work is operated in Workspace. Future individual views of these records remain deferred under the [Workspace-first decision](../00_Foundation/05_product_decision_register.md#workspace-first-scope).
 
 ## Professional operating mode
 

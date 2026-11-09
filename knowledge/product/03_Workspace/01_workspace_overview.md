@@ -13,6 +13,12 @@ It helps authorised professionals, firms, principals, owners, hospitality operat
 
 Workspace is one connected operating experience, not a collection of isolated dashboards.
 
+[Presence](06_presence.md) is the market-facing part of this same Leja product. Professionals do the work in Workspace, publish eligible information through Presence, and bring resulting enquiries back into their working context. Presence is not a separate product, identity, inventory, or source of operational truth.
+
+The current professional experience must work without Resident accounts, activation, or participation. The Resident application is deferred. Clients, occupants, guests, owners, payers, and service requesters may remain external participants in a professional's authorised work. Their records and rights do not depend on enrolling them in an application.
+
+ACTIVE describes the intended product scope. It is not evidence that all pages or integrations below are implemented or released.
+
 ## Who uses Workspace
 
 ### Solo professionals
@@ -35,6 +41,10 @@ Principals and owners may self-manage, delegate selected work, approve actions, 
 
 Hospitality operators manage bookable Units, reservations, stays, guests, cleaning, maintenance, payments, staff, and disputes using the shared Property and Unit model.
 
+### Property service professionals
+
+Providers organise enquiries, quotes, assigned jobs, work evidence, payment references, follow-up, and repeat work in their authorised professional context. They describe their services and publish eligible outcomes through Presence. Service work remains part of Leja; a separate Resident provider identity is not required. See [Service Delivery in Workspace](07_service_delivery.md) for the full lifecycle.
+
 ## One active professional operating context
 
 A professional operates either:
@@ -47,7 +57,7 @@ FIRM_CONTEXT
 
 They may be active staff of only one firm at a time and may not continue solo professional operation while that firm membership is active.
 
-Cross-ecosystem roles may still coexist. A professional may also participate through Resident as an owner, buyer, guest, payer, requester, or service provider.
+Real-world roles may coexist on the same Personal RIN. A future Resident experience could present individual participation as an owner, buyer, guest, payer, or requester under separate permissions. Current Workspace onboarding and work must not activate that deferred experience. Professional service provision belongs to Workspace.
 
 Joining or leaving a firm changes current operating authority. It does not erase valid personal proof of work or valid firm attribution.
 
@@ -88,6 +98,8 @@ Solo professionals receive personal Workspace settings. Staff receive an Organis
 
 The navigation remains recognisable across participants, but page visibility follows current operating mode, role, assignment, approval authority, enabled capability, and plan entitlement.
 
+The map is a capability model, not a claim that every item ships together. Collections means tracking obligations and external payment evidence in the current professional scope. Funds, settlement, provider integrations, and other gated capabilities appear only after their own release conditions are met. Leja does not collect or hold rent simply because Workspace records it.
+
 ## Page responsibility map
 
 ### Overview
@@ -127,6 +139,8 @@ Presents authorised relationship contexts such as Principal, owner, resident, ap
 
 Internal employment and permissions remain in Organisation or Team & Access.
 
+A contact is not automatically a Leja user or a new Personal RIN. Any later identity link must be established safely, preserve the original source and attribution, and grant only the access appropriate to that relationship.
+
 ### Clients & Mandates
 
 Owns Principal and client relationships, Management Mandates, Representation Mandates, scope, permitted actions, approval limits, commercial terms, evidence, and effective dates.
@@ -147,7 +161,7 @@ Appears for hospitality capability and owns reservation, Booking, arrival, stay,
 
 Owns condition issues, exact physical scope, urgency, provider work, quote, approval, evidence, inspection, completion, dispute, and condition outcome.
 
-The same maintenance record may appear contextually from a Property or Resident request without being duplicated.
+The same maintenance record may appear contextually from Portfolio, a staff task, or a request received through a supported external channel without being duplicated. Handling the request does not require Resident activation.
 
 ### Communications
 
@@ -193,6 +207,8 @@ Owns brand presentation, approved content, public profile, connected channels, c
 
 Paid visibility does not change verification, evidence, or Trust.
 
+Presence derives claims from authorised source records and labelled professional content. It does not convert a draft, self-reported completion, or payment reference into a confirmed outcome. See the [one-sided value loop](06_presence.md#one-sided-value-loop).
+
 ### Activity & Proof
 
 Presents scoped events, audit, verification, corrections, disputes, and integrity evidence. It does not duplicate every operational catalogue.
@@ -235,17 +251,29 @@ Marketplace or Presence
 → Activity & Proof
 ```
 
-### Resident maintenance
+### Service or maintenance request without a Resident account
 
 ```text
-Resident request
+Professional-created job or external requester contact
 → shared Communications thread
 → Maintenance
 → Action Center when approval is required
 → completion and inspection
 → Portfolio condition
-→ Resident confirmation or dispute
+→ optional, scoped requester confirmation or dispute
 ```
+
+The professional can track and follow up the work before a requester responds. Provider-reported completion, inspection, requester acceptance, payment, and dispute remain separate facts. No response does not confirm satisfaction. A requester's limited response must not unlock unrelated property, client, or firm records.
+
+### Work to visibility to follow-up
+
+1. A professional records actual work and its evidence status in the relevant Workspace workflow.
+2. Presence prepares eligible content or accepts a clearly labelled professional statement.
+3. The authorised publisher checks scope, privacy, wording, and audience before publication.
+4. A public visitor can make an enquiry through an approved contact route without a Resident account.
+5. Pipeline and Communications retain the enquiry, responsible person, follow-up, and outcome in the same professional context.
+
+This loop is useful with one professional and their existing contacts. More confirmed history can improve the quality of evidence available for publication; it is not required to use the operational tools or describe services honestly.
 
 ### AI-prepared work
 

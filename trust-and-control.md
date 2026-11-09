@@ -8,7 +8,7 @@ icon: "shield-halved"
 
 Leja is not being built around a single universal score that claims to define a person, professional, firm, or property.
 
-Useful trust depends on the situation, the available evidence, its freshness, any disagreement, and the purpose for which it is being considered.
+Useful trust depends on the situation, the available evidence, its freshness, any disagreement, and the purpose for which it is being considered. A professional can keep a useful operational record without a counterparty confirmation; its evidence status must remain visible.
 
 ## Clear sources and status
 
@@ -30,7 +30,7 @@ Visibility should follow the real relationship, the action being completed, the 
 
 People need a way to understand important records, challenge inaccurate information, provide evidence, and see whether something remains disputed or has been resolved.
 
-A disputed claim should not be quietly presented as settled fact.
+A disputed claim should not be quietly presented as settled fact. These protections must also cover people represented in professional records who do not have Leja accounts. Deferring Resident does not make a signup or a paid plan a prerequisite for essential correction and dispute access.
 
 ## Human control
 

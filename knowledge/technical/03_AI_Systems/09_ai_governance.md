@@ -5,10 +5,12 @@ sidebarTitle: "AI Governance"
 
 # AI Governance
 
+**Current delivery scope:** Workspace and governed internal operations, including approved Presence assistance. Resident-specific assistance remains deferred. These are design and governance requirements, not proof that the model gateway, memory service, or every task is implemented; consult the [source audit](../00_Foundation/03_implementation_status.md).
+
 > **Product authority:**
-> - `.knowledge/product/03_Workspace/05_workspace_intelligence.md`
-> - `.knowledge/product/04_Resident/06_resident_intelligence.md`
-> - `.knowledge/product/07_Compliance_and_Consent/05_ai_decision_limits.md`
+> - [05 workspace intelligence](../../product/03_Workspace/05_workspace_intelligence.md)
+> - [Resident intelligence: deferred reference](../../product/04_Resident/06_resident_intelligence.md)
+> - [05 ai decision limits](../../product/07_Compliance_and_Consent/05_ai_decision_limits.md)
 >
 > This record governs model, prompt, tool, memory, evaluation, cost, and human-review behaviour.
 
@@ -37,6 +39,8 @@ The owning application service and authorised person or verified provider remain
 ## Registered task requirement
 
 Every production AI operation uses a registered task.
+
+Every AI dimension must identify the source records it reads, the physical and authority scope, the human decision it supports, the professional or internal experience it serves, the action requiring confirmation, and the resulting domain event if approved. An individual projection remains deferred; these questions cannot be answered by assuming access to every role held by one person.
 
 A task definition includes:
 

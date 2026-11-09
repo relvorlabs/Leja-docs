@@ -5,10 +5,12 @@ sidebarTitle: "Overview"
 
 # Leja Intelligence Architecture
 
+**Current delivery scope:** Workspace and governed internal operations, including approved Presence assistance. Resident-specific assistance remains deferred. These are design and governance requirements, not proof that the model gateway, memory service, or every task is implemented; consult the [source audit](../00_Foundation/03_implementation_status.md).
+
 > **Product authority:**
-> - `.knowledge/product/03_Workspace/05_workspace_intelligence.md`
-> - `.knowledge/product/04_Resident/06_resident_intelligence.md`
-> - `.knowledge/product/07_Compliance_and_Consent/05_ai_decision_limits.md`
+> - [05 workspace intelligence](../../product/03_Workspace/05_workspace_intelligence.md)
+> - [Resident intelligence: deferred reference](../../product/04_Resident/06_resident_intelligence.md)
+> - [05 ai decision limits](../../product/07_Compliance_and_Consent/05_ai_decision_limits.md)
 >
 > This record explains how AI implements those product promises. It does not create a separate AI product universe.
 
@@ -27,7 +29,7 @@ Every production model call passes through the AI module's ModelGateway.
 Callers submit a registered task with:
 
 - actor or service identity;
-- Workspace, Resident, Admin, or system context;
+- Workspace, Admin, or system context; a Resident context is deferred until separately approved;
 - source record references and versions;
 - purpose and permitted data scope;
 - requested output type;
@@ -126,7 +128,7 @@ AI context is assembled from distinct classes:
 
 ### Deterministic current context
 
-Active surface, operating mode, Workspace or Resident context, selected record, route, filters, assignment, and current task.
+Active professional or internal context, operating mode, selected record, route, filters, assignment, and current task. A future Resident context requires its own approved purpose and permissions.
 
 This is constructed from application state, not inferred by a model.
 
@@ -212,7 +214,7 @@ This keeps provider access, prompt policy, cost, memory, safety, and evaluation 
 Every execution records:
 
 - request and correlation identifiers;
-- actor, Workspace or Resident context;
+- actor and approved professional or internal context;
 - feature and registered task;
 - workflow or source references;
 - provider and model;

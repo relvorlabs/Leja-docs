@@ -6,15 +6,15 @@ sidebarTitle: "Admin Application"
 # Admin Application Architecture
 
 > **Product authority:**
-> - `.knowledge/product/00_Foundation/02_surface_model.md`
-> - `.knowledge/product/02_Trust_and_Safety/04_fraud_and_disputes.md`
-> - `.knowledge/product/07_Compliance_and_Consent/01_consent_and_data_rights.md`
+> - [02 surface model](../../product/00_Foundation/02_surface_model.md)
+> - [04 fraud and disputes](../../product/02_Trust_and_Safety/04_fraud_and_disputes.md)
+> - [01 consent and data rights](../../product/07_Compliance_and_Consent/01_consent_and_data_rights.md)
 >
 > Admin implements internal support and review. It does not create a second product truth or a privileged path around domain rules.
 
 ## Scope
 
-Leja Admin is a separate internal frontend over the same NestJS application core used by Workspace and Resident.
+Leja Admin is an internal frontend over the same NestJS application core used by Workspace and approved Presence/public access. The target capabilities below do not depend on a Resident deployment. Their actual source status and outstanding implementation are recorded in the [source audit](../00_Foundation/03_implementation_status.md).
 
 It supports:
 
@@ -35,7 +35,7 @@ Admin is not marketed as a customer-facing surface.
 
 Admin users authenticate through the approved authentication foundation and receive explicit internal roles such as operations, technical support, compliance, finance review, or super administration.
 
-Admin role assignment is not available through Workspace or Resident self-service.
+Admin role assignment is not available through customer or external-participant self-service.
 
 Every Admin operation enforces:
 
@@ -103,7 +103,7 @@ Resolution must preserve:
 - communication and notification duties;
 - appeal or further review where applicable.
 
-A fraud or dispute flag under investigation is not a final fact.
+A fraud or dispute flag under investigation is not a final fact. People affected by a professional's record retain an appropriate correction, dispute, privacy, and support path even if they have no Leja account. Internal review must verify their relationship and identity proportionately without requiring Resident activation.
 
 ## Payment and reconciliation operations
 

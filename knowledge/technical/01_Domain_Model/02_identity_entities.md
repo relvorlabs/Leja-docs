@@ -5,9 +5,11 @@ sidebarTitle: "Identity Entities"
 
 # Identity Entities
 
+**Model status:** Target domain contract with an existing shared-identity seam. The [pinned implementation audit](../00_Foundation/03_implementation_status.md) identifies what is actually persisted and which relationship models are still absent.
+
 > **Product authority:**
-> - `.knowledge/product/00_Foundation/01_product_constitution.md`
-> - `.knowledge/product/00_Foundation/06_property_domain_constitution.md`
+> - [01 product constitution](../../product/00_Foundation/01_product_constitution.md)
+> - [06 property domain constitution](../../product/00_Foundation/06_property_domain_constitution.md)
 >
 > This record implements identity and relationship persistence without redefining product meaning.
 
@@ -16,6 +18,10 @@ sidebarTitle: "Identity Entities"
 Personal RIN identifies one natural person across Leja contexts. Authentication accounts, roles, memberships, and participant profiles reference it but do not replace it.
 
 Duplicate resolution, correction, restriction, and retention preserve provenance and follow the applicable product and legal rules.
+
+In the current application the RIN is stored on `ResidentIdentity`, which is linked to `User`; Workspace activation and the additive `Resident` activation row refer to that same identity. Those are existing model names, not an instruction to require the deferred audience. This documentation change does not rename tables or migrate identities.
+
+A later individual role must reuse the verified identity without a second person record. It receives no automatic firm permissions, mandates, assignments, credentials, or private memory. Current professional work must not require Resident activation. Contacts and external participants may exist before an authenticated identity claim; linking them later requires verified identity, purpose, authority, provenance, duplicate handling, and reviewed correction/rollback behavior. A name or phone match alone is not enough.
 
 ## Organisation BRN
 

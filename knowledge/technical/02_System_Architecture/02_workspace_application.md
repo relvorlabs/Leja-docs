@@ -6,10 +6,10 @@ sidebarTitle: "Workspace Application"
 # Workspace Application Architecture
 
 > **Product authority:**
-> - `.knowledge/product/00_Foundation/02_surface_model.md`
-> - `.knowledge/product/03_Workspace/01_workspace_overview.md`
-> - `.knowledge/product/03_Workspace/02_professional_capabilities.md`
-> - `.knowledge/product/03_Workspace/04_organisation_features.md`
+> - [02 surface model](../../product/00_Foundation/02_surface_model.md)
+> - [01 workspace overview](../../product/03_Workspace/01_workspace_overview.md)
+> - [02 professional capabilities](../../product/03_Workspace/02_professional_capabilities.md)
+> - [04 organisation features](../../product/03_Workspace/04_organisation_features.md)
 >
 > This record implements those product truths without turning the sidebar into a domain model.
 
@@ -17,7 +17,9 @@ sidebarTitle: "Workspace Application"
 
 Workspace is a frontend and application composition over shared Leja source records.
 
-It uses the same backend application core as Resident, Admin, public projections, and partner access. It does not own separate Workspace copies of Property, Application, Agreement, Booking, Payment, Communication, maintenance, or evidence records.
+It uses the same backend application core as Admin, approved Presence/public projections, and scoped external access. It does not own separate Workspace copies of Property, Application, Agreement, Booking, Payment, Communication, maintenance, or evidence records. These are target contracts; implementation status is recorded in the [source audit](../00_Foundation/03_implementation_status.md).
+
+The current release must work without Resident accounts, activation, sessions, or deployment. External people can remain scoped contacts or counterparties. A later individual projection may reuse the records but does not own the current workflow.
 
 ## Candidate capability modules
 
@@ -120,7 +122,7 @@ The `operations` capability owns maintenance and inspection requests, exact phys
 
 The `communication` capability owns shared threads, participants, relationship context, messages, attachments, notices, delivery evidence, acknowledgement, scheduling, templates, and channel state.
 
-Workspace quick chat, full Communications, Resident conversation view, and contextual thread panels use the same source thread.
+Workspace quick chat, full Communications, contextual panels, and approved external-channel access use the same source thread. A future Resident conversation view would be another permission-scoped projection, not a current dependency.
 
 Channel adapters may deliver or ingest messages, but they cannot own thread meaning or source-state transitions.
 
@@ -183,6 +185,10 @@ The `presence` capability owns profile configuration, record-backed claims, cont
 
 External workflow orchestration may publish, retry, and collect analytics. Leja stores the canonical content, campaign, approval, channel state, and result.
 
+Presence is part of the professional experience, not a separate product or the owner of its supporting domain records. It can present approved service capability or an opportunity before a participant has an extensive history. An outcome claim retains its evidence class, source, period, uncertainty, and dispute/correction state. Operational logging alone cannot create a witnessed claim; publication must never upgrade that status. An enquiry routes back to the existing Pipeline or service request with provenance.
+
+Current [service delivery](../../product/03_Workspace/07_service_delivery.md) uses Workspace for the operational lifecycle and Presence for approved visibility. The service domain owns requests, quotes, jobs, and outcome states. A requester can remain external, and refusal to confirm leaves an explicit unresolved evidence state rather than blocking the professional's entire workspace.
+
 ### Activity & Proof
 
 The `evidence-and-trust` capability projects audit events, witnessed events, evidence references, corrections, disputes, qualified signals, signatures, and integrity proofs.
@@ -237,27 +243,29 @@ getWorkspaceNavigation({
 
 The snapshot is derived server-side from current records and policy. The frontend may hide or arrange routes, but route visibility is not authorisation.
 
-## Shared Workspace and Resident flows
+## Professional workflows with external participants
 
 ### Listing and Application
 
-Workspace publishes an Offer and Listing. Resident discovery reads the publication. Resident submits an Application. Pipeline stores one Application and exposes authorised projections to both surfaces.
+Workspace prepares an Offer and approves its Listing. Presence or an external channel can originate an enquiry; Pipeline retains source, contact, assigned professional, follow-up, and decision state. An Application may be recorded or submitted through the approved contract without Resident activation. Submission is not acceptance, and an unverified contact is not a verified identity.
 
 ### Agreement and occupancy
 
-Workspace prepares the Agreement. Resident reviews or signs. The Agreement application service records the transition, and occupancy starts only for the exact Unit and period.
+Workspace prepares the Agreement using scoped party and property records. Review and signature follow the approved transaction channel and retain attributable evidence. A draft or sent document is not a signed Agreement. Occupancy starts only through the authorised source transition for the exact Unit and period, without a Resident account prerequisite.
 
-### Maintenance
+### Maintenance and service work
 
-Resident or staff creates one maintenance request. Workspace coordinates assignment and resolution. Resident receives the permitted progress and confirmation view.
+A professional logs an issue from staff, a client, or an external requester. Workspace coordinates scope, quote, approval, assignment, work evidence, completion review, and follow-up. The requester can receive a scoped update, confirmation request, or challenge path without enrolling. Job completion, confirmation, payment, and dispute remain distinct.
 
-### Payment
+### Payment records
 
-Resident or a provider supplies a payment signal. Finance and reconciliation produce one confirmed Payment result. Both surfaces read the same result within their scopes.
+A professional may record off-platform payment evidence or receive a supported provider signal. Finance keeps reported, unmatched, partial, confirmed, reversed, and disputed outcomes explicit. Only the approved verification and reconciliation process confirms value. Recording or exporting a payment record does not mean Leja collects rent, holds funds, or provides settlement.
 
-### Communication
+### Communication and rights
 
-One thread serves the relationship. Each surface receives the projection appropriate to its participant and purpose.
+One thread serves the relationship, with participant-specific visibility and appropriate channel evidence. Delivery or opening a link is not agreement or confirmation. External participants retain the approved correction, dispute, privacy, and support channels. Silence, refusal, expired access, or lack of a Resident account cannot silently approve an action or become adverse evidence.
+
+Scoped external actions require responder verification, purpose and record binding, expiry/revocation policy, replay protection, and an audit trail appropriate to their consequence. These are implementation requirements, not a claim that a guest-link endpoint already exists.
 
 ## AI integration
 
@@ -314,7 +322,7 @@ Monitor:
 ## Invariants
 
 - Workspace is a surface, not the owner of every record it displays.
-- One backend application core serves Workspace, Resident, and Admin.
+- One backend application core serves Workspace, Presence/public access, and Admin; future Resident access reuses that core without becoming a current dependency.
 - Sidebar routes do not define domain modules.
 - Staff capability is preserved inside assignment scope.
 - Membership alone does not grant Property or participant authority.

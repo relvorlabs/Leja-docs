@@ -5,9 +5,11 @@ sidebarTitle: "Trust Graph Intelligence"
 
 # Dimension A: AI as Intelligence Layer of the Trust Graph
 
+**Design status:** Evidence-dependent capability, not a prerequisite for the first professional workflow. Resident cross-context synthesis and institutional model use remain deferred. The [source audit](../00_Foundation/03_implementation_status.md) does not establish an implemented evidence graph or signal engine.
+
 > **Product authority:**
-> - `.knowledge/product/07_Compliance_and_Consent/05_ai_decision_limits.md`
-> - `.knowledge/product/00_Foundation/02_surface_model.md`
+> - [05 ai decision limits](../../product/07_Compliance_and_Consent/05_ai_decision_limits.md)
+> - [02 surface model](../../product/00_Foundation/02_surface_model.md)
 >
 > This technical record implements those product truths. Product meaning, user rights, audiences, and priority remain owned by product knowledge.
 
@@ -15,57 +17,36 @@ sidebarTitle: "Trust Graph Intelligence"
 
 ## What It Does
 
-Interprets accumulated witnessed records to produce living,
-trajectory-aware signals — not static scores.
+The proposed capability interprets permitted, qualified records to explain trajectories, context, source coverage, and uncertainty for a named purpose.
 
-A score is a number. The Trust Graph with AI is an interpretation
-of a person's entire witnessed history with full understanding of
-direction, context, and behavioral pattern.
+It must not read a person's entire history by default, claim full understanding of behaviour, or turn different contexts into a universal reputation score. The user can obtain operational value from Workspace and publish an approved capability through Presence before enough history exists for a useful derived signal.
 
 ---
 
 ## The Four Capabilities
 
 **Trajectory Analysis:**
-A tenant whose payments were inconsistent two years ago but perfectly
-consistent for eighteen months — the trajectory matters more than the
-average. AI sees this. A static score does not.
+A permitted payment-history view may distinguish a recent improvement from an older pattern. It must expose the observation period, coverage, corrections, disputes, and missing data. Whether a model adds value over deterministic summaries must be evaluated for the use case.
 
 **Contextual Interpretation:**
-A landlord whose dispute rate rose after acquiring a property in an
-area with structurally poor maintenance infrastructure — the cause
-matters. AI distinguishes structural context from behavioral pattern.
-A raw dispute count cannot.
+A rise in disputes may have several explanations. The system can present relevant authorised context and competing hypotheses for review. Correlation, location, and an AI explanation cannot establish cause or excuse an unresolved claim.
 
 **Behavioral Pattern Recognition:**
-A service provider whose ratings dipped due to one difficult client
-vs. one whose ratings are declining systematically — different signals,
-different weights. AI distinguishes them. An average rating does not.
+A service view may compare repeat work, attributed completion evidence, review coverage, and resolution outcomes. It must not label a client difficult or a provider unreliable from ratings alone. Small samples and contested evidence require visible uncertainty.
 
-**Cross-Track Synthesis:**
-A Resident user's three tracks are one economic identity viewed from
-three angles. AI holds all three simultaneously and synthesizes them into
-a coherent picture more accurate than any single track alone. A bank's
-mortgage model run on this synthesized identity outperforms any model
-run on traditional credit data alone.
+**Cross-context synthesis (deferred):**
+One Personal RIN can support different lawful roles without granting permission to combine all of them. Any future individual or institutional use needs a defined purpose, appropriate access and consent, data minimisation, validated methodology, fairness review, and a challenge path. There is no evidence here that a Leja-derived model outperforms conventional credit data, and no such claim may be published without a relevant evaluation.
 
 ---
 
 ## How It Generates Value
 
-Every institutional API call is priced partly on the depth of the
-derived signal. An AI-interpreted signal that captures trajectory,
-context, and cross-track synthesis commands a higher price than a
-raw record count. Dimension A is what justifies premium institutional
-tier pricing.
+The hypothesis is that an explainable, well-qualified view can reduce repetitive review work. Its value, reliability, acceptance, and willingness to pay require evidence. Institutional pricing and access are separate deferred decisions; they cannot be assumed from signal depth or used to manufacture credibility.
 
 ---
 
 ## Risk: Algorithmic Bias
 
-A model trained on early Leja data — which will skew toward Lagos,
-toward certain income bands, toward certain property types — will
-produce biased signals if not actively monitored.
+Early data may overrepresent particular locations, income bands, property types, and channels. Evaluate those coverage limits before interpreting or generalising a signal. Absence of Resident participation or thin Leja history must not become adverse evidence.
 
-Bias auditing is a standing quarterly operational requirement.
-See `09_ai_governance.md` for the full audit framework.
+Review cadence and release gates follow the task's risk and evidence. See [AI Governance](09_ai_governance.md) for fairness evaluation, human review, rollback, and correction requirements.

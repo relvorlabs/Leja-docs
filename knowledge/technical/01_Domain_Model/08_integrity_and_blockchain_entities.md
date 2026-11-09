@@ -6,14 +6,14 @@ sidebarTitle: "Integrity Entities"
 # Integrity and Blockchain Entities
 
 > **Product authority:**
-> - `.knowledge/product/00_Foundation/03_witnessing_model.md`
-> - `.knowledge/product/02_Trust_and_Safety/03_data_control_and_consent.md`
+> - [03 witnessing model](../../product/00_Foundation/03_witnessing_model.md)
+> - [03 data control and consent](../../product/02_Trust_and_Safety/03_data_control_and_consent.md)
 >
 > This record implements independently checkable integrity without redefining witnessed truth or user rights.
 
 ## Decision state
 
-The durable-intent and reconciliation boundary is approved. Specific persistence and public anchoring components must state their implementation status.
+The durable-intent and reconciliation boundary is approved as a target design. The [audited application](../00_Foundation/03_implementation_status.md) contains a no-op witness helper and no corresponding business/evidence tables. No persistence, signing, anchoring, or independent verification is established by those call sites. Specific implementations require their own evidence and release gate, independently of whether Resident remains deferred.
 
 ## Outbox event
 

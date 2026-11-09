@@ -1,17 +1,19 @@
 ---
-title: "Resident Advocate & Workspace Intelligence"
-sidebarTitle: "Resident & Workspace Intelligence"
+title: "Resident Advocate: Deferred Reference"
+sidebarTitle: "Resident Advocate (Deferred)"
 ---
 
 # Dimension C: Resident Advocate Intelligence Layer
 
+> **DEFERRED REFERENCE.** This describes possible future individual assistance. It is excluded from current build, release, data-collection, and Resident-activation requirements. Workspace assistance has a separate canonical owner linked below.
+
 > **Product authority:**
-> - `.knowledge/product/07_Compliance_and_Consent/05_ai_decision_limits.md`
-> - `.knowledge/product/00_Foundation/02_surface_model.md`
+> - [05 ai decision limits](../../product/07_Compliance_and_Consent/05_ai_decision_limits.md)
+> - [02 surface model](../../product/00_Foundation/02_surface_model.md)
 >
 > This technical record implements those product truths. Product meaning, user rights, audiences, and priority remain owned by product knowledge.
 
-Dimension C operates inside Resident. It is not a separate product surface and it does not define property inventory.
+If separately reactivated, Dimension C would operate inside Resident. It is not a separate product surface and it does not define property inventory.
 
 Read the Property Domain Constitution and Trust Graph Lens Matrix before applying this dimension.
 
@@ -127,175 +129,17 @@ Dimension C must not:
 - reveal exact former addresses or unrelated counterparties;
 - expose competing Applications or private search history;
 - infer protected characteristics;
-- hide lower-evidence or lower-tier users without disclosure;
+- treat thin or missing evidence as adverse history or an automatic exclusion rule;
 - turn Trust Fingerprint into automatic exclusion;
 - expose sibling Unit history that is not relevant to the target;
 - act without user instruction where an action has legal, financial, or reputational consequence.
 
 ---
 
-# Dimension D: Workspace Intelligence Layer
+## Related capability owners
 
-Dimension D operates inside Workspace. It reads authorised records and supports professionals, Principals, organisations, and staff.
+Workspace role-specific assistance belongs to [Workspace Intelligence](05_dimension_d_workspace_agent.md). [Network fraud detection](06_dimension_e_fraud_detection.md), [federated computation](07_dimension_f_federated_computation.md), and [service matching](08_dimension_g_service_matcher.md) each own their scope and readiness conditions. None is activated by this deferred Resident reference. Current service delivery belongs to [Workspace](../../product/03_Workspace/07_service_delivery.md), with Presence providing approved visibility.
 
----
+## Future activation conditions
 
-## Scope-Aware Operations
-
-Before producing an output, Dimension D resolves:
-
-- actor Personal RIN;
-- BRN and Membership where applicable;
-- Ownership Interest, Management Mandate, or Representation Mandate;
-- Staff Assignment and approval boundary;
-- exact Property, Building, Unit, Room, Offer, Listing, Agreement, Booking, Charge, Payment, or service scope;
-- purpose and consent;
-- source evidence.
-
-It cannot infer authority from organisation membership, Portfolio membership, Listing publication, or record creation alone.
-
----
-
-## For Solo Professionals and Organisation Staff
-
-Dimension D may:
-
-- shortlist Applications for human review using permitted signals;
-- draft Agreements from confirmed Property, Unit, Offer, and party data;
-- monitor Offer and Listing lifecycle separately;
-- suggest that an accepted Application and confirmed deposit move an Offer to `UNDER_OFFER` and the target Unit to `RESERVED`;
-- identify conflicting Agreements, Reservations, or Bookings for the same Unit and period;
-- draft communication;
-- monitor viewings, tasks, Charges, Payments, maintenance, inspections, and compliance;
-- produce assignment-scoped Portfolio and revenue summaries.
-
-It must not suggest changing the whole multi-unit Property to `UNDER_OFFER`, `OCCUPIED`, or `SHORT_LET_ACTIVE`.
-
----
-
-## For Principals
-
-Dimension D may:
-
-- summarise owned and controlled Properties and Units;
-- distinguish self-managed and delegated scope;
-- show mandate performance and approval queues;
-- aggregate Unit occupancy at Property level;
-- identify expiring Agreements, Bookings, Offers, Listings, and mandates;
-- prepare deposit or security reconciliation;
-- surface maintenance and condition risk by exact physical scope;
-- compare professional performance inside each mandate.
-
----
-
-## For Organisations
-
-Dimension D may:
-
-- analyse firm and staff performance within assignments;
-- show active Properties, Units, Offers, Listings, Applications, Bookings, collections, tasks, and approvals by scope;
-- detect actions outside mandate or assignment authority;
-- monitor regulatory and licence obligations;
-- surface anomalies for human review;
-- produce organisation, branch, team, mandate, and staff read models.
-
-Staff are active operators, not merely records inside a firm. Their own assigned leads, Listings, collections, tasks, funds, and outcomes remain visible to them.
-
----
-
-## Human Boundary
-
-Dimension D may classify, draft, recommend, calculate, and surface anomalies.
-
-It may not autonomously:
-
-- create or transfer ownership;
-- grant or expand mandates;
-- confirm physical Unit identity;
-- confirm Payments;
-- accept or reject Applications;
-- reserve or occupy Units;
-- publish where approval is required;
-- sign Agreements;
-- confirm check-in or check-out;
-- deduct deposits;
-- resolve disputes;
-- set fraud outcomes;
-- rewrite witnessed records.
-
----
-
-# Dimension E: Network-Level Fraud Detection
-
-## Purpose
-
-Dimension E detects patterns that may be invisible inside one transaction:
-
-```text
-Velocity anomalies
-Geographic or network clustering
-Repeated disputed counterparties
-Document similarity
-Conflicting ownership or mandate claims
-Duplicate Unit or Listing patterns
-Payment and deposit anomalies
-Repeated Booking, reservation, or occupancy conflicts
-```
-
-AI surfaces signals to authorised human reviewers. It never creates a final fraud outcome automatically.
-
-Every alert preserves source records, actors, physical scope, authority context, evidence, confidence, and possible benign explanation.
-
----
-
-# Dimension F: Federated Computation Engine
-
-## Purpose
-
-Dimension F allows approved institutional models to compute purpose-limited outputs without unrestricted raw-data transfer.
-
-```text
-1. Institution submits an approved model or computation request.
-2. Leja validates purpose, lawful basis, user consent, output limits, and security controls.
-3. The computation runs against permitted scoped records.
-4. The institution receives only the approved output.
-5. Access and output are logged, time-bound, and revocable where applicable.
-```
-
-Property and Unit addresses, counterparties, raw financial records, private searches, and unrelated activity do not cross by default.
-
-Independent security, legal, privacy, fairness, and model-governance review is required before institutional use.
-
----
-
-# Dimension G: Service Participation Trust Matcher
-
-## Purpose
-
-Dimension G supports compatible service participation using:
-
-- provider category and verified capability;
-- approximate service location;
-- Property, Building, Unit, Room, fixture, or shared-area issue context;
-- availability and budget;
-- payment and completion reliability;
-- dispute and resolution patterns;
-- repeat-hire evidence;
-- evidence depth.
-
-Trust matching complements surface matching. It must not exclude Bronze or new users, expose private records, or optimise only for high-tier transactions.
-
----
-
-## Cross-Dimension Invariant
-
-Every AI dimension must answer:
-
-1. Which source records does it read?
-2. What physical and authority scope applies?
-3. Which human decision does it support?
-4. Which presentation surface becomes more useful?
-5. What action requires confirmation?
-6. Which durable event is created if approved?
-
-AI improves Leja because it understands scoped truth. It must never flatten that truth into a convenient but false Property card.
+Resident advocate work requires an explicit product decision, a concrete individual user need, qualified source coverage, privacy and support readiness, task evaluations, correction/appeal paths, and operating ownership. It may not inherit firm memory or private professional authority merely because the person also uses Workspace. Retaining this design does not schedule that work or make it a prerequisite for professional value.

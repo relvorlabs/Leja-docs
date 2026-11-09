@@ -13,7 +13,9 @@ A thread may attach to an Offer or Listing, viewing or Application, Agreement or
 
 ## One communication system
 
-Workspace quick chat, the full Communications page, Resident conversation views, source-page thread panels, and supported external channels are entrances into the same authorised thread.
+Workspace quick chat, the full Communications page, source-page thread panels, and supported external channels are entrances into the same authorised relationship thread. Resident conversation views are deferred and must not be needed to coordinate current professional work.
+
+An external participant may receive a scoped notice or confirmation request without Resident activation. The channel, recipient, delivery result, response source, and permission are recorded. A message imported or entered by a professional remains distinguishable from a response directly attributable to the other participant.
 
 They are not separate message stores.
 
@@ -34,7 +36,7 @@ A thread should explain why the participants are connected, for example:
 
 ```text
 Tunde Bello
-Resident · Unit 4B · Agreement AGR-102
+Occupant · Unit 4B · Agreement AGR-102
 ```
 
 ```text

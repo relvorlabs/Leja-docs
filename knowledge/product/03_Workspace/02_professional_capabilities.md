@@ -6,7 +6,11 @@ sidebarTitle: "For Professionals"
 # Professional Capabilities in Workspace
 ## Solo professionals and organisation staff
 
-Read the Property Domain Constitution before this file.
+## Status: ACTIVE product scope; availability must be verified separately
+
+Read the [Property Domain Constitution](../00_Foundation/06_property_domain_constitution.md) before this file.
+
+The current professional workflows must work without Resident accounts, sessions, or activation. People may participate as external clients, occupants, applicants, guests, payers, or requesters without being enrolled in a Resident product. Their actual agreement, authority, evidence, and data rights still matter.
 
 ---
 
@@ -213,6 +217,8 @@ Professionals may:
 
 A roof problem may be Building-scoped. A broken sink may be Room- and Unit-scoped. The system must not flatten both into a generic Property condition.
 
+The same service workflow supports a provider doing the work and an authorised professional coordinating it. [Service Delivery in Workspace](07_service_delivery.md) owns the detailed request, quote, assignment, evidence, completion, confirmation, and dispute lifecycle. A requester may participate through a supported external channel without a Resident account.
+
 ---
 
 ## Professional Dashboard and Portfolio
@@ -298,13 +304,19 @@ The product must never present staff as unable to manage leads, Listings, collec
 - AI prepares and recommends; authorised humans confirm consequential truth.
 
 
-## Service Provider Capability (Workspace + Presence)
+## Service Provider Capability
 
-Service providers (plumbers, electricians, cleaners, movers, etc.) operate as professionals inside Workspace.
+Property-adjacent providers use Workspace to organise enquiries, quotes, jobs, schedules, evidence, payment records, and follow-up. They follow the same solo or staff operating-context rule as other professionals. A service category is a capability of the person's professional identity, not another account or a Resident track.
 
-- They log jobs, completion evidence, pricing adherence, and outcomes directly in Workspace.
-- Presence surfaces the resulting track record as approved story moments and service capability claims.
-- Requester confirmation, when required, occurs through Workspace communication or simple confirmation flows; a full Resident account is not required.
-- This is the same one-sided loop described in Presence: the provider builds the record, Presence publishes it.
+The [canonical service-delivery specification](07_service_delivery.md) defines the complete flow and its boundaries:
 
-This capability is part of the single Leja product for professionals. It is not a separate product or a current Resident track.
+1. Record the request, relevant physical scope, and how the requester authorised the work.
+2. Prepare the quote, assign responsibility, and track agreed changes and progress.
+3. Record completion and supporting evidence with the actual source and confirmation status.
+4. Seek optional, purpose-limited requester confirmation through a supported external route. Lack of a response leaves the claim unconfirmed; it does not prevent the provider from organising work or create an endorsement.
+5. Manage payment matching, exceptions, disputes, corrections, and repeat work in the source workflow.
+6. Use [Presence](06_presence.md) to publish approved service descriptions and eligible, accurately qualified outcomes. Publication permission does not upgrade the evidence.
+
+A provider can gain operational value and describe their services before they have any confirmed job history. Verified completion, competence, payment, and satisfaction claims require the corresponding evidence. Presence presents selected information from these records; it does not own a second service system.
+
+This is current product scope under the [Workspace-first decision](../00_Foundation/05_product_decision_register.md). It does not assert that every workflow or external confirmation channel is already implemented.

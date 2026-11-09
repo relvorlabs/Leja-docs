@@ -6,13 +6,13 @@ sidebarTitle: "Trust Graph Entities"
 # Trust Graph Evidence Model
 
 > **Product authority:**
-> - `.knowledge/product/00_Foundation/01_product_constitution.md`
-> - `.knowledge/product/00_Foundation/06_property_domain_constitution.md`
+> - [01 product constitution](../../product/00_Foundation/01_product_constitution.md)
+> - [06 property domain constitution](../../product/00_Foundation/06_property_domain_constitution.md)
 >
 > This technical record implements those product truths. Product meaning, user rights, audiences, and priority remain owned by product knowledge.
 
-This is a conceptual domain model, not a table definition. Persistence belongs in
-`backend/prisma`. The Trust Graph is an append-only evidence graph; it is not
+This is a target domain model, not a table definition. The canonical application schema is
+`packages/shared-types/prisma/schema.prisma`. The [audited application](../00_Foundation/03_implementation_status.md) has no persisted witnessing pipeline and its witness helper is a no-op. The Trust Graph design is an append-only evidence graph; it is not
 a single score record or a generic stream of favourable and adverse events.
 
 ## Distinct entities
@@ -36,6 +36,8 @@ An assertion always names its subject, context where applicable, assertion type,
 occurred-at time, asserting authority, evidence class, and idempotency key. It
 may reference an obligation but never replaces that obligation. It cannot become
 witnessed until the required confirmation is present.
+
+A one-sided operational record is useful without being a witnessed assertion. Confirmation belongs to the precise claim and authorised confirmer; it does not require Resident enrolment. Silence, declined confirmation, a message delivery receipt, or merely uploading a document cannot satisfy that requirement. External participants retain scoped challenge and correction routes, and an unresolved dispute remains visible to any permitted projection.
 
 The confirmation retains its authority type, actor or provider identity,
 verification method, decision time, and evidence reference. Provider-confirmed
