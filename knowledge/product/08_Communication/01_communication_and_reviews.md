@@ -13,11 +13,15 @@ A thread may attach to an Offer or Listing, viewing or Application, Agreement or
 
 ## One communication system
 
-Workspace quick chat, the full Communications page, source-page thread panels, and supported external channels are entrances into the same authorised relationship thread. Resident conversation views are deferred and must not be needed to coordinate current professional work.
+Workspace quick chat, the full Communications page, source-page thread panels, and supported external channels are entrances into the same authorised relationship thread. Resident conversation views are retired. Current work can involve clients and existing providers who do not subscribe to Leja.
 
 An external participant may receive a scoped notice or confirmation request without Resident activation. The channel, recipient, delivery result, response source, and permission are recorded. A message imported or entered by a professional remains distinguishable from a response directly attributable to the other participant.
 
 They are not separate message stores.
+
+Existing email, messaging, social, and website channels remain useful to the business. A professional-entered summary, an imported message, a shared link, and a connected channel have different source and delivery guarantees. Leja must not imply that they are automatically synchronized or that an outside conversation was sent, received, or agreed through Leja when it was not.
+
+Each released external interaction needs a named recipient, the appropriate assurance and permission, a restricted record scope, delivery and expiry handling where applicable, and a practical correction or support path. Required identity checks do not imply a subscription or activation of the retired consumer product.
 
 The full page may organise:
 

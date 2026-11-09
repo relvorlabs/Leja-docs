@@ -1,68 +1,30 @@
 ---
-title: "Your Work Record"
-sidebarTitle: "Service Provider Identity"
+title: "Service Providers Belong to Workspace"
+sidebarTitle: "Service Provider Ownership"
 ---
 
-# Service Provider Identity
+# Service providers belong to professional Leja
 
-## Status: ACTIVE property-adjacent scope; broader categories DEFERRED
+## Status: RETIRED Resident track; ACTIVE professional ownership
 
-Service Provider Identity helps property-adjacent providers build a fair, portable record from real work.
+The former placement of Service Provider Identity inside Resident is retired. Property service businesses and independent providers use Workspace to organise professional work, with Presence for approved representation and follow-up. See [professional capabilities](../03_Workspace/02_professional_capabilities.md) and [Presence](../03_Workspace/06_presence.md).
 
-## Initial service scope
+This file preserves the ownership correction. It is not a consumer-product specification or a separate source of truth for service delivery. Workspace owns the professional capabilities and their lifecycle; this historical path does not define a parallel provider product.
 
-Initial categories may include:
+## Work and market representation
 
-- electrical, plumbing, carpentry, tiling, painting, roofing, and repairs;
-- air-conditioning, generator, borehole, water, and utility support;
-- cleaning, fumigation, pest control, security, and facility services;
-- moving, furniture assembly, photography, virtual tours, and interior work;
-- smart-home, CCTV, and home-network setup.
+The relevant scope is property-related work such as repairs, electrical and plumbing services, cleaning, utilities support, inspections, moving, installation, photography, and property media. This does not establish a general gig marketplace or promise availability in every category.
 
-General gig categories remain deferred unless property context and evidence create clear value for both sides.
+A provider may start with an existing request, client, quote, or job. Scope, cost approval, schedule, access arrangements, communication, evidence, exceptions, and follow-up belong to the professional work. Presence may describe a truthful capability or an appropriately supported result. Publishing a claim does not confirm the work.
 
-## What a service job may record
+A subscribing professional can coordinate a provider who remains external. A provider using Leja can work with an external requester. Neither relationship requires a consumer account, a separate provider network, or both parties buying subscriptions before useful work begins.
 
-- service category and agreed scope;
-- requester and provider identity;
-- approximate location before acceptance and exact location only when needed;
-- quote, approval, changes, and schedule;
-- communication and attendance;
-- completion evidence;
-- payment outcome;
-- review, repeat engagement, dispute, and resolution.
+Required approvals and any contractual acceptance still apply. Work claimed complete, inspection, requester acceptance, payment evidence, and dispute resolution remain separate states. Non-response is not confirmation or misconduct.
 
-## Two-sided accountability
+## Evidence and rights
 
-The provider may build evidence of completion quality, response, communication, repeat engagement, and fair resolution.
+A certification claim, a supplied document, confirmation from the issuing body, and a later correction are different kinds of evidence. Leja must not present an unconfirmed claim as verified competence.
 
-The requester may build evidence of clear scope, access, communication, payment, and fair resolution.
+Both provider and requester retain relevant information, privacy, correction, and challenge rights. A service relationship does not expose unrelated residential or financial history. A new provider may explain their capability without inventing completed work; thin history is not a reason for automatic exclusion.
 
-One side does not receive unrestricted history about the other.
-
-## Certification claims
-
-Leja distinguishes:
-
-- a provider's own certification claim;
-- document evidence supplied by the provider;
-- confirmation by the issuing body or another authorised source;
-- later dispute or correction.
-
-Leja must not present an unconfirmed claim as verified competence.
-
-## Matching
-
-Matching may consider service type, location, availability, price range, Property context, relevant experience, evidence depth, communication, and previous successful work together.
-
-Trust information supports explanation and choice. It must not exclude new or thin-history participants automatically.
-
-## What the provider sees
-
-- services and operating areas;
-- open requests and accepted work;
-- evidence and reviews from completed work;
-- repeat engagement and response patterns;
-- payment and dispute status;
-- what can be shared in a provider profile;
-- optional growth and intelligence tools.
+Existing [identity](../01_Identity/01_rin_model.md), [communication](../08_Communication/01_communication_and_reviews.md), [payment responsibility](../07_Compliance_and_Consent/02_payment_responsibility.md), and [professional packaging](../06_Revenue_and_Pricing/02_workspace_and_resident_plans.md) rules apply. Matching, paid promotion, AI, and payment-provider functions require their own supported capability; they are not prerequisites for current professional value.
