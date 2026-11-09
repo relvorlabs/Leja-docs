@@ -55,7 +55,7 @@ A hotel, guesthouse, or serviced-apartment operator uses the same Property and U
 
 ## Resident
 
-**Workspace-first status:** The Resident audience surface is currently deferred. The underlying identity, relationship, and evidence model remains unified so that a professional can later participate in an individual role without creating a second identity or forking the record. Cut the surface, not the record.
+**Workspace-first status:** The Resident audience surface is currently deferred (see active decision in the product decision register). The underlying identity (Personal RIN), relationship, and evidence model remains a single unified domain. A Workspace professional may later participate in an individual role using the same identity without creating a second person record or forking any source record. Cut the surface, not the record. No Resident-specific code paths are required for the current professional-side build.
 
 Resident is where individuals understand and use their records and participate in the ecosystem.
 

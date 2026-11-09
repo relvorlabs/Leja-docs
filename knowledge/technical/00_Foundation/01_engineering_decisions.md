@@ -36,4 +36,8 @@ This document records current architecture choices and review conditions. Produc
 
 ## Workspace-first data-model seam
 
-The identity model (Personal RIN), relationship records, and evidence entities are designed as a single shared domain. A Workspace professional may later use the same identity in an individual capacity without creating a second person record. This seam is intentionally preserved even while the Resident surface remains deferred. No early Resident-specific code paths are required for the current professional-side build.
+The identity model (Personal RIN), relationship records, Property/Unit truth, and evidence entities are designed as a single shared domain. A Workspace professional may later use the same identity in an individual capacity (as a resident, applicant, guest, owner, or host) without creating a second person record or forking any source record. This seam is intentionally preserved even while the Resident surface remains deferred.
+
+Current backend status (early stage): auth, profile, RIN issuance, BVN/NIN verification, org-scope middleware, and a witness-event module exist. Property, agreement, payment, and full evidence modules are not yet complete. The pivot to a professional-side build is therefore cheap; no Resident-specific code paths need to be removed or maintained. Implementers should continue to treat identity and records as unified so that Resident can be reintroduced later as a pure projection over the same sources.
+
+No early Resident-specific code paths are required for the current professional-side build. The locked surface-model principle (presentation may differ; meaning and source record must not) remains in force.
