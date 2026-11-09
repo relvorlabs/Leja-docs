@@ -1,15 +1,17 @@
 ---
 title: "Leja Presence"
 sidebarTitle: "Leja Presence"
-description: "Leja Presence turns a professional's witnessed Trust Graph record into AI-shaped story moments published to clients, peers, and the public web. Pure Workspace projection with zero Resident dependency."
+description: "The market-facing part of Leja Workspace: approved professional content and evidence-qualified outcomes, with no Resident account dependency."
 ---
 
 # Leja Presence
 ## Record-backed professional identity, publishing and distribution inside Workspace
 
-Read the Property Domain Constitution and Trust Graph Lens Matrix before this file.
+Read the [Property Domain Constitution](../00_Foundation/06_property_domain_constitution.md), [contextual trust views](../02_Trust_and_Safety/02_contextual_trust_views.md), and [witnessing model](../00_Foundation/03_witnessing_model.md) before this file.
 
-**Workspace-first status:** Presence is a pure projection of Workspace activity. It has zero dependency on Resident participation. A professional, firm, owner, or hospitality operator can generate, approve, and publish Presence value using only the records they create and control on the Workspace side. Resident remains a deferred downstream consumer of those records.
+**Status: ACTIVE product scope, subject to implementation and release validation.** Presence is the market-facing part of the same Leja product used for professional work in Workspace. Its current source activity comes through authorised Workspace workflows; it requires no Resident account, activation, session, or audience density. Resident is deferred. A statement of product scope does not certify that publishing, external confirmation, or integrity verification is live.
+
+Workspace provides operational value even when a client, occupant, applicant, guest, or requester never joins Leja. Presence can then turn eligible activity and deliberately authored content into visibility and enquiries. These participants remain real parties with privacy and correction rights; deferring an application does not remove them from the underlying work.
 
 ---
 
@@ -25,7 +27,7 @@ It is not:
 - self-reported marketing presented as verification;
 - proof that a professional owns or manages every Property they mention;
 - unrestricted access to the Trust Graph;
-- dependent on Resident accounts or bilateral witnessing.
+- dependent on Resident accounts or a separately launched consumer audience.
 
 Presence combines:
 
@@ -39,7 +41,9 @@ The professional is the editor and publisher. AI is a researcher, drafting and s
 
 ## Source-of-Truth Rule
 
-Presence is a derived read and publishing model over Workspace-owned records only:
+Presence is a derived read and publishing model over shared domain records made available through authorised Workspace workflows. In this sense its current source of truth is Workspace activity, not a Resident feed or a separate Presence ledger. Identity, authority, property, commercial, finance, service, and evidence domains retain their own records; a Workspace page does not become their persistence owner.
+
+Eligible sources include:
 
 - Personal RIN or BRN;
 - professional Membership and Staff Assignment history;
@@ -59,24 +63,35 @@ It must never infer:
 - organisation authority from Membership alone;
 - Property-wide condition or occupancy from one Unit;
 - a verified claim from AI-written narrative;
-- any claim that requires Resident-side confirmation to be valid.
+- counterparty consent, acceptance, or satisfaction from a professional's own approval or from silence;
+- a witnessed or provider-verified outcome from a log entry alone.
 
 Every visible claim identifies whether it is current authority, historical attribution, witnessed outcome, aggregate, professional statement or AI-assisted summary.
+
+An external party's confirmation may strengthen a specific claim without requiring a Resident account. It must retain the confirmer's identity or assurance level, purpose, scope, evidence, and any subsequent challenge. Conversely, a professional cannot approve away a missing signature, unverified payment, privacy restriction, or unresolved dispute.
 
 ---
 
 ## One-Sided Value Loop
 
-Presence compounds value from professional activity alone:
+The professional can organise work, prepare content, publish permitted statements, receive enquiries, and follow them up without waiting for Resident adoption. Stronger evidence improves what can truthfully be claimed; it is not a prerequisite for using the operating tools or publishing a clearly labelled service description.
 
-- A service job completed and evidenced in Workspace becomes a reviewable story moment.
-- An agreement drafted, countersigned on the professional side, and logged becomes a credibility signal.
-- Payment or collection records entered in Workspace feed payment-consistency and resolution-quality signals.
-- Mandate and listing activity feeds market-seriousness and witness-depth aggregates.
+| Workspace activity | Immediate professional value | What Presence may show | Evidence boundary |
+|---|---|---|---|
+| A provider records a repair, scope, quote, progress, photos, and a completion claim | Job tracking, follow-up, repeat-work context, and evidence retained | Service description or a permitted account of provider-reported work; a confirmed outcome only when supported | Completion reported by the provider is not requester acceptance, satisfaction, or proof of payment |
+| An agent prepares an Agreement, records required signers, and follows up on execution | Document control, deadlines, and an explicit record of outstanding actions | A permitted description of the service, or a qualified aggregate of properly executed work | A draft or a professional-only signature is not an executed Agreement or evidence of agreement quality |
+| A manager logs an external transfer or cash acknowledgement against an obligation | Amounts due, reconciliation, exceptions, and state-correct statements | A consent-safe aggregate only if its sources and qualifications support it | Logging is not collection, custody, provider verification, or automatic improvement of another person's payment history |
+| An authorised representative maintains a mandate, Listing, and enquiry history | Clear inventory authority and follow-up responsibility | Current Listings and evidence-supported scope of representation | Creating a mandate entry does not verify authority; an expired mandate cannot support a current-authority claim |
+| A firm records staff assignments, approved work, and handover | Team coordination and continuity when staff change | A permitted team update or qualified contribution summary | Firm permission, individual attribution, privacy, and audience limits still apply |
+| A new professional writes a service description without completed history | A usable profile, contact route, and first enquiries | A labelled professional statement with any independently supported identity or licence details | Thin history is uncertainty, not adverse history; no fabricated achievements or verification badge |
 
-The professional approves, edits, or rejects the candidate. Once published, the record is visible on their terms. No Resident account is required for the professional to build and share this track record.
+The operating loop is: record work in Workspace, retain its actual status, select eligible public information, obtain the required publisher approval, publish through Presence, and return enquiries to the same Pipeline and Communications context. An enquiry from a public visitor can become an authorised contact and follow-up record without a Resident signup. The professional remains responsible for responding and recording the outcome.
 
-This is the same loop as service-provider visibility: the provider (operating in Workspace) builds the record; Presence surfaces it. Requester confirmation, when needed, can occur through existing Workspace channels without a full Resident surface.
+The professional or authorised firm publisher can approve, edit, or dismiss a story candidate. Their editorial approval authorises eligible publication; it does not verify the underlying event or override another party's rights. Private evidence remains private even when a summary is published. Corrections, disputes, expired authority, and withdrawal of permission must qualify or remove the affected publication as appropriate.
+
+Service-provider visibility follows this same loop. The provider records and manages work in Workspace; Presence presents the approved, appropriately qualified service capability or outcome. Where requester confirmation is sought, a purpose-limited external response is a design requirement, not a promise that a particular channel already exists. No reply remains unconfirmed. A future Resident projection may read authorised records without becoming a prerequisite for current professional value.
+
+Cross-references: [Workspace overview](01_workspace_overview.md#canonical-interconnections), [professional service capabilities](02_professional_capabilities.md#maintenance-inspection-and-service-work), [payment responsibility](../07_Compliance_and_Consent/02_payment_responsibility.md), and [data control](../02_Trust_and_Safety/03_data_control_and_consent.md).
 
 ---
 
@@ -121,9 +136,9 @@ A public page may show:
 
 No Leja account is required. Exact private addresses, client identities, commissions, internal pipeline and private records remain hidden.
 
-### Tier 2: Leja Network
+### Tier 2: Authenticated professional relationships
 
-Authenticated Leja participants may receive additional purpose-relevant detail such as:
+Authorised Workspace participants may receive additional purpose-relevant detail such as:
 
 - fuller professional history;
 - current mandate classes;
@@ -131,11 +146,11 @@ Authenticated Leja participants may receive additional purpose-relevant detail s
 - consent-safe Trust Fingerprint projection;
 - enquiry and follow pathways.
 
-Authentication alone does not grant raw source evidence.
+Authentication alone does not grant raw source evidence. This tier does not require Resident adoption and is not permission to expose unrelated client or staff records.
 
 ### Tier 3: Institutional or B2B
 
-Verified organisations may request a professional dossier for a named purpose.
+This is a gated partner capability, not a prerequisite for current professional value or a claim of institutional acceptance. Where the capability is approved and available, verified organisations may request a professional dossier for a named purpose.
 
 Possible outputs include:
 
@@ -235,7 +250,7 @@ Presence campaigns distribute approved, record-backed content to eligible audien
 Possible campaign purposes:
 
 - mandate seeking;
-- resident or applicant network growth;
+- relevant client and applicant enquiries through permitted public contact routes;
 - active Offer or Listing distribution;
 - service capability distribution;
 - corporate or institutional outreach;

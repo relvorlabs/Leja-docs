@@ -2,6 +2,8 @@
 
 > Public product documentation for Leja. This file intentionally lists only curated public pages and excludes internal product specifications, technical knowledge, source code, system design, release planning, security implementation, and provider configuration.
 
+Leja is one product focused on professional work in Workspace, with Presence as its market-facing publishing capability. Resident is deferred; current professional workflows must not depend on Resident accounts. Documented capabilities are not automatically live.
+
 ## Public product overview
 
 - [What is Leja?](/introduction.md)
@@ -10,7 +12,6 @@
 - [Current stage](/current-stage.md)
 - [Leja Workspace](/workspace.md)
 - [Leja Presence](/presence.md)
-- [Leja Resident](/resident.md)
 - [Property services](/property-services.md)
 - [Trust, privacy, and control](/trust-and-control.md)
 - [Partners](/partners.md)

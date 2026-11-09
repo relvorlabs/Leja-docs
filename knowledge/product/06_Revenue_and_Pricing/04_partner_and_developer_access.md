@@ -42,4 +42,4 @@ No plan grants unrestricted raw records, hidden Trust Graph access, or ownership
 
 ## Audience rule
 
-Institutions and independent developers are partner contexts, not a third primary Leja surface. Their products must still respect the same Personal RIN, BRN, Property PIN, Unit PIN, authority, consent, evidence, and correction meanings used by Workspace and Resident.
+Institutions and independent developers are partner contexts, not a third primary Leja surface. Their products must still respect the same Personal RIN, BRN, Property PIN, Unit PIN, authority, consent, evidence, and correction meanings used by Workspace and its Presence projection. A future Resident experience must reuse those meanings; partner access is not contingent on that application.

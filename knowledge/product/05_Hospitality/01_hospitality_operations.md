@@ -6,7 +6,9 @@ sidebarTitle: "Hospitality Operators"
 # Hospitality Organisation Operations
 ## Hotels, guesthouses, serviced apartments, and formal operators on the shared property model
 
-Hospitality operators use Workspace. They are not a third audience and do not require a separate physical ontology.
+Hospitality operators use Workspace within the same Leja product. Their public showcase is a permitted projection of operator activity and inventory.
+
+Operator work must remain useful without Resident accounts or a Resident booking interface. Staff may record authorised external enquiries, bookings, guest communication, check-in, cleaning, and service work, while preserving the source and confirmation status. The deferred guest application does not postpone these professional capabilities.
 
 A registered operator has a BRN, staff memberships, mandates, policies, and operational reporting. An individual host may operate under a Personal RIN. Both use the same Property, Unit, Offer, Listing, Booking, Payment, Inspection, and witnessed-event entities.
 
@@ -89,7 +91,7 @@ A Booking reserves only the target Unit and dates. Other Units remain independen
 
 ## Check-in and check-out
 
-Check-in records Booking, Unit, guest Personal RIN, operator BRN or host RIN, confirming staff member, timestamp, and payment-release evidence.
+Check-in records Booking, Unit, the guest or external participant reference, an existing Personal RIN where legitimately linked, operator BRN or host RIN, confirming staff member, timestamp, and the relevant payment evidence. A guest without a Leja account is not silently activated as a Resident. A recorded payment status is not proof that Leja holds or releases money.
 
 Check-out records Unit and Room condition, cleaning state, damage claim where applicable, security-hold outcome, dispute status, and confirmation actors.
 
@@ -141,7 +143,7 @@ BRN -> Management Mandate -> Property or Units
 BRN -> Membership -> Staff Assignment
 Property PIN -> Unit PINs
 Unit PIN -> Offers -> Listings
-Unit PIN -> Bookings -> Guest RIN
+Unit PIN -> Bookings -> Guest reference (Personal RIN when legitimately linked)
 Booking -> Charge -> Payment
 Unit PIN -> Inspection, Cleaning, Maintenance, Dispute
 Showcase -> derived presentation of Organisation, Property, Units, Offers, and Listings
@@ -149,7 +151,7 @@ Showcase -> derived presentation of Organisation, Property, Units, Offers, and L
 
 ## Revenue
 
-Hospitality revenue can come from Booking transaction fees, payment-processing economics, operator subscription, branded showcase capabilities, and authorised intelligence. Revenue attaches to source Bookings, obligations, and usage records.
+Professional packaging may include operator subscriptions, approved showcase capabilities, and authorised intelligence. Booking fees or payment-processing economics require separately supported and disclosed transaction capabilities; merely logging an external booking or payment does not establish that service. Revenue attaches to the relevant released capability and usage records.
 
 ## Hard rules
 

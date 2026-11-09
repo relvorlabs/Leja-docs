@@ -4,32 +4,30 @@ description: "A public overview of Leja, the people it serves, and the outcomes 
 icon: "house"
 ---
 
-# Property work and residential life, connected
+# Property work, continuity, and professional visibility
 
-Leja is building a connected property and residential platform for Africa.
+Leja is one product for property work in Africa, starting with the people and firms who carry out that work. Workspace is where they operate. Presence is how they publish approved professional information and selected evidence of their work to the market.
 
 Today, important property activity is scattered across messages, spreadsheets, paper documents, bank references, listing channels, and individual memory. Professionals lose follow-up and continuity. Firms struggle to understand what is happening across their teams. Residents repeatedly explain the same history and often have weak records when something goes wrong.
 
 Leja brings the people, work, communication, money-related context, and useful records around property into a clearer experience.
 
-## Two connected experiences
+## One Leja product
 
-### Leja Workspace
+[Workspace](/workspace) brings together independent professionals, firm staff and owners, property owners and principals, hospitality operators, and property service providers.
 
-For independent property professionals, staff, firms, property owners, principals, and hospitality operators carrying out formal property work.
+[Presence](/presence) is the market-facing part of that work. Professionals can explain what they offer, publish authorised opportunities, and share selected outcomes with clear evidence and permission. Enquiries return to their professional follow-up in Workspace.
 
-### Leja Resident
+A professional should gain useful value even when their client, tenant, guest, or requester has no Leja account. Contacts and real relationships still matter; using the Resident application is not a prerequisite.
 
-For people participating as residents, property seekers, applicants, guests, buyers, service providers, requesters, payers, owners, or hosts.
-
-The experiences connect where the participants are part of the same real activity, while each person sees only what is appropriate to their relationship and purpose.
+The Resident application is deferred. The current focus and availability limits are explained on [Current stage](/current-stage).
 
 ## What Leja is trying to improve
 
 - clearer responsibility around property work;
-- fewer lost conversations, payments, documents, and follow-ups;
+- clearer context for conversations, payment records, documents, and follow-ups;
 - better continuity when professionals or staff change;
-- easier participation for residents, applicants, guests, and service providers;
+- useful service-job records and repeat work for property service providers;
 - more useful records when people need to explain what happened;
 - safer sharing, correction, and dispute handling;
 - practical assistance without removing human control.

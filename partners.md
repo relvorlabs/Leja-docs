@@ -32,6 +32,8 @@ Internal systems, private product knowledge, unrestricted data access, and unfin
 
 ## Current stage
 
+Design partnerships currently support the professional workflow in Workspace and its approved Presence publishing. They are not contingent on Resident adoption, unrestricted personal history, or a promised institution-wide recognition of Leja records.
+
 Specific partnership products, supported markets, commercial terms, and integration access will be announced when ready.
 
 Organisations interested in design partnership, research, distribution, or future integration can contact the Leja team through the official product site.

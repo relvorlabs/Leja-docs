@@ -4,7 +4,14 @@ sidebarTitle: "Resident Pro"
 ---
 
 # Resident Pro
-## Paid intelligence, sharing and participation tools inside Resident
+
+## Status: DEFERRED individual experience
+
+This is retained design context for a possible future Resident experience. It is outside the current build, public navigation, release gates, and commercial offering. Current professional work uses Workspace and its Presence publishing capability without requiring Resident activation. The [Workspace-first decision](../00_Foundation/05_product_decision_register.md#workspace-first-scope) governs any reconsideration.
+
+The permission, evidence, privacy, correction, and dispute principles still constrain records about individuals. They do not depend on launching this application.
+
+## Deferred paid-tool candidates for a future Resident experience
 
 Read the Property Domain Constitution and Resident Intelligence records before this file.
 
@@ -33,7 +40,7 @@ An alert must identify what changed. It must not say “the Property changed sta
 
 ## Trust Fingerprint Explanation
 
-Free Resident may show a compact, qualified Trust Fingerprint view.
+A future individual experience may show a compact, qualified Trust Fingerprint view. Current essential record explanation and correction rights must not wait for that experience.
 
 Resident Pro may add:
 
@@ -107,9 +114,9 @@ Leja must not paywall access to one’s identity, essential records, consent rev
 
 ---
 
-## Provider Pro Capabilities
+## Professional provider tools belong to Workspace
 
-A service provider may receive:
+The following professional tools belong to Workspace and Presence under [professional capabilities](../03_Workspace/02_professional_capabilities.md). They must not require a Resident subscription:
 
 - category and outcome analytics;
 - response, completion and repeat-hire trends;

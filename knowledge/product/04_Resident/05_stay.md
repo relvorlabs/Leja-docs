@@ -4,11 +4,18 @@ sidebarTitle: "Leja Stay"
 ---
 
 # Leja Stay
+
+## Status: DEFERRED individual experience
+
+This is retained design context for a possible future Resident experience. It is outside the current build, public navigation, release gates, and commercial offering. Current professional work uses Workspace and its Presence publishing capability without requiring Resident activation. The [Workspace-first decision](../00_Foundation/05_product_decision_register.md#workspace-first-scope) governs any reconsideration.
+
+The permission, evidence, privacy, correction, and dispute principles still constrain records about individuals. They do not depend on launching this application.
+
 ## The temporary-accommodation booking experience over Leja's shared property model
 
 Leja Stay is not a standalone physical separate source of truth and not a property type.
 
-It is the guest-side booking experience in Resident and the host or operator workflow in Workspace for Units with an active short-term accommodation Offer.
+The guest-side Resident booking journey in this file is deferred. Current host and operator work remains in [Workspace hospitality operations](../05_Hospitality/01_hospitality_operations.md), including operator-entered Bookings and external guest interactions without Resident activation. Both contexts must reuse the same Units and active short-term accommodation Offers.
 
 ```text
 Property PIN
@@ -46,7 +53,7 @@ The guest sees:
 
 The guest must be able to distinguish physical facts from Offer terms and Listing copy.
 
-## Booking flow
+## Deferred guest application flow
 
 1. Guest searches Stays within Resident.
 2. Results are published Listings of active stay Offers.
@@ -111,7 +118,7 @@ AI may rank compatibility and explain trade-offs. It cannot secretly reject a gu
 
 ## Revenue
 
-Stay revenue derives from booking transaction fees, payment or security-hold processing where legally and operationally supported, operator subscriptions, and optional intelligence capabilities.
+Possible future Stay revenue may derive from disclosed booking transaction fees, payment or security-hold processing where separately approved, operator subscriptions, and optional intelligence capabilities. This is not a current Resident pricing offer.
 
 Revenue attaches to Bookings and payment obligations, not to a separate Stay property record.
 

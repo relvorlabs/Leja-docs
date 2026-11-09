@@ -9,6 +9,8 @@ sidebarTitle: "Business Model"
 
 Leja earns revenue when it creates measurable value. It does not charge merely because a person or Property has a record.
 
+Current commercial validation concerns professional operating value in Workspace and its Presence publishing capability. Resident subscriptions and individual paid tools are deferred. Exact availability, packaging, and prices require a supported release; this document is not a live price card.
+
 ## Revenue principles
 
 - Essential identity, consent, correction, dispute, and safety functions remain free or included.
@@ -20,21 +22,21 @@ Leja earns revenue when it creates measurable value. It does not charge merely b
 - Partners and independent developers may pay for testing support, production access, permitted reports, verification, or agreed integrations.
 - Pricing never buys a favourable Trust Fingerprint, hidden ranking, false verification, or access to private records.
 
-## Free or included by default
+## Essential rights and intended included capabilities
 
 - Personal RIN access and essential review;
 - consent and access controls;
 - correction, dispute, and safety paths;
 - basic Property and Unit participation within the intended product flow;
-- basic Marketplace discovery;
+- basic discovery where that capability is separately released;
 - receipt viewing and verification;
 - a truthful basic Presence page;
 - testing access that uses non-production data, where offered.
 
-## Revenue lines
+## Current professional revenue candidates
 
 - Workspace team plans;
-- optional solo and Resident paid tools;
+- optional solo-professional and provider tools;
 - disclosed payment and transaction fees;
 - service and hospitality transaction fees where Leja creates transaction value;
 - AI and document usage;
@@ -46,4 +48,4 @@ Leja earns revenue when it creates measurable value. It does not charge merely b
 
 Leja does not sell ownership of user data, raw Trust Graph access, verification labels, favourable decisions, fabricated engagement, or hidden trust improvement.
 
-Exact price cards may change without changing these principles.
+Exact price cards may change without changing these principles. Professional users must not need a paid Resident plan or paid counterparty signup to complete the current workflow. Resident paid tools and advanced financial or institutional products remain deferred until their own approval and release gates are met.
