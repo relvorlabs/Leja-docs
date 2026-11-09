@@ -1,13 +1,15 @@
 ---
 title: "Leja Presence"
 sidebarTitle: "Leja Presence"
-description: "Leja Presence turns a professional's witnessed Trust Graph record into AI-shaped story moments published to clients, peers, and the public web."
+description: "Leja Presence turns a professional's witnessed Trust Graph record into AI-shaped story moments published to clients, peers, and the public web. Pure Workspace projection with zero Resident dependency."
 ---
 
 # Leja Presence
 ## Record-backed professional identity, publishing and distribution inside Workspace
 
 Read the Property Domain Constitution and Trust Graph Lens Matrix before this file.
+
+**Workspace-first status:** Presence is a pure projection of Workspace activity. It has zero dependency on Resident participation. A professional, firm, owner, or hospitality operator can generate, approve, and publish Presence value using only the records they create and control on the Workspace side. Resident remains a deferred downstream consumer of those records.
 
 ---
 
@@ -22,7 +24,8 @@ It is not:
 - a duplicate Portfolio or Marketplace;
 - self-reported marketing presented as verification;
 - proof that a professional owns or manages every Property they mention;
-- unrestricted access to the Trust Graph.
+- unrestricted access to the Trust Graph;
+- dependent on Resident accounts or bilateral witnessing.
 
 Presence combines:
 
@@ -36,7 +39,7 @@ The professional is the editor and publisher. AI is a researcher, drafting and s
 
 ## Source-of-Truth Rule
 
-Presence is a derived read and publishing model over:
+Presence is a derived read and publishing model over Workspace-owned records only:
 
 - Personal RIN or BRN;
 - professional Membership and Staff Assignment history;
@@ -55,9 +58,25 @@ It must never infer:
 - current authority from historical work;
 - organisation authority from Membership alone;
 - Property-wide condition or occupancy from one Unit;
-- a verified claim from AI-written narrative.
+- a verified claim from AI-written narrative;
+- any claim that requires Resident-side confirmation to be valid.
 
 Every visible claim identifies whether it is current authority, historical attribution, witnessed outcome, aggregate, professional statement or AI-assisted summary.
+
+---
+
+## One-Sided Value Loop
+
+Presence compounds value from professional activity alone:
+
+- A service job completed and evidenced in Workspace becomes a reviewable story moment.
+- An agreement drafted, countersigned on the professional side, and logged becomes a credibility signal.
+- Payment or collection records entered in Workspace feed payment-consistency and resolution-quality signals.
+- Mandate and listing activity feeds market-seriousness and witness-depth aggregates.
+
+The professional approves, edits, or rejects the candidate. Once published, the record is visible on their terms. No Resident account is required for the professional to build and share this track record.
+
+This is the same loop as service-provider visibility: the provider (operating in Workspace) builds the record; Presence surfaces it. Requester confirmation, when needed, can occur through existing Workspace channels without a full Resident surface.
 
 ---
 
