@@ -33,18 +33,25 @@ As of November 2026, Leja is under active build. The priority is the smallest co
 
 **Users:** independent professionals, firm staff, firm owners, principals, owners, hospitality operators
 
-**Value:** a professional can complete real property-side work (opportunities, agreements, collections, service jobs, team coordination) and turn that activity into a durable, shareable Presence record without any Resident participation.
+**Value:** a professional can complete real property-side work and turn that activity into a durable, shareable Presence record with zero Resident participation. This is the one-sided wedge that makes the product useful before any bilateral density exists.
+
+The professional-side wedge includes:
+- rent and payment logging with matched receipts and exception handling;
+- agreement drafting, storage, and professional-side countersignature;
+- service-job completion records with evidence, pricing adherence, and resolution timing;
+- team coordination, assignment, and continuity without losing individual attribution;
+- mandate, listing, and opportunity management that feeds Presence aggregates.
 
 The loop may include a Property and Unit, authority, Offer and Listing, agreement drafting and logging, payment/collection recording, service-job completion evidence, team assignment, and resulting Presence story moments or credibility signals.
 
 **Ready when:**
 
 - the professional understands current status, next action, responsibility, and outcome entirely within Workspace;
-- Presence surfaces approved evidence from those Workspace records;
+- Presence surfaces approved evidence from those Workspace records as story moments and credibility signals;
 - required human decisions appear clearly in Action Center;
 - failure, pending, correction, and dispute states are visible;
-- the loop does not depend on hidden manual work or Resident accounts;
-- the shared-record rule remains intact so Resident can later consume the same records without forking.
+- the loop does not depend on hidden manual work or any Resident account;
+- the shared-record rule remains intact so Resident can later consume the same records without forking or creating a second identity.
 
 ### Priority 2: Obligations, payments, receipts, and financial continuity
 
