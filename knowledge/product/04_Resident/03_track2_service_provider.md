@@ -5,7 +5,9 @@ sidebarTitle: "Service Provider Identity"
 
 # Service Provider Identity
 
-## Status: ACTIVE property-adjacent scope; broader categories DEFERRED
+## Status: DEFERRED as Resident surface track; ACTIVE as Workspace + Presence capability
+
+**Workspace-first note:** Service provider capability is currently implemented as a Workspace + Presence feature, not a Resident surface track. Providers operate inside Workspace and publish track records via Presence. Requester confirmation does not require a Resident account. This document remains as reference for the future Resident surface. See professional capabilities and Presence for the current implementation.
 
 Service Provider Identity helps property-adjacent providers build a fair, portable record from real work.
 

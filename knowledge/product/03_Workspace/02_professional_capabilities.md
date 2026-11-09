@@ -300,11 +300,16 @@ The product must never present staff as unable to manage leads, Listings, collec
 
 ## Service Provider Capability (Workspace + Presence)
 
-Service providers (plumbers, electricians, cleaners, movers, etc.) operate as professionals inside Workspace.
+Service providers (plumbers, electricians, cleaners, movers, carpenters, and other property-adjacent trades) operate as professionals inside Workspace. This is not a separate product and is not a current Resident surface track.
 
-- They log jobs, completion evidence, pricing adherence, and outcomes directly in Workspace.
-- Presence surfaces the resulting track record as approved story moments and service capability claims.
-- Requester confirmation, when required, occurs through Workspace communication or simple confirmation flows; a full Resident account is not required.
-- This is the same one-sided loop described in Presence: the provider builds the record, Presence publishes it.
+One-sided operational flow:
 
-This capability is part of the single Leja product for professionals. It is not a separate product or a current Resident track.
+- The provider logs the job in Workspace: service category, property class or Unit context, agreed scope, quote, schedule, attendance, completion evidence, pricing adherence, and resolution timing.
+- Workspace records the outcome as a source record (completion, payment match, dispute or resolution if any).
+- Presence generates a reviewable story-moment candidate and updates service-capability aggregates from that Workspace record alone.
+- The professional approves, edits, or rejects the candidate. Once published, the track record is visible on their terms.
+- Requester confirmation, when operationally useful, occurs through Workspace communication or a simple confirmation flow. A full Resident account is never required for the provider to build and publish the record.
+
+This is the same loop described in Presence: the provider builds the record in Workspace; Presence surfaces the approved track record. The capability remains part of the single Leja product for professionals, firms, and operators. The Resident surface track is deferred until the professional loop has density and a concrete pull mechanism appears.
+
+Cross-reference: Presence (one-sided value loop and service capability publishing) and the product decision register (Workspace-first build).
