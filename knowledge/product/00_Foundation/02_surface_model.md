@@ -55,6 +55,8 @@ A hotel, guesthouse, or serviced-apartment operator uses the same Property and U
 
 ## Resident
 
+**Workspace-first status:** The Resident audience surface is currently deferred. The underlying identity, relationship, and evidence model remains unified so that a professional can later participate in an individual role without creating a second identity or forking the record. Cut the surface, not the record.
+
 Resident is where individuals understand and use their records and participate in the ecosystem.
 
 ### Residential Identity

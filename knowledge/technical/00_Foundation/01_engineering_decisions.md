@@ -32,3 +32,8 @@ This document records current architecture choices and review conditions. Produc
 | Not every witnessed event is anchored individually | LOCKED BOUNDARY | Individual transactions would add cost, noise, privacy risk, and operational fragility | Integrity policy selects off-chain, signed, batched, individually anchored, or smart-contract execution | Evidence shows a specific event class requires stronger public verification |
 | Custom smart contracts remain deferred until shared enforceable rules justify them | DEFERRED | Most operations belong in application and legal controls | No program is created merely to mirror a feature or PostgreSQL row | A concrete multi-party rule cannot be governed credibly off-chain |
 | Microservices remain deferred | DEFERRED | Current team and product benefit from clear modules and isolated processes | Module boundaries and observability support later extraction | A module has independent team, scaling, reliability, data, and deployment needs |
+
+
+## Workspace-first data-model seam
+
+The identity model (Personal RIN), relationship records, and evidence entities are designed as a single shared domain. A Workspace professional may later use the same identity in an individual capacity without creating a second person record. This seam is intentionally preserved even while the Resident surface remains deferred. No early Resident-specific code paths are required for the current professional-side build.
