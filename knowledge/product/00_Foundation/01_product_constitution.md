@@ -4,33 +4,33 @@
 
 ## What Leja is
 
-Leja is the residential and property ecosystem operating system for Africa, launching from Nigeria.
+Leja is a professional property platform being built in Nigeria, with an ambition to support accountable property work across Africa.
 
-It helps people and organisations carry out property and residential activity with clearer authority, better records, safer sharing, and stronger continuity across time.
+It connects property context, owners and principals, professionals, firms, operators, and service providers so authorised instructions can progress from an opportunity or need through decisions, delivery, and a clear outcome.
 
-Leja is not defined by one feature. It connects property operations, individual participation, payments, services, stays, communication, evidence, and trusted sharing inside one ecosystem.
+Workspace supports that execution. Presence lets the same professional present approved capabilities, opportunities, and supported outcomes through the market channels they use. Responsibility, authority, evidence, and permission stay connected across the work. This is the operational basis of Leja's trust infrastructure ambition.
 
 ## The problem Leja addresses
 
-Residential and property activity is fragmented. Important events happen across paper, chat, bank transfers, informal promises, isolated business tools, and memories that cannot easily be checked later.
+The product addresses a coordination problem: people must act on property information, instructions, commitments, and changes that cross different roles and tools. An attractive website, social audience, or client system can coexist with an unresolved handover, unclear authority, or inconsistent terms. The presence of several tools alone does not prove that a business has a costly problem or will buy Leja.
 
-This creates recurring problems:
+Leja's design must help a professional answer:
 
-- people repeatedly prove who they are and what happened;
-- property authority is unclear;
-- listings become confused with the physical property;
-- payments and obligations lose context;
-- residents, professionals, owners, guests, and service providers carry little portable proof of good work or fair behaviour;
-- firms lose continuity when staff change;
-- institutions receive thin or self-reported information.
+- which property or independently operated space the work concerns;
+- who is authorised to act and who owns the next decision;
+- which terms, scope, availability, and commitments are current;
+- what the team, client, owner, or existing provider needs to do next;
+- which work is complete, pending, changed, or disputed;
+- what supports a claim and what remains unconfirmed;
+- what can be handed over or presented without exposing unrelated information.
 
-Leja turns qualified activity into attributed, explainable, purpose-limited records that remain connected to the right person, organisation, Property, Unit, agreement, booking, payment, or service context.
+The intended result is more reliable progress, coordination, and continuity in real property work. Attributed records support that result. Recording payments, producing receipts, replacing messaging, or promising an external institution will accept a record does not define the product's value.
 
 ## One product, current professional focus
 
-Leja currently focuses on professional work in Workspace. Presence is the approved market-facing projection of that work, not a separate product, account, operating system, or source of domain truth.
+Leja serves professional customers through one product. B2B describes the commercial relationship when a business or commercially active professional buys operating capability; it does not imply that all firms have the same needs or that a first buying segment has been validated. Presence is the approved market-facing projection of Workspace information and work, not a separate product, account, or source of domain truth.
 
-Professional work must be useful with no Resident accounts or sessions. Clients, occupants, applicants, guests, payers, and service requesters can remain external participants with appropriate rights and relationship context.
+One professional customer must obtain useful value from existing properties, instructions, clients, opportunities, staff, and providers without Leja recruiting another market first. Clients, occupants, applicants, guests, payers, owners, and service providers or requesters can remain external participants with appropriate rights and relationship context. A required approval, signature, inspection, or confirmation still has to occur; the professional can manage the outstanding work without treating silence as acceptance.
 
 ### Workspace
 
@@ -44,25 +44,17 @@ Workspace is for formal property-side work by:
 - independent or firm-based property service providers;
 - authorised accounts and operations staff.
 
-### Deferred individual experience
+### Retired Resident product
 
-Resident is outside the current build and market offering. A future decision may introduce purpose-limited individual access for:
+Resident is retired as a separate product and acquisition market, with no assumed relaunch. Consumer onboarding, discovery, personal dashboards, consumer booking, Resident intelligence, Living, and Resident paid plans are outside the product scope. The former consumer Trust Fingerprint is not silently repackaged as a professional score.
 
-- residents and occupants;
-- property seekers and applicants;
-- guests and buyers;
-- service requesters and providers reviewing their personal participation, without moving current professional service delivery out of Workspace;
-- diaspora payers;
-- individual hosts;
-- people controlling access to their own records.
-
-These possible future contexts are broader than tenancy. They must reuse the same identities and source records with explicit permission. Their existence in the long-term model does not make Resident a prerequisite for Workspace or Presence.
+Retirement does not remove real participants, their records, or their rights. An external person may receive a permitted output, supply information, approve or challenge a specific item, or use a support route where appropriate. These scoped interactions do not enrol the person into a consumer application or give them a general account of unrelated activity.
 
 ### Other contexts
 
 Leja Admin is an internal operating context, not a third customer-facing product.
 
-Banks, insurers, government bodies, verification partners, payment partners, property institutions, companies, and independent developers may use partner access. They remain external participants and receive only the capabilities and information permitted for their purpose.
+Approved institutions, partners, and independent developers may receive separately gated access for a named purpose. This is distinct from the ordinary professional/B2B customer model and is not a prerequisite for first professional value. A commercial relationship does not grant unrestricted access to participant history.
 
 ## Core product promises
 
@@ -74,6 +66,8 @@ A person has one Personal RIN across their roles. Roles are contexts, not separa
 
 Ownership, management, representation, firm membership, and staff assignment are different relationships. Leja must show who may act, over which Property or Unit, for what purpose, and for what period.
 
+Identity verification, a submitted document, a Listing, or an entered mandate does not by itself prove ownership or authority. Current authority and historical contribution must remain distinguishable.
+
 ### Precise property truth
 
 Property, Unit, Room or Area, Offer, Listing, Agreement, Booking, and occupancy are not interchangeable. Product presentation must follow these meanings instead of redefining them.
@@ -81,6 +75,8 @@ Property, Unit, Room or Area, Offer, Listing, Agreement, Booking, and occupancy 
 ### Evidence-backed continuity
 
 Consequential activity should leave an attributed record with its source, authority, scope, evidence, outcome, and challenge status. A record is not treated as unquestionable truth merely because Leja stores it.
+
+A professional declaration, supplied document, inspection, acceptance, payment confirmation, qualified witness confirmation, and publication approval are different acts. None automatically establishes the others.
 
 ### Correction without silent rewriting
 
@@ -90,6 +86,8 @@ Disputes, corrections, reversals, and resolutions remain linked to the original 
 
 People and organisations see only what their relationship, authority, purpose, and consent allow. A Listing does not make private ownership, address, payment, or resident information public.
 
+Source changes must qualify, suspend, or correct relevant Leja-controlled claims. A downloaded document, screenshot, or independently published copy cannot be assumed recalled or updated.
+
 ### Human authority for consequential outcomes
 
 AI may organise, draft, explain, recommend, and surface anomalies. An authorised person or verified external source controls consequential outcomes such as ownership, mandates, payments, occupancy, applicant decisions, fraud findings, and dispute resolution.
@@ -97,6 +95,10 @@ AI may organise, draft, explain, recommend, and surface anomalies. An authorised
 ### Essential rights are not premium features
 
 Access to essential identity, consent, correction, dispute, safety, and record-understanding functions must not depend on buying a favourable trust outcome or an expensive plan.
+
+### Respect existing professional relationships
+
+A business can keep its brand, website, social channels, client relationships, and existing providers. A shareable view, manual entry, import, supported integration, and migration have different capabilities and must be described accurately. Leja must identify which source controls the selected workflow and expose conflicting or stale information instead of promising automatic synchronisation or effortless replacement.
 
 ## Professional operating mode
 
@@ -144,6 +146,6 @@ No product document should require a reader to understand Leja's internal engine
 
 Leja is under active build. The knowledge base defines intended and approved product behaviour, but it must not be used to claim that every described capability is already live.
 
-The current priority is a complete professional workflow connecting identity, scoped authority, Property and Unit truth, Workspace action, obligation or service context, communication, qualified evidence, and approved Presence publication. Counterparty participation may strengthen evidence but must not be required merely to use the professional tool.
+The current priority is a complete professional workflow connecting identity, scoped authority, Property and Unit truth, Workspace action, obligation or service context, communication, and qualified evidence. Presence can represent eligible information and return enquiries to that work; a private workflow remains useful when there is nothing to publish or no new enquiry arrives. Counterparty participation may strengthen evidence but must not be required merely to use the professional tool.
 
-The [release priorities](07_product_priorities_and_release.md) define the current gates. Resident can be reconsidered only through the [Workspace-first decision](05_product_decision_register.md#workspace-first-scope); it is not an implied next release.
+The [release priorities](07_product_priorities_and_release.md) define delivery gates and the [decision register](05_product_decision_register.md#workspace-first-scope) records the professional scope and retirement. A proposed demonstration does not establish the best customer segment, commercial demand, or a live capability. Funding preparation follows the [funding strategy](../06_Revenue_and_Pricing/05_funding_strategy.md) without requiring completed outreach first.

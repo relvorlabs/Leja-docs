@@ -7,17 +7,33 @@ sidebarTitle: "Overview"
 
 ## Status: ACTIVE product scope
 
-Workspace is Leja's formal property-operation surface.
+Workspace is where Leja's professional customers carry out property work.
 
 It helps authorised professionals, firms, principals, owners, hospitality operators, and staff carry out work while preserving the correct person, organisation, authority, Property, Unit, transaction, and evidence context.
 
-Workspace is one connected operating experience, not a collection of isolated dashboards.
+The immediate purpose is to help a professional progress an existing opportunity or client instruction, coordinate delivery, handle changes, and explain the outcome. Property context, authority, responsibility, and evidence remain connected throughout the work. Records support these outcomes; logging an event is not the whole product.
 
-[Presence](06_presence.md) is the market-facing part of this same Leja product. Professionals do the work in Workspace, publish eligible information through Presence, and bring resulting enquiries back into their working context. Presence is not a separate product, identity, inventory, or source of operational truth.
+[Presence](06_presence.md) is the market-facing part of this same Leja product. Professionals can present an existing opportunity or service capability, bring enquiries into their working context, carry out the work, and publish eligible outcomes. Presence is not a separate product, identity, inventory, or source of operational truth.
 
-The current professional experience must work without Resident accounts, activation, or participation. The Resident application is deferred. Clients, occupants, guests, owners, payers, and service requesters may remain external participants in a professional's authorised work. Their records and rights do not depend on enrolling them in an application.
+Resident is retired as a separate product and acquisition market, with no assumed relaunch. The professional experience must deliver useful value without Resident accounts, activation, or participation. Clients, occupants, guests, owners, payers, and service providers or requesters may remain external participants in a professional's authorised work. Their records and rights do not depend on enrolling them in an application.
 
 ACTIVE describes the intended product scope. It is not evidence that all pages or integrations below are implemented or released.
+
+## Start with existing professional work
+
+A customer brings a property, relationship, instruction, opportunity, or service responsibility they already have. Leja should help them:
+
+1. Establish the relevant Property or Unit, source information, authority, and responsible professional.
+2. Understand the agreed scope, current state, next action, and required decisions.
+3. Coordinate their existing team and providers while keeping changes and exceptions visible.
+4. Complete a useful handover or client output, including unresolved obligations and the evidence behind the outcome.
+5. Present eligible capabilities, opportunities, or outcomes through Presence and their existing channels.
+
+One professional customer must obtain useful results without Leja first recruiting a separate audience, client population, or provider network. This does not remove a real requirement for an approval, signature, inspection, or confirmation: an unmet requirement remains outstanding while the professional can continue managing the work.
+
+A business may retain its website, brand, acquisition channels, and suitable existing tools. Adoption should start with a bounded piece of work and make responsibility for current information clear. Supported imports retain their source, date, and evidence status; migration does not verify their contents. Integrations must state which information they can read or update, and staff must be able to see unresolved conflicts instead of reconciling hidden duplicate states.
+
+The professional audience model does not establish the strongest buying segment, a proven improvement over existing software, or a price. Choosing an example for a demonstration does not limit Leja to that property business or service category.
 
 ## Who uses Workspace
 
@@ -43,7 +59,7 @@ Hospitality operators manage bookable Units, reservations, stays, guests, cleani
 
 ### Property service professionals
 
-Providers organise enquiries, quotes, assigned jobs, work evidence, payment references, follow-up, and repeat work in their authorised professional context. They describe their services and publish eligible outcomes through Presence. Service work remains part of Leja; a separate Resident provider identity is not required. See [Service Delivery in Workspace](07_service_delivery.md) for the full lifecycle.
+Providers who use Workspace organise enquiries, quotes, assigned jobs, work evidence, payment references, follow-up, and repeat work in their authorised professional context. They describe their services and publish eligible outcomes through Presence. A customer may also coordinate an existing external provider without requiring that provider to subscribe or activate a Leja account. Service delivery and market representation are connected capabilities within Leja; a separate Resident provider identity or open provider marketplace is not required. See [Service Delivery in Workspace](07_service_delivery.md) for the detailed request, authority, quote, assignment, delivery, acceptance, evidence, payment, and dispute lifecycle.
 
 ## One active professional operating context
 
@@ -57,7 +73,7 @@ FIRM_CONTEXT
 
 They may be active staff of only one firm at a time and may not continue solo professional operation while that firm membership is active.
 
-Real-world roles may coexist on the same Personal RIN. A future Resident experience could present individual participation as an owner, buyer, guest, payer, or requester under separate permissions. Current Workspace onboarding and work must not activate that deferred experience. Professional service provision belongs to Workspace.
+Real-world roles may coexist on the same Personal RIN. Acting as an owner, buyer, guest, payer, or requester does not automatically grant professional authority or create another product identity. Workspace onboarding must not silently enrol clients or counterparties into a consumer product. Professional service provision belongs to Workspace; limited external participation follows the actual relationship and purpose.
 
 Joining or leaving a firm changes current operating authority. It does not erase valid personal proof of work or valid firm attribution.
 
@@ -203,7 +219,7 @@ It does not own physical asset truth, maintenance history, or Presence campaigns
 
 ### Presence
 
-Owns brand presentation, approved content, public profile, connected channels, campaigns, distribution, audience, lead attribution, and market-facing analytics.
+Owns brand presentation, approved content, public profile, contact routes, and market-facing follow-up context. Connected-channel operations, campaigns, distribution, and analytics appear only where supported. Existing websites, referrals, and communication channels can supply enquiries without a Leja-owned audience.
 
 Paid visibility does not change verification, evidence, or Trust.
 
@@ -234,14 +250,16 @@ Portfolio
 → Clients & Mandates
 → Listing Studio
 → Action Center when approval is required
-→ Marketplace discovery
-→ Presence distribution
+→ approved Presence view or Listing publication
+→ existing website, referral, or supported distribution channel
 ```
+
+Marketplace discovery is an optional route where supported. Publishing an authorised opportunity and handling existing demand must remain useful without marketplace density or paid promotion.
 
 ### Lead to occupancy
 
 ```text
-Marketplace or Presence
+Existing client, referral, website, Presence, or another supported enquiry route
 → Pipeline
 → Communications
 → Action Center
@@ -258,22 +276,25 @@ Professional-created job or external requester contact
 → shared Communications thread
 → Maintenance
 → Action Center when approval is required
-→ completion and inspection
+→ reported completion and inspection where applicable
 → Portfolio condition
-→ optional, scoped requester confirmation or dispute
+→ scoped requester acceptance or dispute where applicable
 ```
 
-The professional can track and follow up the work before a requester responds. Provider-reported completion, inspection, requester acceptance, payment, and dispute remain separate facts. No response does not confirm satisfaction. A requester's limited response must not unlock unrelated property, client, or firm records.
+The professional can track and follow up the work before a requester responds and can work with a provider who remains external to Leja. Provider-reported completion, inspection, requester acceptance, payment, and dispute remain separate facts. Required acceptance stays pending when missing; no response does not confirm satisfaction. A participant's limited response must not unlock unrelated property, client, or firm records. The [service response and recovery rules](07_service_delivery.md#5-obtain-required-decisions-and-offer-scoped-confirmation-or-challenge) govern offered external routes, including failed delivery, expired access, and superseded terms.
 
 ### Work to visibility to follow-up
 
-1. A professional records actual work and its evidence status in the relevant Workspace workflow.
-2. Presence prepares eligible content or accepts a clearly labelled professional statement.
+1. A professional begins with an existing opportunity, capability, instruction, or work record in its relevant context.
+2. Presence accepts a clearly labelled professional statement or prepares eligible content from appropriately supported records.
 3. The authorised publisher checks scope, privacy, wording, and audience before publication.
 4. A public visitor can make an enquiry through an approved contact route without a Resident account.
-5. Pipeline and Communications retain the enquiry, responsible person, follow-up, and outcome in the same professional context.
+5. Pipeline and Communications retain the enquiry, source, responsible person, and follow-up in the same professional context.
+6. Delivery, changes, and the outcome remain connected to the instruction. Only eligible information is considered for later public representation.
 
 This loop is useful with one professional and their existing contacts. More confirmed history can improve the quality of evidence available for publication; it is not required to use the operational tools or describe services honestly.
+
+AI story generation, paid campaigns, and institutional access remain optional, separately gated capabilities and must not become prerequisites for basic professional publication or follow-up. Consumer reputation scoring is outside the current professional experience. See the [Presence acceptance scenarios](06_presence.md#acceptance-scenarios) for the required ordinary and failure cases.
 
 ### AI-prepared work
 

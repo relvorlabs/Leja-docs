@@ -9,6 +9,8 @@ sidebarTitle: "Leja Intelligence"
 
 Leja Intelligence is the cross-cutting assistance layer inside Workspace. **Ask Leja** is its conversational interface.
 
+These are optional, progressively released capabilities. The first professional workflow must remain useful without AI, a consumer audience, or completed witnessed history. Each released capability needs permitted source information, operational support, clear cost and failure handling, and the review appropriate to its consequences.
+
 It is not a separate product surface, an autonomous property manager, or a replacement for the professional, firm, principal, provider, or resident.
 
 The user-facing terms are:
@@ -97,13 +99,15 @@ Where a human decision is required, the proposed action appears in Action Center
 Leja Intelligence may:
 
 - check that an Application, Offer, Listing, Unit, and mandate align;
-- surface purpose-limited Trust Fingerprint information;
+- organise the information and evidence legitimately supplied for the current Application;
 - explain compatibility and uncertainty;
 - flag missing documents or contradictory claims;
 - prepare questions and a shortlist for human review;
 - detect possible duplicate Applications.
 
 It cannot hide, accept, or reject an applicant by itself.
+
+The consumer Trust Fingerprint and its residential-stability, payment-consistency, and market-seriousness dimensions are retired. This assistance must not reconstruct them as a new score or infer bad behaviour from thin history, a missing account, or non-response.
 
 ## Agreement support
 
@@ -193,7 +197,7 @@ AI-assisted matching and shortlisting must not:
 
 - use protected characteristics as decision shortcuts;
 - infer sensitive traits from name, language, location, or social context;
-- turn Trust Fingerprint into automatic exclusion;
+- reconstruct retired consumer profiling or turn a derived signal into automatic exclusion;
 - hide lower-evidence participants;
 - treat missing Leja history as adverse evidence;
 - reveal unrelated records;

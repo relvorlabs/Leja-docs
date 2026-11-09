@@ -1,44 +1,61 @@
 ---
 title: "Current stage"
-description: "What Leja is focusing on now and how to interpret the public product direction."
+description: "Leja's professional product direction, Resident retirement, and the evidence needed to describe progress accurately."
 icon: "seedling"
 ---
 
 # Leja is under active development
 
-The public documentation describes what Leja is building. It is not a release checklist or a promise that every described capability is available today.
+Leja's current direction is one professional property product, starting in Nigeria with a longer-term ambition across Africa. These pages describe what it is being built to do. A documented capability is not automatically a live or publicly available service.
 
 ## Current focus
 
-Leja is concentrating on professional work: independent professionals, firm staff and owners, property owners and principals, hospitality operators, and property service providers.
+Workspace connects properties, authority, responsibilities, decisions, delivery, and outcomes. Presence is the approved market-facing part of that same work.
 
-Workspace is where that work is managed. Presence is its market-facing publishing capability. Together they form one Leja product, with one professional journey from useful work to selective publication and follow-up.
+The professional scope includes independent practitioners, firms and their staff, commercially active owners and principals, hospitality operators, and property service businesses. A complete initial workflow should help a professional:
 
-The first complete workflow must help a professional:
+- begin with an existing instruction, opportunity, client, or job;
+- understand the property context, authority, and responsible people;
+- coordinate decisions, actions, changes, and any necessary approvals;
+- communicate accurate progress and manage outstanding work;
+- distinguish professional claims, evidence, confirmations, corrections, and disputes;
+- retain an understandable outcome and hand over responsibility when needed;
+- present eligible information through Presence and follow up relevant enquiries.
 
-- understand their current work, responsibility, and next action;
-- keep agreements, property context, external payment records, service evidence, and communication connected;
-- coordinate and hand over work where a team is involved;
-- distinguish supplied information, pending confirmations, completed work, corrections, and disputes;
-- approve what is suitable to publish through Presence;
-- receive an enquiry and continue the work in Workspace.
+The first useful result must not depend on recruiting a separate consumer market, building a provider network, or getting every counterparty to subscribe. Required real-world approvals still apply. Private work can complete without becoming public content.
 
-These are build requirements. They are not claims that the whole workflow is already live. Payment logging and reconciliation do not mean Leja collects rent or holds customer money.
+Specific workflows will be introduced progressively. Selecting a manageable demonstration does not establish that its customer segment is the best commercial market or narrow Leja's entire scope to that example.
 
-## Resident is deferred
+## Resident is retired
 
-Leja is not currently building or marketing Resident as a participant application. Professional workflows must provide useful value with zero Resident accounts, sessions, or signups by clients, occupants, guests, and requesters.
+Resident is retired as a separate product and acquisition market, with no presumed relaunch. Resident onboarding, dashboards, discovery, consumer booking journeys, personal intelligence, Living, and Resident paid plans are outside the product direction.
 
-Those people still have legitimate privacy, information, correction, and dispute rights. Deferral does not make all information about them public or turn a professional's entry into their confirmation.
+Clients, occupants, applicants, guests, payers, and requesters remain legitimate participants in professional work. Retirement preserves their appropriate information, privacy, correction, dispute, and support rights without forcing them into a consumer application.
 
-A future Resident experience would require a separate product decision, evidence of repeatable professional value, a specific participant need, and readiness to support it responsibly. There is no promised Resident launch date.
+This statement describes the product direction. Implementation and availability must be established separately.
 
-## How capabilities will appear
+## How to interpret progress
 
-Leja will introduce capabilities progressively as the experience, operational support, privacy, reliability, and user-protection requirements are ready. A feature name, prototype, design, or product direction does not by itself mean a capability is live.
+Different kinds of evidence answer different questions:
 
-## Early participation
+| Evidence | What it can establish |
+|---|---|
+| Product decision and documented design | What Leja intends to build and the boundaries it must preserve |
+| Working capability or technical demonstration | What was exercised, in which environment, with which limitations |
+| Field evaluation | What happened during a defined real workflow and what support it required |
+| Commercial evidence | Whether a particular customer repeatedly uses and pays for the supported value |
+| Intended impact | The wider benefit Leja aims to contribute to, which still needs appropriate evaluation |
 
-Early work is focused on selected professionals, firms, owners, hospitality operators, property service providers, and relevant partners. Involving a counterparty in research or a specific confirmation does not make Resident part of the current product offering.
+A prototype, grant application, grant award, or desk research does not establish customer demand or achieved impact. Likewise, documentation does not prove that banks, insurers, employers, or other institutions accept Leja records.
 
-Public availability, supported markets, pricing, and access conditions will be stated when ready.
+## Development and evaluation
+
+Funding preparation can support a defined programme of development and subsequent evaluation using the product decisions and evidence currently available. It does not require presenting future outreach or pilot work as already completed.
+
+Later evaluation should examine the selected workflow, the customer's existing arrangement, adoption effort, practical results, support burden, and commercial response. Specific funding requirements depend on the relevant programme; no particular eligibility or award is implied here.
+
+## Availability
+
+Capabilities will be introduced as the experience, operational support, privacy, reliability, and user-protection requirements are ready. External integrations, payment capabilities, advanced AI, campaigns, and institutional access each need their own supported scope.
+
+Public availability, supported markets, pricing, and access conditions will be stated when ready. Proposed collaborators, customers, and evaluation participants should not be described as secured partnerships or traction without evidence of the actual arrangement.
