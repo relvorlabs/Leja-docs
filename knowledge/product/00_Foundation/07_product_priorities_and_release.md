@@ -10,7 +10,7 @@ A product area is ready to release when the intended participant can complete a 
 
 ## Current focus
 
-As of June 2026, Leja is under active build. The priority is the smallest complete Workspace-to-Resident loop built on correct identity, authority, Property and Unit truth, consent, communication, human review, and explainable evidence.
+As of November 2026, Leja is under active build. The priority is the smallest complete professional-side (Workspace + Presence) loop built on correct identity, authority, Property and Unit truth, consent, communication, human review, and explainable evidence. Resident surface is deferred (see active decision in the product decision register).
 
 ## Rolling priorities
 
@@ -29,21 +29,22 @@ As of June 2026, Leja is under active build. The priority is the smallest comple
 - Property, Unit, Offer, Listing, Agreement or Booking, and occupancy are not confused;
 - correction, dispute, consent, and visibility paths are understandable.
 
-### Priority 1: The first complete Workspace and Resident loop
+### Priority 1: The first complete professional-side (Workspace + Presence) loop
 
-**Users:** professional or principal, applicant or resident
+**Users:** independent professionals, firm staff, firm owners, principals, owners, hospitality operators
 
-**Value:** a real property-side operation and individual-side action connect end to end through the same source records.
+**Value:** a professional can complete real property-side work (opportunities, agreements, collections, service jobs, team coordination) and turn that activity into a durable, shareable Presence record without any Resident participation.
 
-The loop may include a Property and Unit, authority, Offer and Listing, enquiry or Application, communication, human decision, Agreement or Booking, occupancy, and resulting evidence.
+The loop may include a Property and Unit, authority, Offer and Listing, agreement drafting and logging, payment/collection recording, service-job completion evidence, team assignment, and resulting Presence story moments or credibility signals.
 
 **Ready when:**
 
-- both sides understand current status, next action, responsibility, privacy, and outcome;
-- Workspace and Resident do not maintain conflicting copies of the same record;
+- the professional understands current status, next action, responsibility, and outcome entirely within Workspace;
+- Presence surfaces approved evidence from those Workspace records;
 - required human decisions appear clearly in Action Center;
 - failure, pending, correction, and dispute states are visible;
-- the loop does not depend on hidden manual work.
+- the loop does not depend on hidden manual work or Resident accounts;
+- the shared-record rule remains intact so Resident can later consume the same records without forking.
 
 ### Priority 2: Obligations, payments, receipts, and financial continuity
 

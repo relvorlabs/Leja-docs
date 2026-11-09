@@ -10,16 +10,18 @@ The public documentation describes the product Leja is building and the outcomes
 
 ## Current focus
 
-The immediate focus is a trustworthy, useful connection between property-side work in Workspace and individual participation in Resident.
+The immediate focus is a trustworthy, useful professional-side operating environment in Workspace together with Presence as its market-facing projection.
 
-The product must help both sides understand:
+The product must help professionals, firms, owners, and hospitality operators understand:
 
 - the current situation;
 - what needs attention;
 - who is responsible;
 - what can happen next;
 - what is still pending or disputed;
-- what useful record remains afterward.
+- what useful record remains afterward and can be published on their terms via Presence.
+
+Resident surface is deferred until a one-sided professional loop proves repeatable value and a concrete pull mechanism appears. The underlying records remain designed so Resident can later consume them without creating a second identity or conflicting copy.
 
 ## How capabilities will appear
 
