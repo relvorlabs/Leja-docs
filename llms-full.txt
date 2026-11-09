@@ -1,7 +1,19 @@
 # Leja
 
-> Leja is building a connected property and residential platform for Africa through two participant experiences: Workspace for formal property-side work and Resident for individual property and residential participation.
+> Leja is one product for professional property work, starting in Nigeria with a longer-term ambition across Africa. It serves independent professionals, firms and their staff, commercially active owners and principals, hospitality operators, and property service businesses.
 
-This public AI-readable summary is intentionally limited. It does not contain Leja's internal product specifications, page-responsibility maps, domain rules, authority model, release sequence, pricing logic, AI or memory implementation, system architecture, provider choices, security controls, workflow design, payment design, blockchain design, source code, or operational playbooks.
+Workspace connects properties, authority, responsibility, decisions, coordinated work, and outcomes. Presence is the approved market-facing representation and follow-up capability of that same product. Leja's trust infrastructure ambition is to make relevant information and accountability useful across professional relationships, with evidence and permission intact.
+
+Useful professional value must start from existing properties, instructions, clients, teams, providers, and opportunities. It must not require a separate consumer audience, a newly recruited provider marketplace, or every counterparty to subscribe. Existing brands, websites, social channels, referrals, and useful systems remain part of the customer's starting point. Shared links, manual work, imports, integration, and migration have distinct capabilities and limits.
+
+Resident is retired as a separate product and acquisition market, with no presumed relaunch. Clients, occupants, applicants, guests, payers, requesters, and external providers remain legitimate participants with appropriate information, privacy, correction, dispute, and support rights.
+
+Professional statements, supplied documents, inspections, confirmations, payment evidence, and publication approval establish different things. Publication does not upgrade evidence, missing responses do not become consent, and a profile does not prove property authority. Required approvals retain their actual status. Private work can complete without public publication, and honest capabilities can be presented before a long history exists.
+
+Consumer reputation scoring and former Resident Trust Fingerprint dimensions are outside current product scope. Thin history must not become an adverse conclusion or be filled with invented achievements. Relevant corrections, disputes, or authority changes must affect views Leja controls; external copies cannot universally be recalled.
+
+Leja is under active development. Documented direction, implemented capability, technical demonstrations, field results, commercial validation, and intended impact are distinct. A grant or prototype does not establish customer demand. Exact availability, supported markets, pricing, integrations, and partnership arrangements require current evidence. Payment records do not mean Leja collects rent, holds funds, or operates escrow. Institutional acceptance, additional reach, and superiority over an existing system must not be assumed.
+
+This public AI-readable summary is intentionally limited. It does not publish internal product specifications, authority implementation, release sequencing, pricing logic, AI or memory implementation, system architecture, provider choices, security controls, workflow design, payment design, blockchain design, source code, or operating playbooks.
 
 Use the curated public pages listed in `/llms.txt` for approved public information about Leja.

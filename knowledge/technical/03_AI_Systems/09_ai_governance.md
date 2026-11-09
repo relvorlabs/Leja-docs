@@ -5,10 +5,14 @@ sidebarTitle: "AI Governance"
 
 # AI Governance
 
+**Current delivery scope:** Optional assistance for Workspace and governed internal operations, including approved Presence assistance. Resident-specific assistance is retired with no assumed return. These are design and governance requirements, not proof that the model gateway, memory service, or every task is implemented; consult the [source audit](../00_Foundation/03_implementation_status.md).
+
 > **Product authority:**
-> - `.knowledge/product/03_Workspace/05_workspace_intelligence.md`
-> - `.knowledge/product/04_Resident/06_resident_intelligence.md`
-> - `.knowledge/product/07_Compliance_and_Consent/05_ai_decision_limits.md`
+> - [05 workspace intelligence](../../product/03_Workspace/05_workspace_intelligence.md)
+> - [Resident intelligence retirement boundary](../../product/04_Resident/06_resident_intelligence.md)
+> - [05 ai decision limits](../../product/07_Compliance_and_Consent/05_ai_decision_limits.md)
+> - [Purpose-limited evidence views](../../product/02_Trust_and_Safety/02_contextual_trust_views.md)
+> - [Service delivery and external responses](../../product/03_Workspace/07_service_delivery.md)
 >
 > This record governs model, prompt, tool, memory, evaluation, cost, and human-review behaviour.
 
@@ -37,6 +41,8 @@ The owning application service and authorised person or verified provider remain
 ## Registered task requirement
 
 Every production AI operation uses a registered task.
+
+Every AI dimension must identify the source records it reads, the physical and authority scope, the human decision it supports, the professional or internal experience it serves, the action requiring confirmation, and the resulting domain event if approved. Retired consumer tasks are not eligible contexts. These questions cannot be answered by assuming access to every role held by one person.
 
 A task definition includes:
 
@@ -98,6 +104,8 @@ When human action is required:
 7. external continuation may resume after the Leja decision.
 
 The model, workflow engine, or external channel cannot approve its own proposal.
+
+The exact claim or terms version, responder identity and authority assurance, covered scope and source must survive review. A provider completion report, inspection, contractual acceptance, payment confirmation, qualified witness and permission to publish are different outcomes. Missing required decisions stay pending; optional corroboration is not a substitute. Forwarded, replayed, expired, superseded, partial or corrected responses follow the [external-response contract](../02_System_Architecture/02_workspace_application.md#professional-workflows-with-external-participants). Non-response is neither agreement nor evidence of misconduct.
 
 ## Tool governance
 
@@ -179,6 +187,8 @@ Users can understand, correct, restrict, or remove eligible memory. Sensitive in
 
 A small number of interactions must not silently become permanent truth.
 
+Professional working preferences and relevant source-linked case context must not become consumer reputation. Corrections, disputes, source expiry and access restrictions qualify affected memory, retrieval and generated claims. Leja-controlled publications must reflect applicable qualifications; universal recall of downloaded or independently published copies is not promised.
+
 ## Interaction analytics
 
 UI events are structured analytics, not automatic model calls.
@@ -222,7 +232,7 @@ Evaluation is risk-based and use-case-specific.
 
 It examines subgroup and intersectional outcomes, false positives and negatives, ranking exposure, calibration, evidence coverage, thin-data behaviour, location and device effects, payment-channel effects, language performance, appeal, correction, and reviewer consistency.
 
-Missing Leja history is not adverse evidence. Trust Fingerprint remains contextual and multi-dimensional rather than a fixed score or tier.
+Missing Leja history, a missing account, refusal to enrol or non-response is not adverse evidence. The [consumer Trust Fingerprint and its dimensions](../../product/09_Trust_Fingerprint/01_trust_fingerprint_overview.md) are retired. They must not survive as renamed professional scores, applicant or guest profiles, requester difficulty, payment or residential trajectories, or cross-role consumer inference. Permitted professional evidence and legitimately supplied current-case information remain qualified by purpose, authority, source, period, uncertainty and correction.
 
 A material fairness issue may pause the affected model, signal, ranking, or workflow while preserving unrelated product activity.
 
@@ -243,6 +253,8 @@ Budgets apply by:
 - agentic run.
 
 Approaching a limit may trigger cache reuse, smaller permitted model, fewer variants, asynchronous processing, deterministic fallback, explicit confirmation, or termination.
+
+Model failure, disabled matching or exhausted budget must leave the supported manual professional workflow usable. Required approvals still apply, and a failed task cannot be reported as completed. AI availability, public history, publication and institutional acceptance are not prerequisites for existing professional work.
 
 A workflow cannot continue calling models merely because its parser or schema handling failed.
 

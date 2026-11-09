@@ -1,50 +1,75 @@
 ---
 title: "Leja Workspace"
-description: "How Leja helps property professionals, firms, owners, and operators manage connected work."
+description: "How Leja helps property professionals, firms, owners, and operators coordinate responsibility and complete work."
 icon: "briefcase"
 ---
 
-# A clearer operating space for property work
+# A connected operating space for property work
 
-Leja Workspace is being built for people and organisations carrying out formal property-side work.
+Workspace is where professional work in Leja is coordinated. It connects the property, authority to act, responsible people, current commitments, decisions, and outcomes. [Presence](/presence) is the approved market-facing part of that same product.
 
 ## Who it serves
 
 - independent property professionals;
 - professionals working under a firm;
 - firm owners and authorised supervisors;
-- property owners and principals;
+- owners and principals operating property commercially;
 - hospitality and short-stay operators;
+- property service providers working independently or in a firm;
 - authorised accounts, operations, and support staff.
+
+These participants share a professional customer model. They do not all need the same tools, and a person's role does not automatically grant access to every property or client record.
 
 ## What Workspace should make easier
 
 ### Know what needs attention
 
-Users should be able to understand their current work, recent changes, pending decisions, exceptions, and next actions without searching through disconnected tools.
+A professional should be able to see current work, outstanding decisions, changes, exceptions, and the next responsible person. An unresolved approval should remain visible instead of appearing completed merely because someone entered a record.
 
-### Manage opportunities and relationships
+### Connect opportunities to current authority
 
-Workspace brings professional follow-up, property opportunities, clients, applicants, residents, guests, owners, and service relationships into clearer context.
+Enquiries and instructions can come from existing websites, campaigns, referrals, and relationships. Workspace should connect them to the correct property, current information, and professional responsible for follow-up.
+
+Authority has a scope and duration. Being named on a profile, belonging to a firm, or previously working on a property does not automatically authorise a new action.
 
 ### Coordinate property activity
 
-Property information, agreements, stays, maintenance, communication, collections, documents, and related work can be managed around the relevant relationship rather than as isolated records.
+Agreements, operator-managed stays, maintenance, services, communication, documents, obligations, and related work need a clear relationship to the property and the people involved.
 
-### Support teams without erasing individual work
+The professional should understand what is agreed, who needs to approve a change, what is still in progress, and which outcome the evidence supports. Payment records can inform that work; logging an external payment does not mean Leja collected, held, or settled the money.
 
-Staff should have the tools needed for their assigned responsibilities. Firms should gain appropriate coordination, approval, continuity, and reporting without absorbing a person's identity or unrelated history.
+### Support teams and handovers
 
-### Understand outcomes
+Staff should have the tools and information needed for their assigned responsibilities. Firms should gain appropriate coordination, approval, continuity, and reporting while retaining individual attribution.
 
-Workspace should help a professional or firm understand what work was completed, where activity is delayed, what created value, and which outcomes remain attributable to the people involved.
+When a responsibility changes hands, open work and relevant history should remain understandable. Private client details, unrelated personal information, and confidential firm records keep their access limits.
+
+### Understand results and unresolved work
+
+Workspace should help a professional distinguish completed work, pending acceptance, partial delivery, corrections, and disputes. A useful operational record can exist while confirmation is outstanding, provided it keeps its actual status.
+
+The result should help someone take the next action, communicate accurately, or complete a handover. Record volume alone does not establish business value.
+
+### Present approved information through Presence
+
+A professional can describe a service capability, publish an authorised opportunity, or approve a supported work example. A new business can begin with an honest capability and contact route before it has a long history.
+
+Presence keeps private operations private and connects relevant enquiries to Workspace follow-up. A profile does not guarantee an audience, and paid promotion does not create verified experience.
+
+## Work with existing people and tools
+
+A firm should be able to coordinate a provider it already knows. A provider should be able to manage an existing client's work. Neither should need a new marketplace to become useful.
+
+Clients, occupants, applicants, guests, payers, and requesters can remain external participants. Appropriate notice, permission, confirmations, and correction or dispute paths still apply. Required approvals cannot be bypassed because a person has no account, and non-response is not agreement.
+
+A business keeps its brand and client relationships. Shared links, manual follow-up, imports, integrations, and migrations have different operating requirements. Leja should make the supported approach clear and let the business evaluate a defined workflow before moving more work.
 
 ## One active professional context
 
-A professional operates independently or under one active firm at a time.
+A professional operates independently or under one active firm at a time. Moving between those contexts should end current access correctly, hand over open responsibilities, and preserve legitimate historical contribution within the relevant permissions.
 
-Moving between those contexts should end current access correctly, hand over open responsibilities, and preserve legitimate historical contribution without exposing private firm information.
+## Current product boundary
 
-## Built for practical work
+Resident is retired as a separate product and acquisition market. Workspace must provide useful professional value without a Resident subscription, a separate consumer audience, or institutional acceptance of a record.
 
-Workspace is not intended to be a decorative dashboard. Its value comes from helping participants complete real work with clearer responsibility, communication, continuity, and records.
+The capabilities on this page describe intended behaviour under development. Availability, operational support, and release limits are explained on [Current stage](/current-stage).

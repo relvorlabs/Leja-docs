@@ -9,6 +9,8 @@ sidebarTitle: "Trust Model"
 
 Leja treats trust as explainable evidence, not a popularity contest or universal score.
 
+The current professional product uses relevant source information to explain authority, work, decisions, and outcomes. The former consumer Trust Fingerprint and its residential-stability, payment-consistency, and market-seriousness dimensions are retired; they are not silently reused as a professional score. See the [retired model boundary](../09_Trust_Fingerprint/01_trust_fingerprint_overview.md).
+
 ## Evidence first
 
 A trust statement should show:
@@ -24,9 +26,9 @@ Self-asserted, counterparty-confirmed, organisation-attested, and independently 
 
 ## Context matters
 
-A resident applying for a home, a professional representing an owner, a guest booking a stay, a firm hiring staff, and a lender assessing a consented report need different information.
+A professional acting for an owner, a principal approving work, a client considering an opportunity, a guest reviewing booking terms, and a firm assessing completed work need different information.
 
-Leja therefore presents purpose-limited trust views rather than exposing a person's entire history.
+Leja therefore presents purpose-limited evidence views. A relevant relationship does not grant access to a person's complete history. Any institutional report requires its own approved purpose and supported capability.
 
 ## Direction matters
 
@@ -42,6 +44,8 @@ Trust applies to every side of a relationship:
 - providers and requesters;
 - staff and firms;
 - partners and Leja itself.
+
+This is a fairness requirement, not a requirement to recruit both sides into Leja. External participants retain appropriate information, privacy, correction, challenge, and support rights. A professional's assertion, another party's response, and a reviewed outcome remain distinct. Silence or absence of a Leja account is not adverse evidence.
 
 ## Human review
 

@@ -5,10 +5,12 @@ sidebarTitle: "AI Execution & Memory"
 
 # AI Execution and Memory Entities
 
+**Scope and status:** Target structures for optional professional assistance in Workspace and governed internal operations; see the [source audit](../00_Foundation/03_implementation_status.md) for implementation limits. Resident-specific assistance and consumer task/memory contexts are retired, with no assumed return. The professional source workflow remains useful without AI, matching, publication or witnessed history.
+
 > **Product authority:**
-> - `.knowledge/product/03_Workspace/05_workspace_intelligence.md`
-> - `.knowledge/product/04_Resident/06_resident_intelligence.md`
-> - `.knowledge/product/07_Compliance_and_Consent/05_ai_decision_limits.md`
+> - [05 workspace intelligence](../../product/03_Workspace/05_workspace_intelligence.md)
+> - [Workspace service delivery](../../product/03_Workspace/07_service_delivery.md)
+> - [05 ai decision limits](../../product/07_Compliance_and_Consent/05_ai_decision_limits.md)
 >
 > This record models AI operations and memory without turning model output into domain truth.
 
@@ -35,8 +37,8 @@ An AI Execution records one bounded task or agentic run.
 It includes:
 
 - request and correlation identifiers;
-- actor Personal RIN or service principal;
-- Workspace, Resident, Admin, or system context;
+- responsible professional/internal actor reference, including Personal RIN where established, or scoped service principal;
+- Workspace, Admin, or system context and its permitted task purpose;
 - firm or solo operating context where applicable;
 - task definition and version;
 - source references and versions;
@@ -100,6 +102,8 @@ It includes:
 
 Approval does not directly mutate the source. The owning application service revalidates the current state.
 
+A task cannot substitute a completion report, inspection, payment result or publication approval for a different required decision. For external participants, the owning workflow preserves responder assurance, the exact claim/version, actual source and supported recovery. No model output, silence, repeated response or forwarded link supplies missing authority or qualified witnessing.
+
 ## Conversation session
 
 A Conversation Session stores temporary Ask Leja context:
@@ -148,6 +152,8 @@ EPISODIC
 
 Firm memory cannot be read after the actor's firm access ends unless another valid relationship and purpose permit it.
 
+Personal memory here supports permitted professional working preferences, not a revived household assistant or a consumer reputation profile. Current-Application assistance uses legitimately supplied evidence for that Application. Neither memory nor derived analysis reconstructs retired Trust Fingerprint dimensions or unrelated applicant, requester or guest history. A contact or response does not grant consent to broader inference.
+
 ## Memory candidate
 
 A Memory Candidate is an unaccepted proposal produced from user input or aggregated interaction patterns.
@@ -176,7 +182,7 @@ A Payment Review is an AI- or rule-assisted analysis of a payment signal before 
 
 It stores source evidence, extracted fields, candidate Charges, task execution, uncertainty, and reviewer outcome.
 
-The Payment is created or confirmed only through the finance application service after authorised human or verified provider confirmation.
+The Payment is created or confirmed only through the finance application service after the relevant authorised human review or verified provider result. Human acknowledgement and provider confirmation retain distinct source qualifications under [Financial Entities](04_financial_entities.md); an external report does not require a fabricated provider transaction. AI analysis is optional and does not move funds or confer witnessed status.
 
 ## Document parse result
 
@@ -199,3 +205,5 @@ A signal does not become a fraud fact, risk label, or source-state transition wi
 - Conversation history is not permanent truth.
 - A model output cannot mutate a source record without an authorised application operation.
 - Derived indexes are rebuildable and follow source correction, restriction, and deletion.
+- Model timeout, budget exhaustion or unavailable matching leaves the supported manual workflow and pending decisions usable.
+- Retired consumer contexts and dimensions do not become professional scores, hidden eligibility labels or cross-case participant profiles.

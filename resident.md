@@ -1,49 +1,23 @@
 ---
-title: "Leja Resident"
-description: "How individuals can participate in property activity and build useful residential continuity."
+title: "Resident is retired"
+description: "The retirement of Resident as a separate product and the rights of people involved in Leja's professional workflows."
 icon: "user"
 ---
 
-# Your side of property and residential life
+Resident is retired as a separate product and acquisition market. There is no presumed relaunch. This page explains the status for readers arriving through an older link.
 
-Leja Resident is the individual-facing experience for people participating in property and residential activity.
+Leja is building one professional property product. [Workspace](/workspace) coordinates the work; [Presence](/presence) presents approved professional information and supports follow-up within the same experience.
 
-It is broader than a tenant portal or listing site.
+Clients, tenants, applicants, guests, payers, and service requesters do not need a Resident account merely because a professional uses Leja. Professionals should receive useful value from their existing work and relationships without enrolling another audience.
 
-## Who it serves
+Property service businesses belong to the professional experience. A professional can also work with an existing provider who remains external. See [Property services](/property-services).
 
-- residents and occupants;
-- property seekers and applicants;
-- guests and travellers;
-- buyers;
-- owners or hosts acting as individuals;
-- people paying on behalf of someone else;
-- property service providers and requesters.
+## Rights remain important
 
-## What Resident should make easier
+People represented in professional records still need appropriate information, privacy, correction, dispute, and support routes. Essential rights must not depend on buying a plan or joining a consumer application.
 
-### Find and follow opportunities
+A professional's account of an event is distinct from another person's confirmation. Required approval or acceptance remains pending until it is actually established; silence is not consent.
 
-People can discover relevant opportunities and follow the progress of enquiries, viewings, applications, bookings, or other participation.
+Retiring a product does not erase real relationships or grant unrestricted access to either party's history. This notice describes product scope; it does not establish the implementation or availability of any particular capability.
 
-### Understand ongoing relationships
-
-Resident should make it easier to understand agreements, stays, payments, maintenance, services, communication, and actions that require attention.
-
-### Keep useful history
-
-Legitimate residential and property participation should not disappear when a chat is deleted or a counterparty changes.
-
-### Control sharing
-
-A person should understand what information exists, why another participant can see it, and how to correct, challenge, or limit inappropriate use.
-
-### Receive practical assistance
-
-Leja may help explain information, prepare a message or request, compare options, and surface the next useful action without making consequential decisions for the person.
-
-## Connected to Workspace where it should be
-
-When a Resident participant and a Workspace participant are involved in the same real activity, they should receive appropriate views of the same situation rather than conflicting copies.
-
-Each side still sees only the information relevant to their relationship and purpose.
+See [Current stage](/current-stage) for the current direction and [Trust, privacy, and control](/trust-and-control) for the principles that continue to apply.
