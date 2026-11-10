@@ -1,6 +1,12 @@
 # Leja
 
-> Public product documentation for Leja. This file intentionally lists only curated public pages and excludes internal product specifications, technical knowledge, source code, system design, release planning, security implementation, and provider configuration.
+> Public product documentation for Leja. This file lists curated public pages and excludes internal product specifications, technical knowledge, source code, system design, release planning, security implementation, and provider configuration.
+
+Leja is one professional property product, starting in Nigeria with a longer-term ambition across Africa. Workspace connects properties, authority, people, work, decisions, and outcomes. Presence is the approved market-facing representation and follow-up capability within the same product.
+
+Professional value must begin with existing work, clients, channels, and providers without recruiting a separate consumer audience or requiring every counterparty to subscribe. Resident is retired as a separate product and acquisition market, with no presumed relaunch. External participants retain appropriate information, privacy, correction, dispute, and support rights.
+
+Leja is under active development. Product direction, demonstrated capability, field results, commercial evidence, and intended impact are different. Documented capabilities are not automatically live.
 
 ## Public product overview
 
@@ -10,7 +16,6 @@
 - [Current stage](/current-stage.md)
 - [Leja Workspace](/workspace.md)
 - [Leja Presence](/presence.md)
-- [Leja Resident](/resident.md)
 - [Property services](/property-services.md)
 - [Trust, privacy, and control](/trust-and-control.md)
 - [Partners](/partners.md)

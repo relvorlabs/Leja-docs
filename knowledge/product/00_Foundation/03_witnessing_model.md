@@ -6,9 +6,9 @@
 
 Important residential and property events often leave weak evidence. A payment may exist without its obligation. An agreement may exist without clear authority. A dispute may be remembered differently by each party. A staff member's work may disappear when they leave a firm.
 
-Leja's witnessing model creates a structured, attributed record of qualified activity.
+Leja's witnessing model preserves the source, qualification, and limits of evidence created while professionals carry out real work. The operational workflow remains useful before qualified witness confirmation exists.
 
-A witnessed record answers:
+A qualified witnessed record answers:
 
 - what happened;
 - who acted or made the claim;
@@ -41,19 +41,27 @@ For qualified records, Leja's product promise is that integrity can be checked i
 
 The promise is independent verification and tamper evidence. It is not a promise that a specific implementation technology will remain unchanged, and it does not place private personal or property information in a public place.
 
+This is a required capability for any release that makes an independent-verification claim, not evidence that it is already implemented. Integrity proof can establish that a record has not changed; it does not establish ownership, the truth of an underlying claim, legal recognition, or acceptance by a bank or another institution. Describe survival outside Leja only to the extent an actual retrieval and verification mechanism supports it.
+
 ## Three user-facing layers
 
 ### Witnessed activity
 
-Real product activity creates attributed evidence through Workspace, Resident, payments, communication, services, stays, and partner interactions.
+Professional activity can create attributed evidence through Workspace operations, external payment records, communication, service delivery, and operator-managed stays. External participants may supply or confirm information through supported, purpose-limited interactions without a Resident product or account.
+
+Operational value does not require every record to be witnessed. A professional-entered claim retains its source and evidence level; counterparty confirmation is an additional event with its own actor, scope, time, and challenge status. Presence cannot upgrade evidence merely by publishing it.
+
+An approval to publish, a completion report, an inspection, acceptance of work, payment confirmation, and qualified witnessing remain distinct. Non-response is not confirmation or misconduct. Missing authority or a required signature cannot be bypassed to make a workflow appear complete.
 
 ### Verifiable integrity
 
-Eligible records can carry proof that the presented record matches the record Leja committed to at the relevant time.
+Where the capability is implemented and released, eligible records can carry proof that the presented record matches the record Leja committed to at the relevant time. The supported verification method, accessible evidence, and limits must be explained.
 
 ### User control
 
 Access remains purpose-limited. People can understand who received their information, for what purpose, and how future access can be stopped where applicable.
+
+Corrections and withdrawals must affect relevant Leja-controlled views. They do not guarantee deletion, recall, or automatic updating of a copy already downloaded or independently published elsewhere.
 
 ## Examples
 

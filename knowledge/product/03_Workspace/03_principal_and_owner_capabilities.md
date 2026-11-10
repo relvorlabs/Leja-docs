@@ -28,6 +28,8 @@ Principals may use Workspace to:
 
 A Principal does not automatically gain operational authority over Units they do not own or control.
 
+A commercially active owner may use Workspace directly. A principal working with a subscribing professional may instead use an appropriately supported scoped approval or information path without subscribing. The professional can prepare and organise work while required approval remains pending; lack of a response does not enlarge their mandate.
+
 ---
 
 ## Opereview Models
@@ -94,20 +96,20 @@ It must not show one `occupied`, `vacant`, or `under offer` status as the whole 
 
 An Application targets an Offer and resolves to a Property or Unit. A Booking targets a Unit and date range.
 
-Where the Principal retains decision authority, they may receive purpose-limited signals such as:
+Where the Principal retains decision authority, they may receive purpose-limited information for the current case, such as:
 
-- identity verification;
-- relevant Trust Fingerprint projection;
-- payment or stay consistency;
-- occupancy stability;
-- exit or resolution quality;
-- viewing reliability;
-- document readiness;
-- broad affordability or budget compatibility.
+- identity assurance appropriate to the task;
+- applicant or guest requirements and voluntarily supplied budget;
+- document completeness and verification status;
+- agreed viewing, arrival, or possession arrangements;
+- the applicable Offer terms and outstanding questions;
+- source evidence, corrections, and disputes relevant to the current decision.
+
+The retired consumer Trust Fingerprint and its residential-stability, payment-consistency, and market-seriousness dimensions are not part of this view. Missing Leja history is not adverse evidence.
 
 They must not receive unrelated addresses, counterparties, searches, competing Applications, unrestricted income data, bank records, or sibling Unit information.
 
-AI may rank or explain compatibility. An authorised human makes acceptance, rejection, pricing, deposit, and dispute decisions.
+Separately supported AI may organise the relevant information or explain an uncertainty. An authorised human makes acceptance, rejection, pricing, deposit, and dispute decisions.
 
 ---
 
@@ -133,7 +135,7 @@ At exit or check-out:
 1. condition is assessed at Unit, Room, and shared-area scope as applicable;
 2. proposed deductions reference witnessed evidence;
 3. the resident or guest can confirm or dispute;
-4. the authorised outcome controls release or deduction;
+4. the authorised outcome records the permitted release or deduction, with the actual holder or supported provider responsible for moving money;
 5. both the financial event and resolution remain durable.
 
 ---

@@ -1,38 +1,22 @@
 ---
-title: "Leja Living"
-sidebarTitle: "Living"
+title: "Retired Leja Living"
+sidebarTitle: "Retired Living"
 ---
 
-# Leja Living
+# Leja Living: retired
 
-## Status: PROVISIONAL product family
+## Status: RETIRED consumer offering
 
-Leja Living groups optional home-life capabilities that become useful after a person has an active residential, stay, ownership, or service context.
+Leja Living's proposed household dashboard, lifestyle assistance, personal budgeting, household collaboration, and consumer referral bundle are retired with the [Resident product](01_resident_overview.md). They are not deferred release commitments. Earlier design details remain in Git history.
 
-It is not a separate identity system and does not turn Resident into a generic lifestyle application.
+## Related professional work remains in scope
 
-## Candidate capabilities
+Maintenance, repair coordination, move-in and move-out work, property documents, condition evidence, utilities work, and service delivery can still be legitimate professional activity. Their owners are [Workspace capabilities](../03_Workspace/02_professional_capabilities.md), [hospitality operations](../05_Hospitality/01_hospitality_operations.md), and the relevant source-domain rules.
 
-- maintenance and repair coordination;
-- utilities and shared-service reminders;
-- move-in and move-out support;
-- home documents and condition records;
-- approved partner referrals for insurance, finance, utilities, or household services;
-- budgeting and obligation reminders;
-- safety and emergency information;
-- household or authorised occupant collaboration.
+A household member or service requester may remain an external participant in that work. Their information and support rights do not depend on a household application or subscription.
 
-## Partner boundary
+## Partner boundaries remain
 
-Where a regulated or specialist partner provides a service, Leja explains:
+An approved partner capability must explain the provider, purpose, information involved, applicable permission, operating responsibility, and support path. A referral does not make Leja the service provider, credit decision-maker, custodian, or guarantor.
 
-- which company provides it;
-- what information the person chooses to share;
-- what Leja does and does not control;
-- who handles approval, pricing, settlement, complaints, and liability.
-
-Leja must not present a referral as a product it owns, a credit decision it makes, or a guarantee it provides.
-
-## Release rule
-
-A Living capability proceeds only when it strengthens an existing residential or Property loop, has a clear operating owner, protects sensitive information, and does not distract from the core Workspace and Resident experience.
+[Partner access](../06_Revenue_and_Pricing/04_partner_and_developer_access.md) and [payment responsibility](../07_Compliance_and_Consent/02_payment_responsibility.md) own those boundaries. No consumer referral or financial product is activated by keeping this historical path.

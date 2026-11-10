@@ -1,6 +1,12 @@
 # Leja Architecture Design
 
-**Product:** Leja | **Scope:** Full System Design | **Status:** Authoritative | **Date:** 02 Apr 2026
+> **Historical design, not current implementation authority.** This April 2026 record is retained to explain earlier thinking. Its folder trees, API/auth assumptions, sample code, technology versions, and deployment instructions are not the current build contract. Do not execute or copy them as current instructions.
+>
+> Current product scope is one professional Leja product: Workspace with Presence. Resident is retired as a product and acquisition market, with no assumed relaunch. Use the [technical index](../knowledge/technical/00_Foundation/00_master_index.md), [architecture overview](../knowledge/technical/02_System_Architecture/01_architecture_overview.md), [delivery gates](../knowledge/technical/00_Foundation/02_delivery_and_release.md), and [pinned source audit](../knowledge/technical/00_Foundation/03_implementation_status.md). Existing Resident application paths require separate retirement and compatibility work; this historical document does not prove they are disabled.
+>
+> Authority claims, “locked” labels, example outputs, checkmarks, phases and implementation statements below belong only to this superseded snapshot. Its consumer plans, Trust Fingerprint, Leja Score, payment or residential profiling and later-phase scoring are retired, not an active backlog or a release gate. They cannot be renamed into professional scores. The historical payment/receipt emphasis does not define the current product. Current shared-domain ownership, scoped external participation, evidence qualification, human decisions and participant rights take precedence. Preserving these old examples neither validates them nor authorises executing their migration or deployment commands.
+
+**Product:** Leja | **Scope:** Full System Design | **Status:** HISTORICAL / SUPERSEDED | **Date:** 02 Apr 2026
 
 > End-to-end system design. Frontend, backend, AI, data, and deployment. No business logic in frontend. AI is infrastructure. GraphQL is the contract.
 

@@ -4,7 +4,7 @@
 
 ## Purpose
 
-This document defines the shared meaning of Property, Unit, physical composition, authority, commercial activity, occupancy, transactions, evidence, and presentation across Workspace, Resident, hospitality, services, payments, trust, and partner access.
+This document defines the shared meaning of Property, Unit, physical composition, authority, commercial activity, occupancy, transactions, evidence, and presentation across Workspace, its Presence projection, hospitality, services, payment records, trust, and permitted partner access. These meanings support one professional product and relevant external participation. Resident retirement does not remove real occupants or counterparties, create duplicate identities, or require an assumed future application.
 
 Screens, sidebars, marketplace categories, current code, fixtures, and reports must follow this model. They do not redefine it.
 
@@ -59,7 +59,7 @@ Property PIN
 - Portfolio;
 - Marketplace;
 - Presence;
-- Stay;
+- operator-managed stay views;
 - Room Showcase;
 - reports, search, and filters.
 
@@ -123,7 +123,7 @@ Membership links a person to one firm for a period and role context. It does not
 
 ### Staff Assignment
 
-A Staff Assignment grants work inside the firm's valid authority. It cannot exceed the firm's mandate.
+A Staff Assignment gives a current firm member defined work inside the firm's valid authority and the assignment's exact scope. For delegated work, it must remain within the active mandate. Membership or assignment cannot create or expand the firm's authority.
 
 ## Professional operating context
 
@@ -198,7 +198,7 @@ Portfolio is a saved or computed collection of authorised relationships and reco
 
 Marketplace is a discovery experience over eligible Offers and Listings. Homes, Stays, Commercial, Events, and Land are presentation families, not separate physical inventories.
 
-Leja Stay is a booking experience. Room Showcase is a hospitality presentation. Presence is a professional or business presentation. None creates duplicate Property or Unit truth.
+Leja Stay as a consumer product is retired. Booking and operator-managed stay work remain part of professional hospitality scope. Room Showcase is a hospitality presentation. Presence is a professional or business presentation. None creates duplicate Property or Unit truth or requires a separately acquired consumer audience.
 
 ## Evidence and history
 
@@ -221,7 +221,7 @@ Corrections, disputes, reversals, and resolutions remain linked to the original 
 11. Staff Assignment cannot exceed firm authority.
 12. Portfolio is a collection, not containment.
 13. Marketplace is discovery, not a separate source of physical truth.
-14. Stay is an experience, not inventory.
+14. Operator-managed stay is an experience, not inventory; it does not reactivate the retired consumer product.
 15. Short-let is commercial duration, not physical identity.
 16. Room Showcase is presentation, not duplicate inventory.
 17. Media and condition retain physical scope.

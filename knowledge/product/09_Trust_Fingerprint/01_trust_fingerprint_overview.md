@@ -1,78 +1,41 @@
 ---
-title: "The Trust Fingerprint"
-sidebarTitle: "Trust Fingerprint"
+title: "Retired Consumer Trust Fingerprint"
+sidebarTitle: "Retired Trust Fingerprint"
 ---
 
-# Trust Fingerprint
+# Consumer Trust Fingerprint: retired
 
-## Status: ACTIVE product model; visual and calculation details PROVISIONAL
+## Status: RETIRED consumer model
 
-The Trust Fingerprint is a purpose-limited explanation of relevant evidence. It is not a universal score, social rank, credit score, fixed tier, or permanent label.
+The consumer Trust Fingerprint is retired from the current professional product. Its former payment-consistency, residential-stability, witness-depth, resolution-quality, service-income, and market-seriousness dimensions do not form a current score, tier, applicant ranking, guest profile, or professional credibility calculation.
 
-## Why it exists
+The earlier design remains in Git history. This path records its retirement so existing references cannot be mistaken for instructions to implement it or silently rename it as a professional score. Retiring the Resident interface while continuing its consumer profiling would not satisfy the [professional scope decision](../00_Foundation/05_product_decision_register.md#workspace-first-scope).
 
-A single star rating or number hides:
+## Qualified evidence remains useful
 
-- how much evidence exists;
-- whether evidence is recent;
-- which role and context produced it;
-- whether behaviour is improving or deteriorating;
-- whether important disputes are unresolved;
-- whether the viewer is asking a relevant question.
+Professionals still need to know the source, authority, scope, state, and limitations of information relevant to their work. Leja may explain:
 
-The Trust Fingerprint shows the shape and limits of evidence instead.
+- who supplied information or performed an action;
+- what authority applied at that time;
+- which Property, Unit, Agreement, Booking, service job, or other record is involved;
+- whether the item is a declaration, document, observation, confirmation, or inference;
+- what remains missing, pending, disputed, corrected, or superseded;
+- the evidence date, permitted audience, and current relevance.
 
-## Candidate dimensions
+These are explanations of source information. They do not create a universal reputation number or authorise collecting unrelated personal history. An operational summary may describe a firm's permitted work, but it must preserve scope, evidence limits, and correction status.
 
-### Payment consistency
+The [trust model](../02_Trust_and_Safety/01_trust_model.md), [purpose-limited views](../02_Trust_and_Safety/02_contextual_trust_views.md), and [witnessing model](../00_Foundation/03_witnessing_model.md) own these active rules.
 
-Relevant payment outcomes, timing, approved adjustments, refunds, and recent direction within the current purpose.
+## Professional representation
 
-### Residential or participation stability
+[Presence](../03_Workspace/06_presence.md) may show approved capabilities, authorised opportunities, and appropriately supported work. A new professional can describe their services without completed Leja history. A declaration, publication approval, paid promotion, or AI summary cannot manufacture a verified outcome.
 
-Continuity, completed periods, exits, repeat engagement, and context. Movement or short history is not automatically negative.
+Evidence about professional performance may be explained only for a legitimate purpose with its original source and scope. This document does not establish new dimensions, weights, scores, certification, automated eligibility, or a market-wide reputation system.
 
-### Evidence depth
+## Participation and institutional limits
 
-How much qualified evidence exists, how diverse the sources are, and how much of the relevant period is covered.
+A client, applicant, guest, requester, or provider without a Leja account or detailed history must not be treated as unreliable. Non-response is not agreement or misconduct. Disputes remain qualified and challengeable.
 
-### Resolution record
+Institutional reports and other external access require their own defined use case, permitted output, support arrangements, and release decision. Ordinary business access to Workspace does not grant institutional data access, and this retired model establishes no acceptance by banks, employers, insurers, or other recipients.
 
-How disputes, refunds, corrections, and disagreements were handled. The existence of a dispute is not automatically adverse.
-
-### Service participation
-
-Relevant work completion, communication, repeat engagement, payment outcomes, and evidence where a service-provider context applies.
-
-### Market readiness
-
-Relevant application, viewing, booking, document, response, and follow-through evidence where a Property Consumer purpose applies.
-
-## Presentation rules
-
-Every Trust Fingerprint view must:
-
-- name the purpose and viewer;
-- show which dimensions are relevant;
-- disclose thin or missing data;
-- distinguish fact, claim, confirmation, inference, and dispute;
-- show the evidence period and freshness;
-- avoid exposing unrelated raw records;
-- provide a route to correction or explanation;
-- avoid automatic exclusion based only on a derived signal.
-
-## No fixed trust ladder
-
-Leja does not use a fixed universal trust ladder. Verification assurance may affect which claims can be relied upon, but it does not create a universal ceiling on a person's worth or automatically unlock unrelated access.
-
-## Where it may appear
-
-- a Resident viewing their own evidence;
-- a professional reviewing an applicant with consent;
-- a resident reviewing a professional, principal, Property, or Unit;
-- a guest and host evaluating a booking context;
-- a requester and provider evaluating service participation;
-- a firm reviewing a consented professional record;
-- an institution receiving a purpose-specific, consented report.
-
-Each view is different because the purpose is different.
+Essential information, explanation, privacy, correction, and challenge rights remain governed by [consent and data rights](../07_Compliance_and_Consent/01_consent_and_data_rights.md), independent of a consumer application or paid plan.
