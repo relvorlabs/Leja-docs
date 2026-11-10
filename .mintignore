@@ -4,3 +4,4 @@ system-design/
 brand-design/
 # Public AI context is curated in llms.txt and llms-full.txt.
 assistant.md
+session.md
